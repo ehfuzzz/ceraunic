@@ -1,4 +1,4 @@
-# 13 SUMMARY: hosted demo (PORT-04), 2026-09-30. Done, uncommitted.
+# 13 SUMMARY: hosted demo (PORT-04), 2026-09-30, opus55-high. Done, uncommitted.
 
 **Portal: https://wi-portal.vercel.app** (Vercel `wi-portal`, framework nextjs via vercel.json, sim). **Engine: https://wi-engine.vercel.app** (unchanged, demo world re-seeded).
 

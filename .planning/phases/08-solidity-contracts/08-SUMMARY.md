@@ -1,4 +1,4 @@
-# 08 SUMMARY — Solidity contracts, tests, scripts, runbook (2026-09-30)
+# 08 SUMMARY — Solidity contracts, tests, scripts, runbook (2026-09-30, opus55-high)
 
 **Shipped (contracts/).** `src/`: PolicyManager (markets with derived times, `Quote` policies, bind/downsizing, settle/void, strips, RFQ + maker margin, positions), BatchAuction (O(99) clear, O(1) claim, 200-order cap, per-book fee snapshot), PoolVault (+SeniorShare 12 dp; junior-first waterfall, C1/C2, request→claim withdrawals, house fund/return/write-off, closeDay→haircut), WIToken (fixed supply, burnable), WIStaking, OracleAdapter, Lens (one eth_call per user), MockUSDC, `lib/Payoff.sol`, `lib/BindMath.sol`. Interfaces unchanged. `test/`: 2 invariant suites + handlers, OracleSettlement, StakingHaircut, MoneyEdges, GasBudget, `parity/` ×7. `script/`: Deploy (CREATE only), Configure (idempotent), Smoke (read-only), E2E + Warp (anvil only), `hl_big_blocks.py`, `anvil_e2e.sh`, `gas_table.py`. `Makefile`, `RUNBOOK.md`, `README.md`, `deployments/31337.json` + `deployments/e2e-31337.json` from a real anvil run. solc 0.8.37, cancun.
 

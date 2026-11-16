@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request weather cover | Ceraunic</title>
+<meta name="description" content="See what weather has cost days like yours, and ask for cover. Research preview.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23023c96'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --blue:#023c96; --ink:#10233f; --muted:#52627a; --line:#d5dce6; --bg:#f6f8fb; --warn:#fff6e5; --warnline:#e9b45a; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  [hidden] { display:none !important; }
+  body { font-family:"Cormorant Garamond", Garamond, Georgia, serif; color:var(--ink); background:var(--bg); font-size:20px; line-height:1.4; -webkit-font-smoothing:antialiased; }
+  header { background:var(--blue); color:#fff; padding:28px 16px; }
+  header a { color:#fff; text-decoration:none; font-size:26px; font-weight:600; }
+  .wrap { max-width:720px; margin:0 auto; }
+  main { padding:32px 16px 48px; }
+  h1 { font-size:clamp(38px,6vw,52px); line-height:1.05; font-weight:500; }
+  p.lede { margin-top:10px; color:var(--muted); font-size:22px; }
+  .note { margin-top:18px; background:var(--warn); border:1px solid var(--warnline); border-radius:10px; padding:12px 14px; font-size:18px; font-weight:600; }
+  form { margin-top:24px; display:grid; gap:16px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  label { display:grid; gap:4px; font-weight:600; font-size:18px; }
+  input, select, textarea { font:inherit; font-weight:500; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:8px; padding:9px 11px; width:100%; min-width:0; }
+  input:focus, select:focus, textarea:focus { outline:2px solid var(--blue); outline-offset:1px; }
+  h2 { font-size:26px; font-weight:600; margin-top:10px; }
+  .est { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .est .big { font-size:34px; font-weight:600; color:var(--blue); line-height:1.15; }
+  .est p { margin-top:6px; font-size:18px; color:var(--muted); }
+  button { font:inherit; font-weight:700; color:#fff; background:var(--blue); border:0; border-radius:10px; padding:12px 22px; cursor:pointer; justify-self:start; }
+  button:disabled { opacity:.6; cursor:default; }
+  .hide { position:absolute; left:-9999px; }
+  .msg { font-weight:600; }
+  .fine { margin-top:22px; font-size:16px; color:var(--muted); }
+  @media (max-width:560px) { .two { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="/">Ceraunic</a></div></header>
+<main><div class="wrap">
+  <h1>Request weather cover</h1>
+  <p class="lede">Tell us which weather costs you money. See how often it has happened, and what cover like this might cost.</p>
+  <p class="note">Research preview. This is not insurance, not an offer and not a price. Nothing here buys cover or takes payment.</p>
+
+  <form id="f" novalidate>
+    <div class="two">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    </div>
+    <div class="two">
+      <label>Business name<input name="business" required autocomplete="organization"></label>
+      <label>Type of business
+        <select name="businessType">
+          <option>Pool or swim club</option><option>Outdoor venue or events</option><option>Landscaping or construction</option><option>Café or restaurant</option><option>Retail</option><option>Other</option>
+        </select>
+      </label>
+    </div>
+    <div class="two">
+      <label>Closest city<select name="city" id="city"></select></label>
+      <label id="otherWrap" hidden>Your city and state<input name="otherCity"></label>
+    </div>
+    <h2>The bad weather days</h2>
+    <div class="two">
+      <label>What hurts you
+        <select name="peril" id="peril"><option value="rain">Rain</option><option value="heat">Heat</option></select>
+      </label>
+      <label>A bad day is<select name="trigger" id="trigger"></select></label>
+    </div>
+    <div class="two">
+      <label>Start date<input name="start" id="start" type="date" required></label>
+      <label>End date<input name="end" id="end" type="date" required></label>
+    </div>
+    <label>Cash you'd want for each bad day ($)<input name="payout" id="payout" type="number" min="50" max="100000" step="50" value="500"></label>
+
+    <div class="est" id="est" aria-live="polite"></div>
+
+    <label>Anything else we should know (optional)<textarea name="notes" rows="3"></textarea></label>
+    <label class="hide" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <button id="go" type="submit">Send request</button>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+
+  <p class="fine">We use your details only to reply about this request. Estimates use daily NOAA weather records for one nearby station, 1996-2025. Weather at your door can differ. Questions: <a href="mailto:hello@ceraunic.com">hello@ceraunic.com</a>.</p>
+</div></main>
+<script>
+const $ = (id) => document.getElementById(id);
+const OPTS = { heat: ["80","85","90","95","100"], rain: ["0.1","0.25","0.5","1.0"] };
+const money = (x) => "$" + Math.round(x).toLocaleString("en-US");
+let data = null, lastEstimate = "";
+
+function fillTriggers() {
+  const p = $("peril").value;
+  $("trigger").innerHTML = OPTS[p].map((v) => `<option value="${v}">${p === "heat" ? `High of ${v}°F or more` : `${v} inches of rain or more`}</option>`).join("");
+  $("trigger").value = p === "heat" ? "90" : "0.5";
+}
+
+function daysByMonth(a, b) {
+  const out = Array(12).fill(0);
+  for (let d = new Date(a + "T12:00:00Z"); d <= new Date(b + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + 1)) out[d.getUTCMonth()]++;
+  return out;
+}
+
+function estimate() {
+  const box = $("est"); lastEstimate = "";
+  const code = $("city").value, a = $("start").value, b = $("end").value, pay = +$("payout").value;
+  $("otherWrap").hidden = code !== "OTHER";
+  if (code === "OTHER") { box.innerHTML = "<p>We don't have an estimate for your city yet. Send the request and we'll look at it.</p>"; return; }
+  if (!data || !a || !b || b < a || !(pay > 0)) { box.innerHTML = "<p>Pick your dates to see an estimate.</p>"; return; }
+  const n = daysByMonth(a, b), total = n.reduce((x, y) => x + y, 0);
+  if (total > 366) { box.innerHTML = "<p>Pick a period of a year or less.</p>"; return; }
+  const freq = data.cities[code][$("peril").value][$("trigger").value];
+  const bad = n.reduce((s, c, m) => s + c * freq[m], 0);
+  const low = bad * pay * 2, high = bad * pay * 3.4;
+  lastEstimate = `${money(low)}-${money(high)}`;
+  box.innerHTML = `<div class="big">About ${bad.toFixed(1)} bad days in ${total} days</div>
+    <p>Average for these dates, 1996-2025. At ${money(pay)} a day, that's about ${money(bad * pay)} in payouts in an average year.</p>
+    <div class="big" style="margin-top:12px">Rough cost: ${money(low)} to ${money(high)}</div>
+    <p>Illustration only, 2 to 3.4 times average payouts, based on what hedging cost in our research. Any real price would differ, and cover isn't on sale yet.</p>`;
+}
+
+fetch("/estimates.json").then((r) => r.json()).then((j) => {
+  data = j;
+  $("city").innerHTML = Object.entries(j.cities).map(([k, v]) => `<option value="${k}">${v.name}</option>`).join("") + '<option value="OTHER">Somewhere else</option>';
+  estimate();
+}).catch(() => { $("est").innerHTML = "<p>The estimate didn't load. You can still send a request.</p>"; });
+
+const y = new Date().getUTCFullYear() + 1;
+$("start").value = `${y}-06-01`; $("end").value = `${y}-08-31`;
+fillTriggers();
+$("peril").addEventListener("change", () => { fillTriggers(); estimate(); });
+["city", "trigger", "start", "end", "payout"].forEach((id) => $(id).addEventListener("input", estimate));
+
+$("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const v = Object.fromEntries(new FormData(e.target));
+  if (!v.name.trim() || !v.business.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email)) { $("msg").textContent = "Please add your name, email and business."; return; }
+  $("go").disabled = true; $("msg").textContent = "Sending...";
+  try {
+    const r = await fetch("/api/request", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...v, estimate: lastEstimate }) });
+    if (!r.ok) throw new Error();
+    $("msg").textContent = "Got it. We'll email you. No cover has been bought and nothing is owed.";
+    e.target.reset(); fillTriggers(); $("start").value = `${y}-06-01`; $("end").value = `${y}-08-31`; estimate();
+  } catch { $("msg").textContent = "That didn't send. Please email hello@ceraunic.com."; }
+  $("go").disabled = false;
+});
+</script>
+</body>
+</html>

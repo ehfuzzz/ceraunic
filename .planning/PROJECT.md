@@ -76,6 +76,7 @@ Pitch
 - **Chain:** HyperEVM testnet, Foundry/Solidity; deploy script run by the owner (agents hold no funded keys); big-block mode needed for contract deployment
 - **Compute:** this Mac only for data work; GCP trial allowed but not required
 - **Owner-hand items (workers build on anvil + fixtures until they land):** run the testnet deploy script; create the Square sandbox app and paste `SQUARE_SANDBOX_ACCESS_TOKEN` into `~/.config/dev/secrets.env`; owner does these when pinged (push notification only)
+- **Model routing (owner 2026-09-28):** Fable 5.1 seat = orchestrator / planner / researcher / reviewer only; Opus 5.5 high = hard execution (contracts, auction + pool engines, evaluation core); Opus 5.5 medium = bounded evaluation, verdicts, research synthesis; Sonnet 5.5 high = default worker for easy/medium scoped work; Sonnet 5.5 medium = mechanical passes. Workers never commit; the seat commits
 - **Legal:** nothing real until the counsel memo; residual auctions open to any wallet is a design choice the memo must address
 - **Data:** free sources only; Open-Meteo free tier is non-commercial (do not build the product on it)
 
@@ -114,5 +115,7 @@ Kalshi weather order-book recorder LIVE on the hl-mm Tokyo box since 2026-09-30T
 
 ## Pitch pack links (2026-09-30)
 - Hosted demo (sim): https://wi-portal.vercel.app · engine https://wi-engine.vercel.app · script reports/demo/DEMO-SCRIPT.md · walkthrough reports/pitch/DEMO-WALKTHROUGH.md
+- Deck, crypto-native: https://claude.ai/artifact/TNEgKg3DaDynk7bapydLCg (private until shared; rendered by scripts/render_decks.py from reports/pitch/DECK-crypto.md)
+- Deck, fintech/insurtech: https://claude.ai/artifact/NntUWTLnyse7eER21zQFxa (private until shared)
 - Evaluation report: reports/EVALUATION.md (+ .html) · token memo reports/pitch/14-TOKEN-POOL-MEMO.md · legal memo reports/pitch/15-LEGAL-OPTIONS-MEMO.md
 - Open placeholders: {{TEAM_LINE}} on the ask slide (owner writes it); "pending Phase 3" lines (seat fills when reports/eval-03 lands).

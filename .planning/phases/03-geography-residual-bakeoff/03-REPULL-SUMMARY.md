@@ -1,6 +1,6 @@
 # Phase 3 PRISM re-pull: summary (deviation 1 resolved)
 
-Worker: worker, 2026-10-02. Nothing committed; the seat commits. No PRISM request was made during the write-up (only `pull_grids.py prism --dry-run`, which reads disk only).
+Worker: opus55-medium, 2026-10-02. Nothing committed; the seat commits. No PRISM request was made during the write-up (only `pull_grids.py prism --dry-run`, which reads disk only).
 
 ## What ran
 - `bash scripts/phase3_repull.sh`, 2026-10-02 06:21:16Z to about 08:27Z, exit 0 (log `var/phase3-repull/run-2026-10-02.log`).

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Milestone II Update</title>
+<style>
+@page { size: letter; margin: 1in; }
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.07; }
+p { margin: 0 0 3pt 0; text-align: left; }
+.title { text-align: center; font-weight: bold; margin: 0 0 1pt 0; }
+.sub { text-align: center; margin: 0; }
+h2 { font-size: 12pt; font-weight: bold; margin: 6pt 0 1pt 0; }
+</style></head><body>
+<p class="title">Milestone II Update: Weather Cover for Any Location</p>
+<p class="sub">ECE 473, Group 25, November 13, 2026</p>
+<p class="sub">Qasim Omer, Ehfaz Zoha, and Viktor Hrushka</p>
+
+<h2>What changed since Milestone I</h2>
+<p>In Milestone I we were trying to improve a Kalshi weather contract by adding a second hedge for a nearby business in New York City and Trenton. We ran into two problems. Kalshi only has weather markets in about two dozen cities, and the smaller ones, like Trenton, are too expensive to be useful. So we decided to stop building on top of Kalshi and make our own product instead. We also replaced our guessed prices with real ones.</p>
+
+<h2>Goal and product</h2>
+<p>Our goal is to let a business protect itself from bad weather at its own location. A restaurant that loses customers on very hot days, or an outdoor event that loses money when it rains, should get paid when that weather happens where they are, not at an airport in the nearest big city. That is what we mean by a local hedge. Since the contract is based on the business's own area, it does not need a second hedge to make up the difference.</p>
+<p>We are offering this product ourselves. On our prototype website (testnet.ceraunic.com), someone chooses a location, dates and a type of weather, and gets a price. NASA's public weather data for that area decides whether it pays out. For now the prices come from CLP, a shared pool of money that gives quotes to get things started until real market makers join. This brings back the pooling idea we had set aside in Milestone I.</p>
+<p>Our research question is simple. Is a business better off buying our hedge than having no hedge or a Kalshi-only hedge? Better off means the business's weather risk is smoothed out and the seller of the hedge still makes money, so both sides are happy.</p>
+<p>Smoother results help a business in any industry. Studies of companies that hedge found that they borrow more easily and at lower cost, invest more, and keep less cash idle for bad years (Campello et al., 2011; P&eacute;rez-Gonz&aacute;lez and Yun, 2013; Disatnik et al., 2014).</p>
+
+<h2>Progress by team member</h2>
+<p><b>Ehfaz</b> planned to work on pricing with real market data. He found out what Kalshi's contracts really cost (buyers pay about 25% more than they get back on average) and built the prototype that gives quotes. He also looked at the seller's side. CLP would only need to charge a little extra to earn 10% to 30% a year. So far it did well on rain and not on heat, so that side is still open.</p>
+<p><b>Qasim</b> planned to check the weather data and add more locations. He expanded our data from nine weather stations to 120 across the U.S., at different distances from Kalshi's airports, and matched each one with NASA's weather data for the same place.</p>
+<p><b>Viktor</b> planned to improve the comparison and add graphs. He compared our hedge with no hedge and with a Kalshi-style airport hedge, using 2025 and 2026 weather, by measuring how much of the ups and downs each one takes away. Close to Kalshi's cities the two hedges are close, and which one is better depends on the weather data we use. Far from them the difference is large. More than 300 km away, the airport hedge barely helps with heat, covering less than a fifth of the ups and downs, while ours still covers about three quarters.</p>
+
+<h2>What is left</h2>
+<p>Qasim will add a non-airport location and try a region outside the U.S. Ehfaz will improve the prices for contracts that start within a few days. Viktor will finish the graphs and the slides. We hope to put the product on a blockchain testnet soon. We have not tried it with real money or a real business's sales yet.</p>
+</body></html>

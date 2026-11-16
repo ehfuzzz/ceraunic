@@ -1,0 +1,108 @@
+--- a/apps/demo/engine.js
++++ b/apps/demo/engine.js
+@@ -22,7 +22,8 @@
+ export const LIQUIDATION_FEE = 0.005;
+ 
+ const DAY_MS = 86400000;
+-const DEFAULT_SHIFT = 7;
++// Was 7. Walk-forward test (.planning/PRICING-WALKFORWARD.md): a 3-week pool either side stops the line and price chasing the same few windows.
++const DEFAULT_SHIFT = 21;
+ const PRICE_MIN = 0.01;
+ const PRICE_MAX = 0.99;
+ // Maintenance margin starts at this share of the initial margin, then ramps to 100%.
+@@ -275,12 +276,12 @@
+   return { year, startIdx: dateToIdx(city, year, month, day), days: contractDays(city, contract, year) };
+ }
+ 
+-function contractClimate(city, contract, { excludeYear } = {}) {
++function contractClimate(city, contract, { excludeYear, beforeYear } = {}) {
+   const hazard = getHazard(contract.hazard);
+   const reach = usesFixedSeason(contract) || contract.perDay ? 0 : contract.shift ?? DEFAULT_SHIFT;
+   const windows = [];
+   for (const year of yearRange(city)) {
+-    if (year === excludeYear) continue;
++    if (year === excludeYear || (beforeYear !== undefined && year >= beforeYear)) continue;
+     const span = contractSpan(city, contract, year);
+     for (let s = -reach; s <= reach; s++) windows.push({ ...span, startIdx: span.startIdx + s });
+   }
+@@ -668,6 +669,19 @@
+ }
+ 
+ const LEAD_CAP_DAYS = 45;
++const SAMPLE_WEIGHT = 0.25;
++const PER_DAY_SAMPLE_WEIGHT = 0.5;
++// Rainy or hot days bunch up: about this many days in a row count as one independent draw.
++const PER_DAY_CLUSTER = 5;
++
++// How many independent draws of this contract the history holds.
++function independentYears(contract, fair) {
++  const years = Math.max(1, fair?.years ?? 1);
++  const days = Math.max(1, fair?.days ?? 1);
++  if (contract.perDay) return years * Math.max(1, (fair?.seasonDays ?? days) / PER_DAY_CLUSTER);
++  if (contract.season) return years;
++  return years * (1 + (2 * (contract.shift ?? DEFAULT_SHIFT)) / days);
++}
+ const BURST_LANE = ['burst1h', 'burst3h', 'rain', 'monsoon'];
+ 
+ // base = own half-spread. appetite scales the risk terms. limit = biggest size it will quote at thin = 1.
+@@ -679,11 +693,14 @@
+   { mm: 'Maker D', style: 'Slow, sometimes declines', base: 0.02, appetite: 1.1, limit: 150000, ms: [1500, 5000], declineChance: 0.25 },
+ ];
+ 
+-// half-spread = thin x (base + appetite x (sample + lead + rarity + size))
+-//   sample = 0.10 / sqrt(n)              n = 100 -> 0.01
++// Single window or season: half-spread = thin x (base + appetite x (sample + lead + size))
++// Per day: half-spread = thin x (shrink x (base + appetite x (lead + size)) + appetite x sample)
++//   sample = SAMPLE_WEIGHT x sqrt(p(1-p) / independent years). Overlapping windows are not more years: n counts them, this does not.
++//     single window: years x (1 + 2 x shift / days), season: years, per day: years x days / PER_DAY_CLUSTER
+ //   lead   = 0.0003 x lead days          30 days -> 0.009, capped at 45 days (past forecast range the odds stop changing)
+-//   rarity = 0.02 x (1 - 2 x min(p, 1-p)) coin flip -> 0, near-certain or near-impossible -> 0.02
+ //   size   = 0.02 x size / limit          capped at 2 x limit
++//   shrink = 1 / sqrt(days / PER_DAY_CLUSTER), at most 1: a buyer pays the spread on every day of the season, so per-day quotes can't carry a one-window spread.
++// All of this is still a simulation. Walk-forward results and what they can't show are in the report.
+ // mid = p + small maker noise (+/- 0.002) + a lean against the client's side (a quarter of the size term).
+ // fair = fairValue() output; options: size (dollars of payout), side 'yes'|'no', thin. rng: function or seed.
+ // Each quote also carries feePerDollar (FEE x the price on the client's side) and fee (dollars on the quoted size). bid/ask leave the fee out.
+@@ -711,11 +728,13 @@
+     if (drawDecline < maker.declineChance) return decline('Desk passed on this one');
+ 
+     const sizeRatio = Math.min(size / style.limit, 2);
+-    const sample = 0.1 / Math.sqrt(n);
++    const drawCount = independentYears(contract, fair);
++    const sampleWeight = contract.perDay ? PER_DAY_SAMPLE_WEIGHT : SAMPLE_WEIGHT;
++    const sample = sampleWeight * Math.sqrt((p * (1 - p)) / drawCount);
+     const leadTerm = 0.0003 * lead;
+-    const rarity = 0.02 * (1 - 2 * Math.min(p, 1 - p));
+     const sizeTerm = 0.02 * sizeRatio;
+-    const half = thinness * (style.base + style.appetite * (sample + leadTerm + rarity + sizeTerm));
++    const shrink = contract.perDay ? Math.min(1, 1 / Math.sqrt(Math.max(1, (fair?.seasonDays ?? 1) / PER_DAY_CLUSTER))) : 1;
++    const half = thinness * (shrink * (style.base + style.appetite * (leadTerm + sizeTerm)) + style.appetite * sample);
+     const mid = p + (drawMid - 0.5) * 0.004 + sign * 0.25 * style.appetite * sizeTerm;
+ 
+     const maxSize = Math.max(1, Math.round(style.limit / thinness));
+@@ -806,6 +825,25 @@
+   };
+ }
+ 
++// The same replay, priced as a real seller would have priced each year: only from years before it.
++// quote(fair) gives the price per $1 for a year (default: base rate + 0.02). Years with under minYears of earlier history are left out.
++export function replayCoverForward(city, contract, { lossPerEvent = 0, payoutPerEvent, notional, minYears = 5, quote } = {}) {
++  const rows = [];
++  for (const year of yearRange(city)) {
++    const climate = contractClimate(city, contract, { beforeYear: year });
++    if (climate.p === null || climate.years < minYears) continue;
++    const days = contractDays(city, contract, year);
++    const fair = { ...climate, days, leadDays: 30, ...(contract.perDay ? { seasonDays: countedDays(city, contractSpan(city, contract, year).startIdx, days, contract.dows) } : {}) };
++    const price = quote ? quote(fair) : clamp(roundTo(climate.p + REPLAY_HALF_SPREAD), PRICE_MIN, PRICE_MAX);
++    if (price === null || price === undefined) continue;
++    const one = replayCover(city, contract, { lossPerEvent, payoutPerEvent, notional, price, years: [year] }).rows[0];
++    if (one) rows.push({ ...one, price });
++  }
++  const paid = sumOf(rows.map((r) => r.payout));
++  const collected = sumOf(rows.map((r) => r.premium - r.fee));
++  return { simulated: true, forward: true, rows, paid: roundTo(paid, 2), collected: roundTo(collected, 2), lossRatio: collected > 0 ? roundTo(paid / collected, 4) : null };
++}
++
+ // A year of cover as a share of a bad year: the dearest year's premium over the worst year's loss in these rows.
+ // null when no year had a loss, so there is no bad year to compare with.
+ export function coverCostShare(rows) {

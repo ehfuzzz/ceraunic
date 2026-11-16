@@ -1,0 +1,661 @@
+GATE-WAIT 23:59:59Z
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S london 48415 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 london 50464 7 s
+SN21 london 50464 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S paris 57542 9 s
+SN21 paris 58104 9 s
+S21 paris 58104 9 s
+S madrid 65857 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 madrid 65910 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 madrid 65910 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S tokyo 64812 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 tokyo 65460 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 tokyo 65460 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S seoul 28363 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 seoul 31539 4 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 seoul 31539 4 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S singapore 42378 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 singapore 45636 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 singapore 45636 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S mumbai 48209 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 mumbai 51797 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 mumbai 51797 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S delhi 33850 4 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 delhi 34783 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 delhi 34783 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S dubai 24487 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S lagos 6991 0 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN london 48415 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 dubai 25531 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 dubai 25531 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 lagos 9138 0 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 lagos 9138 0 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S saopaulo 44099 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 saopaulo 48560 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN paris 57542 9 s
+SN21 saopaulo 48560 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S mexicocity 54859 8 s
+S21 mexicocity 56983 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 mexicocity 56983 8 s
+SN madrid 65857 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S sydney 66280 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 sydney 66283 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 sydney 66283 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN tokyo 64812 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S toronto 53193 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN seoul 28363 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 toronto 55009 9 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 toronto 55009 9 s
+SN singapore 42378 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S newyork 70519 12 s
+SN mumbai 48209 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 newyork 70890 13 s
+SN21 newyork 70884 13 s
+SN delhi 33850 4 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN dubai 24487 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN lagos 6991 0 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S miami 66266 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S nairobi 22807 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 miami 66283 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S buenosaires 18882 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 miami 66283 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN saopaulo 44099 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 nairobi 25974 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 nairobi 25974 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 buenosaires 23510 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 buenosaires 23510 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S bogota 56280 8 s
+SN mexicocity 54859 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 bogota 57760 8 s
+SN21 bogota 57760 8 s
+S berlin 66283 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN sydney 66280 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 berlin 66283 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 berlin 66283 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S istanbul 52602 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN toronto 53193 8 s
+S karachi 38678 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 istanbul 52908 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 istanbul 52908 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S dhaka 27750 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 karachi 43057 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 karachi 43057 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN newyork 70516 12 s
+S21 dhaka 31556 3 s
+SN21 dhaka 31556 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S bangkok 61813 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S jakarta 19098 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 bangkok 62712 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN miami 66266 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 bangkok 62712 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 jakarta 23812 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 jakarta 23812 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN nairobi 22807 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S manila 59356 9 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN buenosaires 18882 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 manila 60763 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 manila 60763 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S melbourne 56056 9 s
+SN bogota 56280 8 s
+S21 melbourne 56221 9 s
+SN21 melbourne 56221 9 s
+SN berlin 66283 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S chicago 71639 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN istanbul 52602 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 chicago 71941 13 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 chicago 71941 13 s
+S houston 66555 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN karachi 38678 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN dhaka 27750 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 houston 66533 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 houston 66533 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S denver 56646 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN bangkok 61813 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN jakarta 19098 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 denver 57037 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 denver 57326 10 s
+S losangeles 60514 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN manila 59356 9 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 losangeles 61430 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 losangeles 61427 11 s
+S phoenix 63505 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN melbourne 56056 9 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S seattle 42332 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 phoenix 64068 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 phoenix 64068 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN chicago 71639 12 s
+S21 seattle 42685 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 seattle 42683 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S vancouver 68076 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN houston 66555 12 s
+S21 vancouver 68519 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 vancouver 68519 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S montreal 68544 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S monterrey 14327 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S lima 32192 4 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN denver 56906 10 s
+S santiago 23172 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 montreal 68944 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 montreal 68944 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 monterrey 15820 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 monterrey 15820 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 lima 35717 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 lima 35717 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN losangeles 60529 10 s
+S21 santiago 26326 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 santiago 26326 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S rome 66064 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN phoenix 63510 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S athens 64645 10 s
+S21 rome 66129 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 rome 66129 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN seattle 42330 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S stockholm 66213 11 s
+S21 athens 64961 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 athens 64961 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN vancouver 68076 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S warsaw 53606 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 stockholm 66248 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 stockholm 66248 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S moscow 39706 6 s
+SN montreal 68544 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN monterrey 14327 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 warsaw 56064 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 warsaw 56064 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN lima 32192 4 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S amsterdam 66283 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN santiago 23172 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 moscow 41145 6 s
+SN21 moscow 41145 6 s
+S lisbon 22116 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S casablanca 50502 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN rome 66064 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 amsterdam 66283 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 amsterdam 66283 12 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 lisbon 22120 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 lisbon 22120 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S capetown 41655 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S accra 14279 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN athens 64645 11 s
+S21 casablanca 52175 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 casablanca 52175 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S addisababa 51946 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S riyadh 14269 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 capetown 43199 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 capetown 43199 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 accra 17848 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 accra 17848 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S tehran 36485 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN stockholm 66213 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 addisababa 54892 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 addisababa 54892 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN warsaw 53606 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S chennai 56061 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 riyadh 14286 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 riyadh 14286 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN moscow 39706 6 s
+S21 tehran 41043 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S hongkong 38742 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 tehran 41043 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 chennai 57286 9 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 chennai 57286 9 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S beijing 62653 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN amsterdam 66283 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN lisbon 22116 3 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 hongkong 39889 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 hongkong 39889 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S almaty 46392 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S ulaanbaatar 26859 3 s
+SN casablanca 50502 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 beijing 63433 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 beijing 63433 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN capetown 41655 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN accra 14279 1 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S perth 65550 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 almaty 47047 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 almaty 47047 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN addisababa 51946 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 ulaanbaatar 29791 4 s
+SN21 ulaanbaatar 29791 4 s
+SN riyadh 14269 2 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S brisbane 65163 11 s
+BOOK-DONE S
+SN tehran 36485 5 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PEAK-RSS-MB 238 limit 12000 rc 0
+S21 perth 65598 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN21 perth 65598 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN chennai 56061 8 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN hongkong 38742 6 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+S21 brisbane 65724 11 s
+BOOK-DONE S21
+PEAK-RSS-MB 241 limit 12000 rc 0
+SN21 brisbane 65724 11 s
+BOOK-DONE SN21
+PEAK-RSS-MB 281 limit 12000 rc 0
+SN beijing 62653 10 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN almaty 46392 7 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN ulaanbaatar 26859 3 s
+SN perth 65550 11 s
+/root/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+SN brisbane 65163 11 s
+BOOK-DONE SN
+PEAK-RSS-MB 257 limit 12000 rc 0

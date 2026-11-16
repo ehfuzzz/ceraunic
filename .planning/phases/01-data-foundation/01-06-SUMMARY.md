@@ -1,6 +1,6 @@
 # 01-06 summary: conventions v2, DATA.md, make data
 
-Worker: worker. Date: 2026-09-30. Nothing staged or committed; nothing downloaded (only local parquet reads).
+Worker: sonnet55-high. Date: 2026-09-30. Nothing staged or committed; nothing downloaded (only local parquet reads).
 
 ## Done
 - `docs/CONVENTIONS.md` rewritten as v2 in one atomic replace (temp file then `mv`, twice: the second replace applied two corrections below). Sections 1-8 keep their numbers; 9-13 are new (rain contract types, Kalshi fee, revision lifecycles, rate limits, units). All 13 items in the plan are covered, each citing 01-RESEARCH / 07-RESEARCH / 03-RESEARCH sections. One-line changelog at the bottom. `grep -c "05:00Z"` = 1 (verify asked >= 1); the file no longer states 03:59Z as the ET close, it gives 03:59Z only as the EDT-season value of the old clock-time rule.

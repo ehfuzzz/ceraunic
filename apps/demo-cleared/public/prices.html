@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Price check | Ceraunic simulated weather contracts</title>
+<meta name="theme-color" content="#02286e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23023c96'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23ffb547'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="desk.css">
+<link rel="stylesheet" href="site.css">
+<style>
+  .caveats { margin:8px 0 0; padding-left:22px; font-size:17px; color:var(--ink); max-width:68ch; }
+  .caveats li { margin:0 0 8px; }
+  .answer p { margin:0 0 12px; font-size:17px; max-width:66ch; }
+  .answer .lead { font-size:22px; font-weight:500; color:var(--ink); line-height:1.4; }
+  .pill { display:inline-block; font:600 12px/1 var(--sans); padding:4px 8px; border-radius:6px; background:var(--muted); color:#fff; white-space:nowrap; }
+  .scroll table.price-table { min-width:0; width:100%; }
+  .price-table td, .price-table th { white-space:normal; }
+  @media (max-width:560px) {
+    .price-table td, .price-table th { padding-left:6px; padding-right:6px; font-size:14px; }
+    .price-table .wide { display:none; }
+  }
+  .pill.bad { background:var(--loss); } .pill.mid { background:#8a6a14; } .pill.good { background:var(--gain); }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-bar">
+    <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+    <nav class="site-nav" aria-label="Pages">
+      <a class="nav-map" href="index.html">Map</a>
+      <a href="desk.html">Trader desk</a>
+      <a href="settlement.html">Settlement check</a>
+      <a href="prices.html" aria-current="page">Price check</a>
+    </nav>
+  </div>
+  <p class="simnote" role="note">Simulated demo, not launched. No real money, and quotes come from simulated market makers.</p>
+</header>
+<div class="painted">
+<div class="wrap title-block">
+  <h1 class="long">Did these prices hold up on past years?</h1>
+  <p class="lede">We priced past years using only the weather known before each sale, then checked what happened. Nobody traded, and no market maker has agreed to these prices.</p>
+</div>
+</div>
+<main class="wrap">
+  <div id="state" class="card" aria-live="polite"><p>Loading the results...</p></div>
+  <div id="results" hidden>
+    <section class="card answer" aria-labelledby="h-ans">
+      <h2 id="h-ans">The plain answer</h2>
+      <div id="answer"></div>
+    </section>
+    <section class="card" aria-labelledby="h-hazard">
+      <h2 id="h-hazard">By kind of cover</h2>
+      <p class="hint">"Paid per $1" is what the simulated seller paid out for each $1 it collected. Above $1.00 it lost money. The range comes from resampling whole years, and with this few years it is rough.</p>
+      <div class="scroll"><table id="hazards" class="price-table"><thead><tr><th>Cover</th><th class="wide">Contracts</th><th>Paid per $1</th><th>Range</th><th>Reading</th></tr></thead><tbody></tbody></table></div>
+    </section>
+    <section class="card" aria-labelledby="h-year">
+      <h2 id="h-year">By year</h2>
+      <div class="scroll"><table id="years" class="price-table"><thead><tr><th>Year</th><th>Contracts</th><th>Paid per $1</th></tr></thead><tbody></tbody></table></div>
+    </section>
+    <section class="card" aria-labelledby="h-city">
+      <h2 id="h-city">By city</h2>
+      <div class="scroll"><table id="cities" class="price-table"><thead><tr><th>City</th><th class="wide">Contracts</th><th>Paid per $1</th><th>Range</th><th>Reading</th></tr></thead><tbody></tbody></table></div>
+    </section>
+    <section class="card" aria-labelledby="h-limits">
+      <h2 id="h-limits">What this test can't show</h2>
+      <ul class="caveats">
+        <li>A buyer who picks their spots beats these prices. In a wider test on 64 cities, a buyer using only free data and recent weather bought the contracts that looked cheap. On those, the seller paid out about $1.21 per $1. We don't have a price that stops that.</li>
+        <li>Forecasts aren't in it. Prices in this build come from past weather only. A buyer with a good forecast could do better than that, and we couldn't measure by how much.</li>
+        <li>It settles on the same data it prices from. A real contract would have to settle on one source, and our <a href="settlement.html">settlement check</a> shows NASA POWER data and weather stations often pay on different days.</li>
+        <li>One data source: NASA POWER, a grid about 50 km wide. Each price uses only the latest 10 years before the sale. The data may also have level shifts in it, which may be the source changing rather than the weather.</li>
+        <li>Wind cover uses the day's top wind speed. Gusts are not measured in this build. Real gusts are stronger, so a wind line here is not a gust line.</li>
+        <li>The book is equal parts of every city, kind of cover and start date, bought by someone with no view. Real buyers wouldn't look like that.</li>
+        <li>NASA POWER is daily, so one-hour and three-hour rain bursts aren't in the table. The demo doesn't offer them.</li>
+      </ul>
+    </section>
+    <section class="card answer" id="vault" aria-labelledby="h-vault">
+      <h2 id="h-vault">The small vault: $1 for every $1</h2>
+      <p class="lead">The simulated vault starts at full collateral: $1 set aside for every $1 of cover it stands behind.</p>
+      <p>That means it can always pay what it owes. It doesn't mean it can't lose money: a bad run shrinks what it can back, and it would have to stop taking on more.</p>
+      <p>We tried smaller amounts in simulation, for a vault holding 15 contracts across 5 cities. The amount needed to get through a bad year depends on who is buying:</p>
+      <div class="scroll"><table class="price-table"><thead><tr><th>Who is buying, and on what data</th><th>Needed per $1 of cover</th></tr></thead><tbody>
+        <tr><td class="wrapok">Buyers with no view, seller keeps its margin (best case)</td><td>$0.24</td></tr>
+        <tr><td class="wrapok">Same buyers, seller's margin gone</td><td>$0.40</td></tr>
+        <tr><td class="wrapok">Same contracts, measured on weather stations</td><td>$0.46</td></tr>
+        <tr><td class="wrapok">Buyers who pick their spots</td><td>$0.97</td></tr>
+        <tr><td class="wrapok">All in one city and one kind of cover</td><td>$1.44</td></tr>
+      </tbody></table></div>
+      <p class="hint">These are for a roughly 1-in-100 bad year in a simulation, and that many years of data don't exist here, so treat them as rough. These figures use the earlier price formula on NASA data. The last row is above $1 because that test keeps selling after losses. A fully backed vault would stop instead.</p>
+      <p>So we start at $1 per $1, not at the best case. In this demo the vault holds <span id="vault-cash"></span> of made-up money. No investor or market maker has put up anything or agreed to anything.</p>
+    </section>
+  </div>
+    <section class="card" id="data-sources" aria-labelledby="h-sources">
+      <h2 id="h-sources">Data sources</h2>
+      <ul class="caveats">
+        <li>Past weather: NASA POWER, daily values for each place. These data were obtained from the NASA Langley Research Center (LaRC) POWER Project funded through the NASA Earth Science/Applied Science Program.</li>
+        <li>Place search: GeoNames (<a href="https://www.geonames.org/">geonames.org</a>), used under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 licence (CC BY 4.0)</a>. We use a cut-down copy of its list of cities.</li>
+        <li>Weather stations (settlement check only): NOAA GHCN-Daily.</li>
+        <li>Prices in this build come from past weather only. No weather forecast is used.</li>
+      </ul>
+    </section>
+</main>
+<div class="harbour" aria-hidden="true"></div>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+      <p>Simulated demo, not launched. No real money, and quotes come from simulated market makers.</p>
+    </div>
+    <div class="foot-legal">
+      <p>Past weather in this demo comes from historical gridded data, not a live feed. Radar isn't used. Not insurance, not an offer.</p>
+      <p>Nothing here is advice or an offer.</p>
+    </div>
+    <div class="foot-links">
+      <p><a href="settlement.html">How well does this data match stations?</a></p>
+      <p>Map data from Natural Earth and NOAA.</p>
+      <p><a href="prices.html#data-sources">Data sources and credits</a></p>
+    </div>
+  </div>
+</footer>
+<script type="module" src="prices.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-# 13 POLISH SUMMARY: hosted demo polish, 2026-09-30. Done, uncommitted.
+# 13 POLISH SUMMARY: hosted demo polish, 2026-09-30, opus55-high. Done, uncommitted.
 
 **1. Engine: the tail charge now depends on the strike** (SPEC §18 entry "tail charge made strike-dependent", 2026-09-30; one-line pointers added in §6.6 and §7.3).
 - `src/wi/engine/pricing.py`: new `tail_charge`, `tail_spreads`, `station_basis_windows`, plus a `tail_windows=` kwarg on `price_policy`. The rule applies only when the whole range lies beyond the end rung's v (put `hi ≤ v_bot`, call `lo ≥ v_top`): `tail = max(units·TICK, min(v0 charge, units·p_end·mean_i u(y_i)))`, with `y_i` = each basis value's distance from its own 60-day finalised window mean. A policy with a basis market uses its own window. A policy AT the settlement station (NYC) pools every PAIR window on that station (LGA/JFK/EWR/TTN). Other policies keep the v0 formula.

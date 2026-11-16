@@ -1,9 +1,15 @@
+## Current overlay — 2026-11-16 (supersedes everything below)
+
+The product is now the RFQ venue (`apps/venue`), live as a public testnet since 2026-11-12. The current one-page status is `docs/STATUS.md`. The sections below (the 2026-10-01 recovery and the original 18-phase plan) are history.
+Open: PR #1 (COLD NO tier B), PR #2 (outside makers by key + ops kit). Owner gates: merge and deploy, admit makers, counsel, decks.
+
 ## Recovery position — 2026-10-01 (authoritative current overlay)
 
 **Status (2026-10-02):** Phase 3 PRISM re-pull DONE (ran 06:21-08:27Z, exit 0; deviation 1 resolved; numbers re-generated and hand-written text brought in line, see .planning/phases/03-geography-residual-bakeoff/03-REPULL-SUMMARY.md). Verdicts hold: rain winner G1-P (now +0.229 on 26/26), temperature none survives. One gap open: PRISM tmax 2026-08-01 disc gap-fill (one file; not before 2026-10-03T08:33Z). Phase 17 still waits on the owner.
 **Current phase/queue:** 3 re-pull done, tmax 2026-08-01 gap-fill open (deviation 6); 17 owner/testnet/recorder gates (waits on owner); 18 economics.
-**Next action:** Seat reviews and commits the re-pull text changes; republish slide S-G (id `sg`) in both decks; after 2026-10-03T08:33Z run the gap-fill (03-SUMMARY deviation 6).
+**Next action:** Seat reviews and commits the re-pull text changes; republish slide S-G (id `sg`) in both decks; after 2026-10-03T08:33Z run the gap-fill (03-SUMMARY deviation 6). Otherwise read [recovery entry](RECOVERY-2026-10-01.md); do not execute automatically.
 **Resume file:** .planning/RECOVERY-2026-10-01.md
+**Owner gates:** Owner testnet/Square actions; repull/republish only on resume. Historical one-shot Claude cron is not durable or current restart permission.
 
 ## Current Position
 
@@ -30,6 +36,7 @@ See: .planning/PROJECT.md (updated 2026-09-30)
 Phase: 1 of 17 (Data foundation), with 7, 8, 14, 15 in the same wave
 Plan: Not started
 Status: RESUMED 2026-09-30T23:11:02Z (owner typed "tell all other agents to now resume"). Autonomous scope complete; Phase 3 re-pull gated by PRISM (free from 2026-10-01 07:00Z; cron 1cd63314 at 15:47Z will run it); Phase 17 waits on owner. Nothing running, tree clean.
+Last activity: 2026-09-30T23:28:15Z — owner ruling: all workers via Qasim CLI account (scripts/qrun.sh); Agent-tool workers stopped. Phase 3 re-pull cron moved to 2026-10-01 03:17 EDT (07:17Z, after PRISM Pacific-midnight reset) and will dispatch through qrun.sh.
 
 Progress: ░░░░░░░░░░ 0%
 

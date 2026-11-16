@@ -1,0 +1,27 @@
+                             0           1                    2                    3
+engine                    demo        demo                patch                patch
+period          all test years     2015 on       all test years              2015 on
+cities                      33          33                   33                   33
+contracts               143398      100869               144218               101399
+hit                      0.186       0.192                0.169                0.176
+p                        0.154       0.153                0.151                 0.15
+ask                      0.196       0.196                0.186                0.185
+lr                       0.944        0.98                0.908                 0.95
+lo                       0.902       0.937                0.862                0.905
+hi                       0.991       1.029                0.957                0.999
+lo2                      0.893       0.921                 0.85                0.889
+hi2                      0.999       1.041                0.968                1.013
+verdict    maker made a margin  can't tell  maker made a margin  maker made a margin
+h_burst1h                1.165        1.28                 1.18                1.292
+h_burst3h                 1.07       1.131                1.042                1.099
+h_calm                   0.861       0.854                0.873                0.881
+h_cold                   0.774       0.779                 0.66                0.687
+h_drought                0.701       0.668                 0.64                0.609
+h_dry                    0.727       0.711                0.691                0.672
+h_heat                   1.185       1.333                1.109                1.274
+h_monsoon                1.266       1.316                1.169                1.234
+h_rain                   0.985       1.006                0.951                0.971
+h_snow                   0.697       0.659                 0.76                 0.75
+h_swing                  0.934       0.958                0.947                 0.98
+h_wind                   0.871        0.92                 0.89                0.945
+PEAK-RSS-MB 218 limit 1400 rc 0

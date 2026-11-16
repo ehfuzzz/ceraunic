@@ -1,0 +1,10 @@
+2026-11-13T01:59:30Z start; versions 3.12.16 1.26.4 2.2.2 14.0.2
+2026-11-13T01:59:30Z code sha256 e6cd3cee84d2a7e8
+2026-11-13T01:59:30Z fake noedge start
+2026-11-13T02:09:17Z fake noedge rc=0 PEAK-RSS-MB 575 limit 1400 rc 0
+2026-11-13T02:09:17Z fake edge start
+2026-11-13T02:20:05Z fake edge rc=0 PEAK-RSS-MB 547 limit 1400 rc 0
+2026-11-13T02:20:05Z fake plant start
+2026-11-13T02:20:13Z fake plant rc=0 PEAK-RSS-MB 203 limit 1400 rc 0
+2026-11-13T02:20:13Z real driver start
+2026-11-13T02:30:56Z finish: DRIVER rc=0 DONE

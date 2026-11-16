@@ -1,0 +1,11 @@
+[noedge] a13_book.py rc 0 | A13-BOOK-DONE
+[noedge] a13_fit.py rc 0 | A13-FIT-DONE
+[noedge] a14_feat.py rc 0 | A14-FEAT-DONE
+[noedge] a14_check.py pre rc 0 | a13_check pre: ACCOUNTING-OK on 3 stations |   a13_check pre: CLOCK-OK forecast rows checked 5921640 |   a13_check pre: DELETE-THE-FUTURE-OK rows compared 2196 cases 18 |   a13_check pre: KEYS-OK stations 8 |   a13_check pre: PARITY-OK rows 2160 |   a13_check pre: A13-CHECK-PRE-OK | KEYS-OK A14 feature tables 8 stations; nb equals part 2 NBE_b on 904176 rows; xb run equals MEX m0 run on 904176 rows | CLOCK-OK A14 run columns checked 11752344 (NBE maker run + 2 h + staleness, 6-hour sensitivity, B4 runs at or before the sale, MEX piece run + 6 h + staleness) | DELETE-THE-FUTURE-OK A14 feature rows compared 549 sale days 18 station-years [('FKG', 2020), ('FKG', 2021), ('FKG', 2018)] | A14-CHECK-PRE-OK
+[noedge] a14_fit.py rc 0 | A14-FIT-DONE
+[noedge] a14_check.py post rc 0 | FIT-AUDIT-OK F4 heat 7 [2015, 2016] models 63 | PARITY-OK M3 fresh equals part 2's B3 chance on 1901592 scored rows (largest gap under 2e-6) | DELETE-THE-FUTURE-CHANCE-OK scored rows compared 1647 (each: M3 at 6 runs, the 6-hour row, MEX piece at 4 staleness, M3e both sides at 4 staleness, B4) | ACCOUNTING-OK station x maker cases 6 | CONTROL-OK cells with 2,000+ fires: 28 of 28 largest absolute mean, points: 0.72 | A14-CHECK-POST-OK
+[noedge] a14_score.py rc 0 | A14-SCORE-DONE 19992
+  WRONG no edge: B4 against M3 and M3e, every lead, hazards pooled: never 100+ taken with lower bound above 100%, picked-off points under 5 | got {'b4_cells': 14, 'b4_firing_100': 12, 'b4_lo_max': 1.165, 'b4_pick_max': 10.99, 'b2_cells': 42, 'b2_firing_100': 36, 'b2_lo_max': 0.971, 'per_cell_b4_lost': 2, 'per_cell_b2_lost': 8, 'per_cells': 567}
+A14-FAKE-FAILED: no edge: B4 against M3 and M3e, every lead, hazards pooled: never 100+ taken with lower bound above 100%, picked-off points under 5
+PEAK-RSS-MB 1032 limit 1400 rc 1
+rc=1

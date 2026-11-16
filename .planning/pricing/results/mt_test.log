@@ -1,0 +1,28 @@
+PROVISIONAL until the pinned era5 arm reports. Simulation only: no real maker, buyer, fill or trade.
+07:20:59Z arms ['E', 'P', 'EP']
+CLOCK-AND-SETS-OK {'E': 100869, 'P': 80365, 'EP': 100869}
+KNOWN-ANSWERS oracle 1.0 shuffled picked-off pts {'E3': -0.15, 'E5h': -0.02, 'E9b': -0.12}
+shared demo 79133 cities 33 hazards 10
+shared patch 79837 cities 33 hazards 10
+07:21:07Z block A E demo 100869
+07:21:26Z done A E demo 18 s
+07:21:27Z block A EP demo 100869
+07:21:46Z done A EP demo 18 s
+07:21:47Z block B E demo 79133
+07:22:02Z done B E demo 14 s
+07:22:03Z block B P demo 79133
+07:22:23Z done B P demo 20 s
+07:22:24Z block B EP demo 79133
+07:22:39Z done B EP demo 14 s
+07:22:40Z block A E patch 101399
+07:22:53Z done A E patch 12 s
+07:22:54Z block A EP patch 101399
+07:23:07Z done A EP patch 12 s
+07:23:08Z block B E patch 79837
+07:23:18Z done B E patch 9 s
+07:23:19Z block B P patch 79837
+07:23:35Z done B P patch 16 s
+07:23:36Z block B EP patch 79837
+07:23:46Z done B EP patch 9 s
+MT-DONE test
+PEAK-RSS-MB 475 limit 1000 rc 0

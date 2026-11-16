@@ -39,7 +39,7 @@ WT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WT / "src"))
 from wi.pool.scenarios import fit_proxy  # noqa: E402
 
-MAIN = Path("data")
+MAIN = Path("/Users/ehfuzzz/Desktop/weather-insurance/data")
 OUT = WT / "reports" / "orfe-t5"
 SERIES = {"NYC": "KXHIGHNY", "MDW": "KXHIGHCHI", "MIA": "KXHIGHMIA"}
 TZ = {"NYC": "America/New_York", "MDW": "America/Chicago", "MIA": "America/New_York"}

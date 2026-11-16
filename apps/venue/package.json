@@ -1,0 +1,12 @@
+{
+  "name": "ceraunic-venue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Weather-risk RFQ venue prototype. Test dollars only, simulated clock over past weather. Not deployed.",
+  "scripts": {
+    "start": "node server.js",
+    "start:live": "node server.js --mode live",
+    "test": "node --test"
+  }
+}

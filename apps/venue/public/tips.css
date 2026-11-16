@@ -1,0 +1,30 @@
+/* The "i" tip (tip.js) and the "Use my location" row of the Where field (where.js). Reads the colour and size variables of
+   app.css, so the light and the dark look both work. Load after app.css. */
+
+.tip { display: inline-block; position: relative; vertical-align: baseline; font-weight: 400; letter-spacing: normal; text-transform: none; white-space: normal; }
+.tip .tip-btn {
+  appearance: none; position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  width: 18px; height: 18px; margin: 0; padding: 0; vertical-align: -3px;
+  font: italic 700 12px/1 var(--serif); color: var(--text-2); background: transparent;
+  border: 1px solid var(--line); border-radius: 50%; cursor: help;
+}
+/* A bigger area to press with a finger, without a bigger look. */
+.tip .tip-btn::before { content: ""; position: absolute; inset: -7px; }
+.tip .tip-btn:hover, .tip .tip-btn[aria-expanded="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+
+.tip .tip-pop {
+  position: fixed; left: 0; top: 0; z-index: 60; box-sizing: border-box; width: max-content; max-width: min(280px, calc(100vw - 16px));
+  padding: 8px 10px; text-align: left; white-space: normal; overflow-wrap: anywhere; cursor: default;
+  font: 400 max(13px, var(--fs-sm))/1.45 var(--font); color: var(--text); background: var(--field);
+  border: 1px solid var(--text-2); border-radius: var(--radius); box-shadow: 0 4px 14px rgb(0 0 0 / .2);
+}
+.tip .tip-pop a { color: inherit; }
+@media (prefers-reduced-motion: no-preference) {
+  .tip .tip-pop { animation: tip-in .12s ease-out; }
+}
+@keyframes tip-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* The Where field: a button under the input, and one line about it. */
+.where-here-box { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 8px; }
+.where-here { flex: none; }
+.where-hint { margin: 0; font-size: var(--fs-sm); color: var(--text-2); }

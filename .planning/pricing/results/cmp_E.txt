@@ -1,0 +1,16 @@
+Same dates, same city. Gap = default minus era5. A shift in the gap at the date, with era5 itself steady, means the default model changed. Seasons differ across each date, so read the gap, not the level.
+jump      field    gap before  gap after   shift  cities  shift all same sign
+2017-01-01 gust          0.00       4.86    4.86       3                False
+2017-01-01 r1h           0.00       0.12    0.12       3                 True
+2017-01-01 rain          0.00       0.14    0.14       3                False
+2017-01-01 tmax         -0.22       0.03    0.25       3                 True
+2017-01-01 tmin         -0.67      -1.16   -0.48       3                 True
+2017-01-01 wind          0.01       4.94    4.93       3                 True
+2024-11-01 gust          4.49       0.76   -3.74       3                 True
+2024-11-01 r1h           0.53       0.13   -0.40       3                 True
+2024-11-01 rain          0.61       0.03   -0.59       3                 True
+2024-11-01 tmax          0.65       0.11   -0.55       3                 True
+2024-11-01 tmin         -1.04      -0.10    0.94       3                 True
+2024-11-01 wind          4.34      -3.75   -8.09       3                 True
+CMP-READ-DONE
+PEAK-RSS-MB 2 limit 1400 rc 0

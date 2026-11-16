@@ -29,3 +29,5 @@
 - US-person open-wallet trading of the residual: "Keep open wallets" — the open-auction ruling stands; the memo's hybrid item 4 is NOT adopted; counsel is asked to test it.
 - Main Brain Upstash token exposure: "Leave it" — owner accepts; item closed as owner-accepted.
 
+## Worker account ruling 2026-09-30T23:28:15Z (relayed from the hl-mm seat, confirmed here by the owner: "Yes, all workers via Qasim's CLI")
+- Pause worker execution on the owner's account. Every worker runs as a headless `claude -p` on the CLI login (Qasim Omer's account, ~/.local/bin/claude, default ~/.claude config) through the dispatcher scripts/qrun.sh (copy of the hl-mm qrun.sh; logs in $QRUN_SCRATCH/q/<name>.log, marker QRUN-DONE; file inbox $QRUN_SCRATCH/q/inbox/<name>.txt). Seat sessions orchestrate only: no Agent-tool workers. Headless workers appear in ListAgents as peer sessions and can be messaged by name.

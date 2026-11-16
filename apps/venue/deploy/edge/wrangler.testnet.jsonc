@@ -1,0 +1,16 @@
+// The Worker in front of the public testnet. New project name, so it cannot replace anything.
+// Its only address is the custom domain below (the workers.dev address and preview addresses are off).
+//
+// One-time setup, then deploy (from apps/venue/deploy/edge):
+//   wrangler vpc service create ceraunic-testnet --type http --tunnel-id <tunnel on the box> --ipv4 127.0.0.1 --http-port 8796
+//   put the service id it prints into "service_id" below
+//   wrangler deploy --config wrangler.testnet.jsonc
+{
+  "name": "ceraunic-testnet",
+  "main": "./worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "testnet.ceraunic.com", "custom_domain": true }],
+  "vpc_services": [{ "binding": "TESTNET", "service_id": "01a1cd4b-56f9-7ad1-bb20-c5da51837d49" }]
+}

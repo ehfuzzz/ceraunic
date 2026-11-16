@@ -1,4 +1,4 @@
-# 13-RAIN SUMMARY: rain cover end to end, 2026-09-30. Live, uncommitted.
+# 13-RAIN SUMMARY: rain cover end to end, 2026-09-30, opus55-high. Live, uncommitted.
 
 **What shipped.** Rain is now a live product at https://wi-portal.vercel.app. You pick "Rainy days" and set a dollar amount. The cover pays that amount on each covered day the metro's Kalshi rain station reports rain in its NWS CLI (Central Park, O'Hare, Miami Intl), and a trace counts as rain.
 - **Engine.**

@@ -1,0 +1,5 @@
+[plant] a14_feat.py rc 0 | A14-FEAT-DONE
+[plant] a14_check.py pre rc 4 | a13_check pre: ACCOUNTING-OK on 3 stations |   a13_check pre: CLOCK-OK forecast rows checked 5921640 |   a13_check pre: DELETE-THE-FUTURE-OK rows compared 2196 cases 18 |   a13_check pre: KEYS-OK stations 8 |   a13_check pre: PARITY-OK rows 2160 |   a13_check pre: A13-CHECK-PRE-OK | KEYS-OK A14 feature tables 8 stations; nb equals part 2 NBE_b on 904176 rows; xb run equals MEX m0 run on 904176 rows | CHECK-FAIL clock: a run later than its rule allows FKA n0 112020
+  ok   planted leak (n0 may read a run 12 h after the sale): the clock check stops it | got ['CHECK-FAIL clock: a run later than its rule allows FKA n0 112020']
+A14-FAKE-OK
+PEAK-RSS-MB 233 limit 1400 rc 0

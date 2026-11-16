@@ -1,0 +1,98 @@
+2026-11-03T23:14:20Z driver up pid 50814, waiting for start epoch 1793750460
+2026-11-04T00:05:03Z lapgov wait before pull
+2026-11-04T00:06:05Z lapgov wait before pull
+2026-11-04T00:07:06Z lapgov wait before pull
+2026-11-04T00:08:07Z lapgov wait before pull
+2026-11-04T00:09:09Z lapgov wait before pull
+2026-11-04T00:10:10Z lapgov wait before pull
+2026-11-04T00:11:12Z lapgov wait before pull
+2026-11-04T00:12:13Z lapgov wait before pull
+2026-11-04T00:13:14Z lapgov wait before pull
+2026-11-04T00:14:16Z lapgov wait before pull
+2026-11-04T00:15:17Z lapgov wait before pull
+2026-11-04T00:16:18Z lapgov wait before pull
+2026-11-04T00:17:20Z lapgov wait before pull
+2026-11-04T00:18:21Z lapgov wait before pull
+2026-11-04T00:19:22Z lapgov wait before pull
+2026-11-04T00:20:24Z lapgov wait before pull
+2026-11-04T00:21:25Z lapgov wait before pull
+2026-11-04T00:22:26Z lapgov wait before pull
+2026-11-04T00:23:28Z lapgov wait before pull
+2026-11-04T00:24:29Z lapgov wait before pull
+2026-11-04T00:25:30Z lapgov wait before pull
+2026-11-04T00:26:32Z lapgov wait before pull
+2026-11-04T00:27:33Z lapgov wait before pull
+2026-11-04T00:28:34Z lapgov wait before pull
+2026-11-04T00:29:35Z lapgov wait before pull
+2026-11-04T00:30:37Z lapgov wait before pull
+2026-11-04T00:31:38Z lapgov wait before pull
+2026-11-04T00:32:39Z lapgov wait before pull
+2026-11-04T00:33:41Z lapgov wait before pull
+2026-11-04T00:34:42Z lapgov wait before pull
+2026-11-04T00:35:44Z lapgov wait before pull
+2026-11-04T00:36:45Z lapgov wait before pull
+2026-11-04T00:37:46Z lapgov wait before pull
+2026-11-04T00:38:48Z lapgov wait before pull
+2026-11-04T00:39:49Z lapgov wait before pull
+2026-11-04T00:40:51Z lapgov wait before pull
+2026-11-04T00:41:53Z lapgov wait before pull
+2026-11-04T00:42:55Z lapgov wait before pull
+2026-11-04T00:43:56Z lapgov wait before pull
+2026-11-04T00:44:58Z lapgov wait before pull
+2026-11-04T00:45:59Z lapgov wait before pull
+2026-11-04T00:47:00Z lapgov wait before pull
+2026-11-04T00:48:02Z lapgov wait before pull
+2026-11-04T00:49:03Z lapgov wait before pull
+2026-11-04T00:50:04Z lapgov wait before pull
+2026-11-04T00:51:06Z lapgov wait before pull
+2026-11-04T00:52:07Z lapgov wait before pull
+2026-11-04T00:53:08Z lapgov wait before pull
+2026-11-04T00:54:10Z lapgov wait before pull
+2026-11-04T00:55:11Z lapgov wait before pull
+2026-11-04T00:56:13Z lapgov wait before pull
+2026-11-04T00:57:14Z lapgov wait before pull
+2026-11-04T00:58:16Z lapgov wait before pull
+2026-11-04T00:59:17Z lapgov wait before pull
+2026-11-04T01:00:19Z lapgov wait before pull
+2026-11-04T01:01:20Z lapgov wait before pull
+2026-11-04T01:02:22Z lapgov wait before pull
+2026-11-04T01:03:23Z lapgov wait before pull
+2026-11-04T01:04:24Z lapgov wait before pull
+2026-11-04T01:05:26Z lapgov wait before pull
+2026-11-04T01:06:27Z lapgov wait before pull
+2026-11-04T01:07:29Z lapgov wait before pull
+2026-11-04T01:08:30Z lapgov wait before pull
+2026-11-04T01:09:32Z lapgov wait before pull
+2026-11-04T01:10:33Z lapgov wait before pull
+2026-11-04T01:11:35Z lapgov wait before pull
+2026-11-04T01:12:37Z lapgov wait before pull
+2026-11-04T01:13:39Z lapgov wait before pull
+2026-11-04T01:14:40Z lapgov wait before pull
+2026-11-04T01:15:41Z lapgov wait before pull
+2026-11-04T01:16:43Z lapgov wait before pull
+2026-11-04T01:17:45Z lapgov wait before pull
+2026-11-04T01:18:46Z lapgov wait before pull
+2026-11-04T01:19:48Z lapgov wait before pull
+2026-11-04T01:20:50Z lapgov wait before pull
+2026-11-04T01:21:53Z lapgov wait before pull
+2026-11-04T01:22:55Z lapgov wait before pull
+2026-11-04T01:23:58Z lapgov wait before pull
+2026-11-04T01:25:00Z lapgov wait before pull
+2026-11-04T02:36:32Z driver up pid 3955, waiting for start epoch 1793750460
+2026-11-04T02:36:34Z START pull
+2026-11-04T03:10:19Z driver up pid 28931, waiting for start epoch 1793750460
+2026-11-04T03:10:20Z lapgov wait before pull
+2026-11-04T03:10:54Z driver up pid 29262, waiting for start epoch 1793750460
+2026-11-04T03:10:54Z START pull
+2026-11-04T04:52:02Z END pull rc=0 PEAK-RSS-MB 179 limit 1400 rc 0
+2026-11-04T04:52:03Z START book-E
+2026-11-04T04:53:25Z END book-E rc=0 PEAK-RSS-MB 259 limit 1400 rc 0
+2026-11-04T04:53:27Z START book-E21
+2026-11-04T04:54:51Z END book-E21 rc=0 PEAK-RSS-MB 246 limit 1400 rc 0
+2026-11-04T04:54:52Z START q1-E
+2026-11-04T04:54:58Z END q1-E rc=0 PEAK-RSS-MB 570 limit 1400 rc 0
+2026-11-04T04:55:00Z START cmp-read
+2026-11-04T04:55:01Z END cmp-read rc=0 PEAK-RSS-MB 2 limit 1400 rc 0
+2026-11-04T04:55:02Z START patch-E
+2026-11-04T04:55:04Z END patch-E rc=0 PEAK-RSS-MB 218 limit 1400 rc 0
+2026-11-04T04:55:04Z ARM-E-DONE

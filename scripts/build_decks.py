@@ -1,7 +1,7 @@
 """Compose the two deck outlines from shared slide blocks so shared slides are verbatim."""
 from pathlib import Path
 
-OUT = Path("reports/pitch")
+OUT = Path("/Users/ehfuzzz/Desktop/weather-insurance/reports/pitch")
 
 KEYS = """**Source shorthand** (every number on a slide names one of these):
 - **E1** = `reports/eval-01/results.json` (Phase 2, station hedge quality)

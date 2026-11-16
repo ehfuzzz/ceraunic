@@ -1,0 +1,104 @@
+import json,sys
+W,S,OUT=sys.argv[1:]
+B=json.load(open(W+'/backtest.json')); P=B['pooled']; R=B['rows']; E=B['extra_heat_cold_model_own_percentile']; ST=[s for s in B['stations'] if not s.get('sensitivity')]; H={x['city']:x for x in B['rain_burst']['stations']}
+pc=lambda x,d=0: 'n/a' if x is None else f"{100*x:.{d}f}%"
+ci=lambda c,d=0: 'n/a' if not c else f"{100*c[0]:.{d}f}-{100*c[1]:.{d}f}%"
+LAB={'heat':'Heat','cold':'Cold','wet':'Wet day','dry':'Dry week','snow':'Snow day'}
+def pick(k): # main headline result: aligned for rain contracts, same as shift 0 for temperature in almost all cities
+    return P[k]['aligned']
+ny,mi,sg=H['newyork'],H['miami'],H['singapore']
+PM=lambda k,w='aligned':P[k][w]['p_model_given_station']
+SH=lambda k,w='aligned':P[k][w]['mismatch_share_of_pay_days']
+L=[]
+A=L.append
+A('# Settlement backtest: gridded model data vs one station\n')
+A('Simulated demo research. Nothing here is live and no real money is involved.\n')
+A('## The answer\n')
+A(f"Settling on gridded model data would often pay differently from settling on the nearest station. Counted over all days the two disagree on only {pc(P['heat']['shift0']['mismatch'])} to {pc(P['dry']['shift0']['mismatch'])} of days (snow about 1%, New York only), but that is because these events are rare. On the days at least one of them pays, they disagree {pc(SH('cold','shift0'))} of the time for cold, {pc(SH('heat','shift0'))} for heat, {pc(SH('dry'))} for dry weeks and {pc(SH('wet'))} for wet days (rain figures with the day label lined up).\n")
+A(f"When the station pays, the model also pays: heat {pc(PM('heat','shift0'))}, cold {pc(PM('cold','shift0'))}, wet day {pc(PM('wet','shift0'))} as dated ({pc(PM('wet'))} once the day label is lined up), dry week {pc(PM('dry'))}. Snow is {pc(PM('snow','shift0'))}, but only New York could be tested.\n")
+A(f"This does not say the model is wrong. A mismatch only says the two differ; this test cannot say which one is right.\n")
+A(f"Much of the temperature gap is level, not timing. The model reads cooler than these stations in most cities, so a threshold copied from a station under-pays heat and over-pays cold. If the threshold is set at the model's own 90th or 10th percentile instead, P(model pays | station pays) goes to {pc(E['heat']['p_model_given_station'])} for heat and {pc(E['cold']['p_model_given_station'])} for cold. This was tried after the first look and uses the same years to set the threshold, so treat it as a lead, not a result.\n")
+c=lambda k:P['ctl_'+k]
+A(f"A second nearby station is closer to the first station than the model is, on the same days in 6 cities (P of paying when the first station pays): heat {pc(c('heat')['second_vs_first']['p_model_given_station'])} vs model {pc(c('heat')['model_vs_first']['p_model_given_station'])}, wet day {pc(c('wet')['second_vs_first']['p_model_given_station'])} vs {pc(c('wet')['model_vs_first']['p_model_given_station'])}, dry week {pc(c('dry')['second_vs_first']['p_model_given_station'])} vs {pc(c('dry')['model_vs_first']['p_model_given_station'])}. But stations are not one truth either: the second station still misses 3 in 10 of the first station's wet days.\n")
+A(f"**Rain bursts: the model smooths them, plainly. Burst contracts cannot settle on this data as is.** When a real gauge recorded at least 10 mm in one hour, the model showed at least 10 mm in any hour that day only {pc(ny['P_model_r1h_ge10_given_gauge_ge10']['p'])} of the time in New York ({ci(ny['P_model_r1h_ge10_given_gauge_ge10']['ci'])}) and {pc(mi['P_model_r1h_ge10_given_gauge_ge10']['p'])} in Miami ({ci(mi['P_model_r1h_ge10_given_gauge_ge10']['ci'])}). On the top 20 gauge bursts, the highest model hour of the whole day is about {pc(ny['top20']['ratio_day_peak']['median'])} of the gauge peak in New York and {pc(mi['top20']['ratio_day_peak']['median'])} in Miami.\n")
+nr=[r for r in R if r['status']=='not_enough_data']
+none=[s['city'] for s in ST if not any(r['city']==s['city'] and r['status']=='ok' for r in R)]
+A(f"The biggest limit is station data outside the US: {len(nr)} of 80 city x contract rows are \"not enough data\" and {', '.join(x.title() for x in none)} have no testable contract at all. London cannot be tested on heat or cold. That is a limit of this free archive, not proof those cities lack stations.\n")
+A('## Pooled results\n')
+A('Pooled = all testable days added up. Two intervals: "months" resamples year-months (as briefed); "cities + months" also resamples cities, is wider, and is the fairer one to quote if you mean cities in general. Cities were hand-picked, not random.\n')
+A('| Contract | Cities | Mismatch, all days (months) | Disagree share of pay days (months; cities + months) | P(model pays given station pays) (months; cities + months) | P(station pays given model pays) (months) | Lowest to highest city |')
+A('|---|---|---|---|---|---|---|')
+for k in('heat','cold','wet','dry','snow'):
+    for w,lab in(('shift0','as dated'),('aligned','day label lined up')):
+        if w=='aligned' and k in('heat','cold','snow'): continue
+        a=P[k][w]; y=a['ci_year_month']; z=a['ci_city_and_year_month']; pr=[x[1] for x in a['per_city_p_model_given_station_and_mismatch'] if x[1] is not None]
+        lo=min(a['per_city_p_model_given_station_and_mismatch'],key=lambda x:x[1]); hi=max(a['per_city_p_model_given_station_and_mismatch'],key=lambda x:x[1])
+        A(f"| {LAB[k]} ({lab}) | {a['n_cities']} | {pc(a['mismatch'],1)} ({ci(y['mismatch'],1)}) | {pc(a['mismatch_share_of_pay_days'])} ({ci(y['mismatch_share_of_pay_days'])}; {ci(z['mismatch_share_of_pay_days'])}) | {pc(a['p_model_given_station'])} ({ci(y['p_model_given_station'])}; {ci(z['p_model_given_station'])}) | {pc(a['p_station_given_model'])} ({ci(y['p_station_given_model'])}) | {lo[0]} {pc(lo[1])}, {hi[0]} {pc(hi[1])} |")
+A('')
+n=P['wet']['aligned_no_flagged']; d=P['dry']['aligned_no_flagged']
+A(f"Without stations whose rain failed a sanity check: wet day {pc(n['p_model_given_station'])} ({ci(n['ci_year_month']['p_model_given_station'])}; {ci(n['ci_city_and_year_month']['p_model_given_station'])}) over {n['n_cities']} cities; dry week {pc(d['p_model_given_station'])} ({ci(d['ci_year_month']['p_model_given_station'])}; {ci(d['ci_city_and_year_month']['p_model_given_station'])}) over {d['n_cities']} cities.\n")
+A('Reading against the rules fixed before the run (lower months bound on P(model pays | station pays), as dated or lined up):\n')
+for k in('heat','cold','wet','dry','snow'):
+    lb=max(P[k]['shift0']['ci_year_month']['p_model_given_station'][0],P[k]['aligned']['ci_year_month']['p_model_given_station'][0])
+    v='tracks the station' if lb>=.8 else 'partly' if lb>=.5 else 'does not track'
+    A(f"- {LAB[k]}: lower bound {pc(lb)} = {v}"+(' (New York only, so this does not generalise)' if k=='snow' else ''))
+A(f"- Burst contracts: New York {pc(ny['P_model_r1h_ge10_given_gauge_ge10']['p'])}, Miami {pc(mi['P_model_r1h_ge10_given_gauge_ge10']['p'])}, both under 50% = cannot settle on this data as is. New York's interval ({ci(ny['P_model_r1h_ge10_given_gauge_ge10']['ci'])}) just reaches past 50%; Miami's does not.\n")
+A('Extra, added after the first look (not part of the rules above):\n')
+A('| Check | Result |\n|---|---|')
+for k in('heat','cold'):
+    e=E[k]; A(f"| {LAB[k]} with the model's own percentile as its threshold | P(model pays given station pays) {pc(e['p_model_given_station'])} ({ci(e['ci_year_month']['p_model_given_station'])}; {ci(e['ci_city_and_year_month']['p_model_given_station'])}); P(station given model) {pc(e['p_station_given_model'])}; {e['n_cities']} cities |")
+for k in('heat','cold','wet','dry'):
+    x=c(k); a,b=x['model_vs_first'],x['second_vs_first']
+    A(f"| {LAB[k]}, second station vs model, same days, {a['n_cities']} cities | Pays when first station pays: second station {pc(b['p_model_given_station'])} ({ci(b['ci_city_and_year_month']['p_model_given_station'])}), model {pc(a['p_model_given_station'])} ({ci(a['ci_city_and_year_month']['p_model_given_station'])}). Mismatch all days: second station {pc(b['mismatch'],1)} ({ci(b['ci_year_month']['mismatch'],1)}), model {pc(a['mismatch'],1)} ({ci(a['ci_year_month']['mismatch'],1)}) |")
+A('')
+A('The second station is often a few km to about 20 km away, and it uses the first station\'s threshold. Per-city numbers are in backtest.json. In some rows a second station does worse than the model (Toronto heat, New York wet day and snow).\n')
+A('## Keeping station error and model error apart\n')
+A('**A mismatch does not say which is right.** No third, trusted record was used. What each side could be getting wrong:\n')
+A('Station side: one instrument at one spot; site moves; gauge under-catch; missing reports; reports pulled from a summary feed; a day label that differs by country; an airport or coast that does not stand for the area (Miami\'s nearest station is on Key Biscayne; Tokyo\'s usable station is in Yokohama).\n')
+A('Model side: a smoothed value for a whole grid cell; a daily high read from hourly values, which can miss the true peak; thunderstorms spread over more area and time; a cell elevation that differs from the site; inputs to the blend that change over time (I did not check them date by date).\n')
+A('What can be said from this test: the two differ in a steady direction on temperature (model cooler on average in most cities), and rain differs more than temperature does. Whether a buyer\'s real loss follows the station or the area was not tested.\n')
+A('## Day alignment\n')
+A('Shift k compares station day D+k with model day D. Main results are k = 0, as written. Temperature lines up at k = 0 in every city but Miami heat (no real difference). Rain lines up at k = +1 for London, Paris, Sydney, Singapore, Dubai, São Paulo, Mexico City and Miami\'s Cape Florida station, meaning the station dates its rain a day later than the local day. Sydney fits the known 9 am reading dated to the day it ends. The effect is large: London wet day goes from '+pc([r for r in R if r['city']=='london' and r['contract']=='wet'][0]['p_model_given_station'])+' to '+pc([r for r in R if r['city']=='london' and r['contract']=='wet'][0]['aligned']['p_model_given_station'])+'. A real contract would have to state the day definition, or it would pay on the wrong day. Each row in the table below shows the mismatch at k = -1, 0, +1.\n')
+A('The model day is a fixed clock offset all year (the offset at download time), not daylight-saving local time; Sydney uses +11 and London +0 all year. Heat and cold thresholds come from the same years they are tested on, so they are not forward-looking.\n')
+A('## Rain bursts in detail\n')
+A('Hourly gauge: NOAA Global Hourly AA1 rows with period 01 only, 2022-2024, quality codes 2, 3, 6, 7 dropped. The gauge check row compares summed hourly rows with the same site\'s daily record.\n')
+A('| | New York (Central Park) | Miami (airport) | Singapore (Changi, thin) |\n|---|---|---|---|')
+tg=lambda x,k,d=1: f"{x['top20'][k]['median']:.{d}f} mm ({x['top20'][k]['ci'][0]:.{d}f}-{x['top20'][k]['ci'][1]:.{d}f})"
+tr=lambda x,k: f"{pc(x['top20'][k]['median'])} ({ci(x['top20'][k]['ci'])})"
+pp=lambda x,k: 'n/a' if x[k]['p'] is None else f"{pc(x[k]['p'])}, {x[k]['k']} of {x[k]['n']} ({ci(x[k]['ci'])})"
+rows=[('Hours with a 1-hour gauge row',lambda x:pc(x['gauge_hour_coverage'])),('Top 20 gauge hours (one per day): gauge peak, median',lambda x:tg(x,'gauge_mm')),('Model, same hour',lambda x:tg(x,'model_same_hour_mm')),('Model, best hour within 3 hours',lambda x:tg(x,'model_best_within_3h_mm')),('Model, best hour of that day',lambda x:tg(x,'model_day_peak_mm')),('Model as share of gauge: same hour',lambda x:tr(x,'ratio_same_hour')),('Share: best within 3 hours',lambda x:tr(x,'ratio_within_3h')),('Share: best hour of the day',lambda x:tr(x,'ratio_day_peak')),('Share of day total on those days',lambda x:tr(x,'ratio_day_total')),('Largest hour in 3 years, gauge / model',lambda x:f"{x['gauge_max_mm']:.1f} / {x['model_max_mm']:.1f} mm"),('P(model r1h >= 10 mm given gauge r1h >= 10 mm), by day',lambda x:pp(x,'P_model_r1h_ge10_given_gauge_ge10')),('P(model r1h >= 5 mm given gauge >= 10 mm)',lambda x:pp(x,'P_model_r1h_ge5_given_gauge_ge10')),('P(model day total >= 10 mm given gauge r1h >= 10 mm)',lambda x:pp(x,'P_model_daytotal_ge10_given_gauge_ge10')),('P(model r1h >= 10 mm given gauge r1h >= 20 mm)',lambda x:pp(x,'P_model_r1h_ge10_given_gauge_ge20')),('P(gauge >= 10 mm given model >= 10 mm), days with 18+ gauge hours',lambda x:pp(x,'P_gauge_ge10_given_model_ge10_full_days')),('Hourly correlation, best lag',lambda x:f"{x['hourly_corr_best_lag']:.2f} (lag {x['best_lag_h']} h)"),('Gauge check: hourly sum vs daily record',lambda x:(lambda g:f"{g['sum_of_hourly_rows_mm']:.0f} vs {g['daily_total_ghcn_mm']:.0f} mm, r = {g['daily_corr']:.2f}")(x['gauge_check_vs_same_site_daily']) if 'gauge_check_vs_same_site_daily' in x else 'not run')]
+for n_,f in rows: A(f"| {n_} | {f(ny)} | {f(mi)} | {f(sg)} |")
+A('')
+A(f"Tokyo and Toronto (Pearson): zero AA1 1-hour rows in 2023, only longer periods, so they were not used. Singapore has real 1-hour rows, but {sg['rows_by_year']['2022']} in 2022, {sg['rows_by_year']['2023']} in 2023 and {sg['rows_by_year']['2024']} in 2024, so it is a thin sample of hours, not a full record. Treat it as a weak signal. Result: no non-US city has a full hourly gauge check here.\n")
+A('This is point vs grid cell, so some gap is expected even with a perfect model; a burst can miss the gauge and still fall inside the cell. That does not rescue a burst contract: the model\'s value is too flat to trigger on what a gauge sees. A lower model trigger catches more (see the 5 mm row) but it would no longer mean the same event. The hourly model day total also comes short on these days, so this is not only about spreading rain through the day.\n')
+A('## Station rain checks (non-US PRCP)\n')
+A('No station shows near-zero rain for a whole wet month (0 such months at all 16). Blanket false zeros were not found. But individual days are less clean. "Zero on big days" = station reports exactly 0 on days the model has 20+ mm; "zero 3 days" = also 0 the day before and after, which rules out a simple date offset. Reference: Central Park 0%, Toronto City 1.4%, Miami airport 3.2%.\n')
+A('Flag rules: station wet days under 60% of model wet days, rain total under half the model, near-zero wet months in 5%+ of checked months, station gaps on much wetter model days, or zero-3-days on 10%+ of 20+ mm days (needs 20+ such days). A flag does not say the station is the wrong one; models of this kind often report too many light-rain days in the tropics, which alone could trip the first rule. The first four rules were set before the rain numbers; the last was added after the first look.\n')
+A('| City | Station | km | Elev station / model (m) | TMAX | TMIN | PRCP | SNOW | Wind element | PRCP source flag | Wet days per year, station / model | Zero on big days | Zero 3 days | Flag |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|')
+for s in ST:
+    if not s.get('station_id'): A(f"| {s['city']} | none | | | | | | | | | | | | {s.get('note')} |"); continue
+    co=s['coverage']; z=s['prcp_sanity']
+    src=max(s['prcp_source_flags'],key=s['prcp_source_flags'].get) if s['prcp_source_flags'] else ''
+    A(f"| {s['city']} | {s['station_id']} {s['station_name']} | {s['distance_km']} | {s['station_elev_m']:.0f} / {s['model_elev_m']:.0f} | {pc(co['TMAX'])} | {pc(co['TMIN'])} | {pc(co['PRCP'])} | {pc(co['SNOW'])} | {', '.join(s['wind_elements']) or 'none'} | {src} | {z['wet_days_per_year_station'] if z else ''} / {z['wet_days_per_year_model'] if z else ''} | {pc(z['station_exact_zero_on_those_days']) if z else ''} | {pc(z['station_zero_all_of_day_before_same_after']) if z else ''} | {'; '.join(z['flag_reasons']) if z else ''} |")
+A('')
+A('Source flag S is the summary-of-the-day feed; it is most non-US stations here. Same-day zeros at London (16%) and Paris (12%) vanish across three days, so that is a date offset. Mexico City (48%), Singapore (29%) and São Paulo (20%) have high same-day zeros and small but not zero three-day zeros; Mexico City is the one I would trust least. Treat rain rows at flagged stations as weak. Tokyo\'s nearest station (6.8 km) had TMAX 45%, so the pick is Yokohama, 28.8 km away, which adds real distance to every Tokyo row.\n')
+A('Wind was not tested as a contract: only Central Park has wind elements among the picked stations.\n')
+A('Miami sensitivity (airport USW00012839, 12.8 km, instead of Cape Florida): ')
+A('; '.join(f"{LAB[r['contract']]} P(model given station) {pc(r['p_model_given_station'])} ({ci(r['p_model_given_station_ci'])}), mismatch {pc(r['mismatch'],1)}" for r in B['sensitivity_miami_airport_rows'] if r['status']=='ok')+'. The model reads far below the Miami heat threshold at both stations, so the low heat number is not just the island site.\n')
+A('## All city x contract rows\n')
+A('Shift 0 unless stated. Intervals are block bootstrap by year-month. "Base" is how often the contract pays.\n')
+A('| City | Contract | Threshold | Days | Base model | Base station | Mismatch (95%) | P(model given station) (95%) | P(station given model) | Mismatch at k = -1 / 0 / +1 | Lined up k: P(model given station) |\n|---|---|---|---|---|---|---|---|---|---|---|')
+for r in R:
+    if r['status']!='ok':
+        A(f"| {r['city']} | {LAB[r['contract']]} | | | | | {'not enough data' if r['status']=='not_enough_data' else 'does not apply'}: {r.get('reason','')} | | | | |"); continue
+    s=r['shift_test']; fl=' (rain flag)' if any('sanity' in f for f in r['flags']) else ''
+    A(f"| {r['city']}{fl} | {LAB[r['contract']]} | {r['threshold']} {r['unit']} | {r['n_days']} | {pc(r['base_rate_model'],1)} | {pc(r['base_rate_station'],1)} | {pc(r['mismatch'],1)} ({ci(r['mismatch_ci'],1)}) | {pc(r['p_model_given_station'])} ({ci(r['p_model_given_station_ci'])}) | {pc(r['p_station_given_model'])} | {pc(s['-1']['mismatch'],1)} / {pc(s['0']['mismatch'],1)} / {pc(s['1']['mismatch'],1)} | {r['aligned_shift']:+d}: {pc(r['aligned']['p_model_given_station'])} |")
+A('')
+A('## Caveats\n')
+A('- This is reanalysis data with a lag of days. It is not the real-time product a live contract would need, and a real-time product may behave differently.\n- Radar was not tested.\n- It is one grid cell vs one station, not an area vs an area.\n- The licences of these sources have not been cleared for commercial use. The project rules already say Open-Meteo is non-commercial: fine for research, not for a product. GHCN non-US data may also carry limits.\n- A mismatch does not say which source is right.\n- Dry-week windows overlap, so those days are not independent; the bootstrap blocks by month to allow for it, not fully.\n- Pooled numbers weigh cities by usable days and only cover cities with enough data, which lean toward the US, Canada, Spain, France and Australia.\n- This says nothing yet about the first market, whichever is chosen, beyond the rows above.\n')
+A('## Data and how it was made\n')
+A(f"- Site files: `apps/demo/data/<id>.json` for all 16 cities, 3,957 days, no missing values except the first swing, at most 144 KB. `cities.json` holds defaults; \"wet\" there means at least 1 mm. `rain` is all precipitation as water, including melted snow.\n- `apps/demo/data/backtest.json`: `rows` (80 city x contract rows), `pooled`, `stations`, `rain_burst`, extras.\n- GHCN by-station files about 11 MB. Global Hourly {B['rain_burst']['downloaded_bytes']/1e6:.0f} MB of the 150 MB limit. The Global Hourly address given by NOAA now redirects to NOAA's public open-data bucket on S3, so the same files were read from there anonymously over HTTPS, no account and no cloud compute.\n- New York heat was recomputed by separate code from the raw files and matched to 4 decimals. The summed gauge rows match the same sites' daily records within about 3% (table above), which supports the hourly parsing.\n")
+A('## Changes from the rules below\n')
+A('- If no station within 40 km met 70% on all three of TMAX, TMIN, PRCP, I took the one with the most elements over 70%, then the best worst-element coverage, and marked the short elements "not enough data". This is how Tokyo became Yokohama.\n- Dry week also needs 70% of days to have a complete 7-day window. A 90% daily record can fail this. It removed Dubai, São Paulo and Mexico City from dry week.\n- Snow: only New York has station SNOW over 70% among the picks.\n- Sanity flag thresholds were not set in the rules below; they were written into the code before the rain numbers came out, except the 3-day zero rule.\n- Second-station control, own-percentile thresholds, and Miami airport sensitivity were added after the first results. They are descriptive, not verdicts.\n')
+A(open(S+'/prereg.md').read().rstrip()+'\n')
+open(OUT,'w',encoding='utf-8').write('\n'.join(L))

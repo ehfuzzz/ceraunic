@@ -1,37 +1,45 @@
-# Ceraunic — status (2026-10-28)
+# Status, 2026-11-16
 
-Nothing is running. No jobs, deploys or cloud boxes are in flight.
+One page. Read this first; `.planning/` holds the history behind it.
 
-## What is built
-- **Phases 1–16 are done.** The project plan is in `.planning/ROADMAP.md`. The handoff log is `.planning/HANDOFF.md`; read the last sections.
-- **Engine and contracts:** the Python reference engine (`src/wi/`) matches the Foundry contracts exactly (`contracts/`, 41 forge tests). Hardening added a 3-day withdraw claim window and lapse/cancel.
-- **Portal:** live in sim mode at https://wi-portal.vercel.app. It offers heat, cool and rain cover; the engine runs at wi-engine.vercel.app with Upstash.
-- **Square POS adapter, plus memos:** token/pool memo, legal options memo and evaluation report are in `reports/pitch/` and `reports/EVALUATION.md`.
-- **Paper:** `paper/main.pdf`. Every number traces to a file via `paper/NUMBERS.md`.
-- **Landing page:** `site/`. Deploy with `wrangler deploy` to the Worker "ceraunic". Apex: a Worker route `ceraunic.com/*` plus a proxied placeholder A record 192.0.2.1. Do not re-add the apex as a custom domain; it broke after Email Routing was turned on. www is a custom domain.
+## What Ceraunic is now
 
-## Results (honest; quote these, don't oversell)
-- **Station leg:** HE_cover is about 0.95, but the ladder gives only 0.37 on 2025+. Overround is about 10% (2025+) and 25% (pooled). EWR and TTN cost 2.4–2.7× fair.
-- **Temperature residual:** no design clears the +0.10 bar. The best is G1-P at +0.06 on 37 of 37 pairs. Heat ships as the station leg plus RFQ residuals.
-- **Rain residual:** G1-P scores +0.229 [0.119, 0.318] on 26 pairs, after the 10-02 PRISM re-pull (`var/phase3-repull/changes.tsv`). Rain does not net across sites (0.003), and Kalshi rain depth is about 300× too thin.
-- **Pool:** the junior tranche is wiped in about 1 season in 20. Senior premium is 30 bps of kept margin.
-- **Cost stack** (`reports/orfe-t5/COST-STACK.md`): replicating cover on the ladder costs 3.4× burn on the demo covers; tails cost 4–7×. Ladders list 37–39 h before close.
-- **Venue census** (`reports/orfe-t5/VENUE-CENSUS.md`): no venue prices a week-ahead single-city cover under 2× burn.
-- **CME weather premium redo** (`.planning/research/cme-first-look/REDO.md`, 2026-10-24): inconclusive. No premium is detectable at an MDE of about 78 HDD / 35 CDD. The earlier "trades lean cold" claim is withdrawn, and Kalshi "design 2" stays a research idea.
-- Never claim a learned hedge beats having no hedge.
+An RFQ venue for local weather risk. A buyer asks for a price on a contract (place, weather type, dates, line, side), makers answer with firm quotes, the best is taken, and a named weather reading settles it. A community vault (like Hyperliquid's HLP) quotes when no maker does. Test tokens only. Spec: `docs/RFQ-SPEC.md`. Code: `apps/venue/`.
 
-## Open items
-1. **Settlement source.** Kalshi's KXHIGHNY series record names The Weather Company as the settlement source, apparently since about 2026-08-17. Phases 1–2 measured against the NWS climate report. The check: compare Kalshi settled values with NWS CLI values for the same days after the change. Needs owner go-ahead.
-2. **Deviation 6: tmax 2026-08-01 disc gap.** Run `uv run python scripts/pull_grids.py prism` once, then `uv run python scripts/eval03.py --all`. Compare `reports/eval-03/results.json` before and after, then run `make report` and `python3 scripts/build_decks.py`. Needs the raw PRISM cache rebuilt first if you're on a fresh machine.
-3. **Phase 17 (owner-hand):**
-   - Team line on the ask slide.
-   - Testnet deploy (`contracts/RUNBOOK.md`; needs a mainnet-deposited address for the faucet).
-   - Square sandbox token.
-   - ≥14-day order-book re-run on the Kalshi weather recorder (S3, owner's AWS account).
-4. **Decks:** both pitch decks need slide 14 (`sg`) re-rendered from `scripts/render_decks.py`. The text there now says "+0.23, on all 26 pairs".
-5. **Legal:** offshore posture, and whether US persons may trade through open wallets. Counsel memo before any mainnet.
+The first idea, hedging businesses with Kalshi station ladders plus an on-chain residual pool, is research now, not the product. It is the source of the paper's numbers.
 
-## Working rules
-- Pre-register (freeze a PREREG file) before computing any new number. Log deviations in the phase summary.
-- Never trade, create accounts or keys, or touch mainnet.
-- Cloud work: tag `project=weather-insurance`, compute in the data's region, and keep downloads small.
+## Live
+
+- **Public testnet:** https://testnet.ceraunic.com, live since 2026-11-12 01:19Z, unlisted. It runs on the shared Tokyo box behind a Cloudflare tunnel and settles on NASA POWER grid data. There are limits per visitor; the maker desk and vault deposits are closed. 25 accounts and 1 open position on 2026-11-16 (14 at the 2026-11-12 move). Health ok. The forecast server last failed at 15:06 UTC that day (HTTP 504). Details: `apps/venue/HOSTING.md`.
+- **Landing page:** ceraunic.com (`apps/site/`).
+
+## Evidence (all simulated or historical, no real trades)
+
+- **Pricing:** method H-2.0 has been the default since 2026-11-11. It passed a frozen walk-forward backtest over 21 markets, both sides, against an ordinary buyer and a selective buyer with no forecast (`apps/venue/data/backtest/REPORT-v2.md`). 20 of 21 markets hold. **COLD NO does not hold:** 100.4% loss ratio (98.5–102.2), so the house keeps no margin there. PR #1 moved it to tier B.
+- **Close-in prices:** close-in dates (under 14 days) lose to forecast readers, so they are tier B with small limits.
+- **Hedge research (paper):** Kalshi station ladders track a heat payout about 0.95 of the way at the station. A local rain contract adds +0.229 [0.119, 0.318] of hedge quality on 26 pairs. No heat design passed the +0.10 bar (best +0.06).
+- **Settlement source:** grid data and the nearest station disagree on 49% (heat) to 66% (wet day) of the days either one pays. So each contract names exactly one source (`docs/RFQ-SPEC.md` §3). Rain bursts can't settle on grid data.
+
+## Open pull requests
+
+- **#1:** COLD NO as tier B.
+- **#2:** outside makers quote by key on the public testnet, plus a nightly backup and a health alert kit. Makers' guide: `apps/venue/MAKERS.md`.
+
+## Not done
+
+| Item | Who | Notes |
+|---|---|---|
+| Merge and deploy #1 and #2 | Owner | `node deploy/pack.mjs`, then `deploy/remote-install.sh`. Install `deploy/ops/` |
+| Admit the first outside makers | Owner | `tools/new-maker.mjs`. None has signed on |
+| Real users on the testnet | Owner | Accounts and positions are in `/healthz` and `/api/state` |
+| Wallet sign-in, on-chain settlement | Build | Balances live in the state file. Contracts (`contracts/`) are tested on anvil only |
+| HyperEVM testnet deploy | Owner | The script exists. The owner holds the key |
+| Hourly and velocity readings, CLOUD, SNOW | Build | Tier B. No backtest has passed. CLOUD settles about 11 weeks late |
+| Legal | Owner + counsel | No company formed. Offshore, non-US first is the plan. Counsel before any real money (`reports/pitch/15-*`) |
+| Pitch decks | Owner | They tell the first (Kalshi-hedge) story and live under another login. They need a rewrite for the RFQ venue |
+| Paper: deviation 6 | Owner's laptop | PRISM tmax 2026-08-01 for the discs. PRISM can't be reached from the cloud workspace and the raw cache is on the laptop. Commands in `.planning/HANDOFF.md`, 2026-11-16 |
+| Paper: Kalshi settlement source | Done 2026-11-16 | Central Park's settled high matches the NWS report on 88 of 88 days since the change. `.planning/settlement-source-check/SUMMARY.md` |
+
+## Ground rules
+
+Testnet only, free data only, pre-register before any new number, never claim trading made money, owner runs every deploy. See `AGENTS.md` and `.planning/OWNER-RULINGS.md`.

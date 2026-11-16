@@ -1,0 +1,34 @@
+== P {'name': 'arm P 2006-2025', 'hedges': 39680, 'cities': 64, 'labels': [2006, 2025], 'share_moved_cost': 0.107, 'share_warned': 0.595, 'share_moved_rarity': 0.512, 'share_clean': 0.299, 'all_cover_of_loss': 0.978, 'warn_no_year_paid': 0.08, 'warn_share_median': 1.0, 'realised_cost_share_median': 0.549, 'realised_over_half': 0.534}
+ status {'moved_rarity_warn': 0.327, 'warned': 0.268, 'moved_rarity': 0.17, 'untouched': 0.128, 'moved_cost': 0.092, 'moved_rarity_cost': 0.015}
+ moved {'hedges': 4232, 'loss_covered': 0.6393499214553071, 'loss_covered_sev': 0.7348094559120507, 'premium_kept': 0.8212727145908504, 'rarer_share': 0.8823251417769377, 'years_with_loss': 1944, 'years_paid_zero': 0.2993827160493827, 'lr_after': 0.8902074343317878, 'lr_before': 0.8826721405223772, 'ci': [0.6137450149940263, 0.6638545833728429]}
+ lr {'lr': 0.549, 'lo': 0.538, 'hi': 0.56, 'lo2': 0.528, 'hi2': 0.572} before 0.551
+   {'perDay': 0, 'side': 'no', 'hedges': 5120, 'moved_cost': 0.183, 'warned': 0.301, 'lr': 0.976, 'lr_before': 0.973}
+   {'perDay': 0, 'side': 'yes', 'hedges': 12800, 'moved_cost': 0.216, 'warned': 0.1, 'lr': 0.813, 'lr_before': 0.814}
+   {'perDay': 1, 'side': 'no', 'hedges': 3840, 'moved_cost': 0.019, 'warned': 0.979, 'lr': 0.862, 'lr_before': 0.862}
+   {'perDay': 1, 'side': 'yes', 'hedges': 17920, 'moved_cost': 0.025, 'warned': 0.949, 'lr': 0.43, 'lr_before': 0.429}
+   {'perDay': 'all', 'side': 'all', 'hedges': 39680, 'moved_cost': 0.107, 'warned': 0.595, 'lr': 0.549, 'lr_before': 0.551}
+   {'hazard': 'calm', 'hedges': 1280, 'moved_cost': 0.148, 'warned': 0.005, 'moved_rarity': 0.791, 'lr': 0.933, 'lr_before': 0.935, 'cover_moved': 0.625}
+   {'hazard': 'cold', 'hedges': 3840, 'moved_cost': 0.159, 'warned': 0.346, 'moved_rarity': 0.491, 'lr': 0.726, 'lr_before': 0.738, 'cover_moved': 0.566}
+   {'hazard': 'dry', 'hedges': 1280, 'moved_cost': 0.167, 'warned': 0.081, 'moved_rarity': 0.405, 'lr': 0.761, 'lr_before': 0.778, 'cover_moved': 0.62}
+   {'hazard': 'heat', 'hedges': 7680, 'moved_cost': 0.079, 'warned': 0.763, 'moved_rarity': 0.645, 'lr': 0.596, 'lr_before': 0.593, 'cover_moved': 0.66}
+   {'hazard': 'rain', 'hedges': 14080, 'moved_cost': 0.149, 'warned': 0.469, 'moved_rarity': 0.256, 'lr': 0.831, 'lr_before': 0.831, 'cover_moved': 0.778}
+   {'hazard': 'snow', 'hedges': 2560, 'moved_cost': 0.085, 'warned': 0.705, 'moved_rarity': 0.156, 'lr': 0.937, 'lr_before': 0.934, 'cover_moved': 0.743}
+   {'hazard': 'wind', 'hedges': 8960, 'moved_cost': 0.033, 'warned': 0.881, 'moved_rarity': 0.885, 'lr': 0.403, 'lr_before': 0.405, 'cover_moved': 0.426}
+== D {'name': 'arm D 2021-2025', 'hedges': 2826, 'cities': 16, 'labels': [2021, 2025], 'share_moved_cost': 0.111, 'share_warned': 0.569, 'share_moved_rarity': 0.514, 'share_clean': 0.32, 'all_cover_of_loss': 0.968, 'warn_no_year_paid': 0.058, 'warn_share_median': 1.011, 'realised_cost_share_median': 0.773, 'realised_over_half': 0.627}
+ status {'moved_rarity_warn': 0.321, 'warned': 0.249, 'moved_rarity': 0.17, 'untouched': 0.15, 'moved_cost': 0.088, 'moved_rarity_cost': 0.023}
+ moved {'hedges': 313, 'loss_covered': 0.5567089580930411, 'loss_covered_sev': 0.7415289334629259, 'premium_kept': 0.7622785496379606, 'rarer_share': 0.9329073482428115, 'years_with_loss': 161, 'years_paid_zero': 0.422360248447205, 'lr_after': 0.9930972324253202, 'lr_before': 1.1490432326522302, 'ci': [0.4272880404267266, 0.7069490183000542]}
+ lr {'lr': 0.598, 'lo': 0.569, 'hi': 0.644, 'lo2': 0.544, 'hi2': 0.659} before 0.607
+   {'perDay': 0, 'side': 'no', 'hedges': 418, 'moved_cost': 0.222, 'warned': 0.208, 'lr': 0.907, 'lr_before': 0.935}
+   {'perDay': 0, 'side': 'yes', 'hedges': 948, 'moved_cost': 0.215, 'warned': 0.084, 'lr': 1.11, 'lr_before': 1.173}
+   {'perDay': 1, 'side': 'no', 'hedges': 226, 'moved_cost': 0.0, 'warned': 1.0, 'lr': 0.825, 'lr_before': 0.825}
+   {'perDay': 1, 'side': 'yes', 'hedges': 1234, 'moved_cost': 0.013, 'warned': 0.985, 'lr': 0.497, 'lr_before': 0.494}
+   {'perDay': 'all', 'side': 'all', 'hedges': 2826, 'moved_cost': 0.111, 'warned': 0.569, 'lr': 0.598, 'lr_before': 0.607}
+   {'hazard': 'burst1h', 'hedges': 428, 'moved_cost': 0.121, 'warned': 0.36, 'moved_rarity': 0.678, 'lr': 0.866, 'lr_before': 0.914, 'cover_moved': 0.326}
+   {'hazard': 'burst3h', 'hedges': 140, 'moved_cost': 0.064, 'warned': 0.5, 'moved_rarity': 0.636, 'lr': 0.776, 'lr_before': 0.786, 'cover_moved': 0.375}
+   {'hazard': 'calm', 'hedges': 66, 'moved_cost': 0.288, 'warned': 0.0, 'moved_rarity': 0.591, 'lr': 0.943, 'lr_before': 0.989, 'cover_moved': 0.8}
+   {'hazard': 'cold', 'hedges': 198, 'moved_cost': 0.146, 'warned': 0.354, 'moved_rarity': 0.48, 'lr': 0.661, 'lr_before': 0.715, 'cover_moved': 0.415}
+   {'hazard': 'dry', 'hedges': 80, 'moved_cost': 0.212, 'warned': 0.125, 'moved_rarity': 0.463, 'lr': 0.523, 'lr_before': 0.543, 'cover_moved': 1.0}
+   {'hazard': 'heat', 'hedges': 468, 'moved_cost': 0.036, 'warned': 0.816, 'moved_rarity': 0.667, 'lr': 0.806, 'lr_before': 0.792, 'cover_moved': 0.877}
+   {'hazard': 'rain', 'hedges': 828, 'moved_cost': 0.185, 'warned': 0.46, 'moved_rarity': 0.22, 'lr': 0.881, 'lr_before': 0.891, 'cover_moved': 0.816}
+   {'hazard': 'snow', 'hedges': 132, 'moved_cost': 0.0, 'warned': 0.879, 'moved_rarity': 0.152, 'lr': 0.918, 'lr_before': 0.918, 'cover_moved': nan}
+   {'hazard': 'wind', 'hedges': 486, 'moved_cost': 0.035, 'warned': 0.877, 'moved_rarity': 0.798, 'lr': 0.291, 'lr_before': 0.292, 'cover_moved': 0.556}

@@ -1,4 +1,4 @@
-# 14-03: senior share on kept margin + season capital (2026-09-30)
+# 14-03: senior share on kept margin + season capital (2026-09-30, opus55-medium worker)
 Law: 07-CONTEXT seat addendum 14:40Z (three rulings). No git commands run.
 **SPEC (docs/SPEC.md):** §17 `seniorPremiumBps` 2000 → 30 with the derivation (0.2 × 1.5 % kept margin ≈ 30 bps of gross premium); new §17 row "Season write cap" (0.22 season vs 0.126 30-day, both always stated); §8.4 gained one "Season basis (v0 write cap)" paragraph (write cap = capital ÷ worst modelled season loss); §18 entry dated 2026-09-30 with the ruling text. Nothing else touched: §8.3 prose and its worked example still show a 20 % split (780,000 of 3,900,000).
 **Code:** `src/wi/engine/state.py` DEFAULT_PARAMS `seniorPremiumBps` 30; `contracts/script/Configure.s.sol` `SENIOR_PREMIUM_BPS` default 30. src/wi/api reads the engine param (no literal). Not changed (outside the brief): `contracts/src/PoolVault.sol` storage default still 2000 (Configure sets 30 on deploy).

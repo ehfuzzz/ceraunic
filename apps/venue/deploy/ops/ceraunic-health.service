@@ -1,0 +1,7 @@
+[Unit]
+Description=Ceraunic testnet health
+After=ceraunic-testnet.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/ceraunic/current/deploy/ops/ceraunic-ops.sh health

@@ -1,4 +1,4 @@
-# 07-01 SUMMARY — protocol spec, interface stubs, units module (2026-09-30)
+# 07-01 SUMMARY — protocol spec, interface stubs, units module (2026-09-30, opus55-high)
 
 **Files:** `docs/SPEC.md` (498 lines, §0–18), `contracts/src/interfaces/{IPolicyManager,IBatchAuction,IPoolVault,IOracleAdapter}.sol` (revised), `contracts/src/interfaces/IWIStaking.sol` (new), `src/wi/engine/units.py` (new), `src/wi/engine/__init__.py` (docstring: no heavy imports).
 **Verify:** `forge build` passes (solc 0.8.28). `uv run python -c "from wi.engine.units import L; assert L(880,880,940)==0 and L(940,880,940)==1000000"` passes. `grep TODO docs/SPEC.md` hits only §17. Worked examples (payouts, 6-order clearing, pool, haircut, sizing, fees) were computed with units.py and a scratch clearing checked on 3,000 random books. `src/wi/auction/clear.py` (Phase 4, landed mid-run) was read: same rule; the SPEC points at it. `reports/eval-04-05/handoff.json` was not there yet, so α/β/γ/u_max stay placeholders.

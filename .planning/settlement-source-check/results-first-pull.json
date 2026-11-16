@@ -1,0 +1,60 @@
+{
+ "rules": ".planning/settlement-source-check/PREREG.md",
+ "pulled": "2026-11-16T07:18:17+00:00",
+ "series": [
+  {
+   "series": "KXHIGHNY",
+   "station": "KNYC",
+   "role": "primary",
+   "events_settled_in_range": 68,
+   "flagged_events": [],
+   "missing_cli": [],
+   "before": {
+    "days": 0,
+    "differ": [],
+    "share": null
+   },
+   "from": {
+    "days": 68,
+    "differ": [],
+    "share": 0.0
+   }
+  },
+  {
+   "series": "KXHIGHCHI",
+   "station": "KMDW",
+   "role": "secondary",
+   "events_settled_in_range": 69,
+   "flagged_events": [],
+   "missing_cli": [],
+   "before": {
+    "days": 0,
+    "differ": [],
+    "share": null
+   },
+   "from": {
+    "days": 69,
+    "differ": [],
+    "share": 0.0
+   }
+  },
+  {
+   "series": "KXHIGHMIA",
+   "station": "KMIA",
+   "role": "secondary",
+   "events_settled_in_range": 69,
+   "flagged_events": [],
+   "missing_cli": [],
+   "before": {
+    "days": 0,
+    "differ": [],
+    "share": null
+   },
+   "from": {
+    "days": 69,
+    "differ": [],
+    "share": 0.0
+   }
+  }
+ ]
+}

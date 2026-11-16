@@ -1,0 +1,25 @@
+# The Ceraunic public testnet: one Node process on 127.0.0.1:8796. A Cloudflare tunnel carries the public name to
+# it; no inbound port is opened. Installed by deploy/install.sh.
+[Unit]
+Description=Ceraunic weather-risk testnet (public mode, test tokens)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ceraunic
+WorkingDirectory=/opt/ceraunic/current
+ExecStart=/opt/ceraunic/node/bin/node server.js --mode live --public --port 8796 --state /var/lib/ceraunic-testnet/live-state.json --cache /var/lib/ceraunic-testnet/cache --makers /var/lib/ceraunic-testnet/makers.json
+Restart=always
+RestartSec=3
+MemoryMax=400M
+CPUQuota=50%
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/ceraunic-testnet
+IPAddressDeny=169.254.169.254
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

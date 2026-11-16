@@ -1,6 +1,6 @@
 # 01-02 Kalshi history: report
 
-Worker: worker. Date: 2026-09-30. Keyless, read-only, no orders, no key sent. Nothing staged or committed.
+Worker: sonnet55-high. Date: 2026-09-30. Keyless, read-only, no orders, no key sent. Nothing staged or committed.
 
 ## Deliverables
 

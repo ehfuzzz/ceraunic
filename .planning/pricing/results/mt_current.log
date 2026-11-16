@@ -1,0 +1,49 @@
+ACCOUNTING-OK
+DELETE-THE-FUTURE-OK rows 2707
+PEAK-RSS-MB 176 limit 1000 rc 0
+PROVISIONAL until the pinned era5 arm reports. Simulation only: no real maker, buyer, fill or trade.
+07:15:02Z arms ['E', 'P']
+CLOCK-AND-SETS-OK {'E': 100869, 'P': 80365}
+Traceback (most recent call last):
+  File "/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/mt_run.py", line 104, in <module>
+    print("CLOCK-AND-SETS-OK", {a: len(d) for a, d in dem.items()}, flush=True); pat = {a: read(TWIN[a], a, True) for a in ARMS}
+                                                                                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/mt_run.py", line 36, in read
+    d["ask"] = q4(d.E0, days.astype(float), 30, 10000, d.hazard, .25, 0, shift=21) if patch else quote(d.E0, d.n, 30, 10000, d.hazard); d = d[np.isfinite(d.ask)]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in q4
+NameError: name 'LANE' is not defined
+PEAK-RSS-MB 166 limit 1000 rc 1
+ACCOUNTING-OK
+DELETE-THE-FUTURE-OK rows 2707
+PEAK-RSS-MB 170 limit 1000 rc 0
+PROVISIONAL until the pinned era5 arm reports. Simulation only: no real maker, buyer, fill or trade.
+07:16:48Z arms ['E', 'P']
+CLOCK-AND-SETS-OK {'E': 100869, 'P': 80365}
+KNOWN-ANSWERS oracle 1.0 shuffled picked-off pts {'E3': -1.88, 'E5h': -1.56, 'E9b': -1.78}
+MT-FAIL-CLOSED shuffled signal not within 1 point E3 {'mean': -1.87660593429182, 'min': -1.9642802250161377, 'max': -1.6928361138370929} FROZEN-CONTROL-FAILED, nothing read
+PEAK-RSS-MB 289 limit 1000 rc 4
+ACCOUNTING-OK
+DELETE-THE-FUTURE-OK rows 2707
+PEAK-RSS-MB 161 limit 1000 rc 0
+PROVISIONAL until the pinned era5 arm reports. Simulation only: no real maker, buyer, fill or trade.
+07:17:33Z arms ['E', 'P']
+CLOCK-AND-SETS-OK {'E': 100869, 'P': 80365}
+KNOWN-ANSWERS oracle 1.0 shuffled picked-off pts {'E3': -0.15, 'E5h': -0.02, 'E9b': -0.12}
+shared demo 79133 cities 33 hazards 10
+shared patch 79837 cities 33 hazards 10
+07:17:41Z block A E demo 100869
+07:18:00Z done A E demo 18 s
+07:18:01Z block B E demo 79133
+07:18:15Z done B E demo 14 s
+07:18:17Z block B P demo 79133
+07:18:37Z done B P demo 20 s
+07:18:38Z block A E patch 101399
+07:18:51Z done A E patch 12 s
+07:18:52Z block B E patch 79837
+07:19:02Z done B E patch 9 s
+07:19:03Z block B P patch 79837
+07:19:19Z done B P patch 16 s
+MT-DONE current
+PEAK-RSS-MB 444 limit 1000 rc 0
+MT-TABLE-DONE

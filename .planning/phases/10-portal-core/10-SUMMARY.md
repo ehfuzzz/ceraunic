@@ -29,4 +29,4 @@ Status: done, uncommitted. Built against the 09-01 fixture API; every number on 
 - The portal needs `ENGINE_ORIGIN` = engine production alias, set at build time too (the rewrite is baked into the build). The browser only calls `/api/v1/*` on the portal origin.
 - The CSV upload is parsed in the browser, so it needs no server files. The Square card still needs `outputFileTracingIncludes` for `fixtures/square` (Phase 12 note).
 - Smoke at the hosted URL: `PORTAL_URL=https://<portal-alias> pnpm smoke`. That skips the webServers; it needs sim mode and a working `/sim/advance`. Worlds are per visitor (localStorage `wi.world`), and the smoke creates its own.
-- `next dev` only serves its dev resources to `localhost`; open http://localhost:3010, not 127.0.0.1, or add `allowedDevOrigins`. `next start` works on both. `next dev` also writes agent-rules files, and I deleted them.
+- `next dev` only serves its dev resources to `localhost`; open http://localhost:3010, not 127.0.0.1, or add `allowedDevOrigins`. `next start` works on both. `next dev` also writes `apps/portal/AGENTS.md`/`CLAUDE.md`, and I deleted them.

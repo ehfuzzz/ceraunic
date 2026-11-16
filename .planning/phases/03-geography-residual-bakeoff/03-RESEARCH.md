@@ -439,7 +439,7 @@ Grid cells are the cells containing the point. Rain uses the same designs on wee
 - NWS Chicago observations FAQ: https://www.weather.gov/lot/weather_observations_faq (LST climate day, 5-min averages, CLI vs METAR, Chicago CLI sites)
 - IEM: https://mesonet.agron.iastate.edu/info/datasets/metar.html , https://mesonet.agron.iastate.edu/ASOS/precipnote.phtml , network geojson, `api/1/daily.json`, `json/cli.py` (station table computed 2026-09-30)
 - USDA RMA RI-PRF summary: https://www.rma.usda.gov/sites/default/files/2024-05/risummary.pdf ; 2027 RI handbook: https://www.rma.usda.gov/sites/default/files/2026-04/27-18150-Rainfall-Index-Handbook.pdf ; data-source release 2026-04-30: https://www.rma.usda.gov/news-events/news/2026/washington-dc/usda-risk-management-agency-upgrades-rainfall-data-source ; https://www.rma.usda.gov/policy-procedure/general-policies/rainfall-index
-- Prior results (read-only): ~/hl-mm-wt/corpus-fix/reports/ins1/README.md, reports/ins2/README.md; prior/hl-mm-ins/scripts/ins2/analyze.py
+- Prior results (read-only): /Users/ehfuzzz/Desktop/hl-mm-wt/corpus-fix/reports/ins1/README.md, reports/ins2/README.md; prior/hl-mm-ins/scripts/ins2/analyze.py
 
 ### Secondary (MEDIUM confidence: peer-reviewed; abstracts or publisher pages read, not full text)
 - Woodard & Garcia 2008a, AFR 68(1):99–117, https://doi.org/10.1108/00214660880001221

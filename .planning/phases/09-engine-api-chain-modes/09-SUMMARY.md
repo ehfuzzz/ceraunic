@@ -1,4 +1,4 @@
-# 09 SUMMARY — engine API: SimLedger, EvmLedger (anvil + testnet), Vercel deploy (2026-09-30)
+# 09 SUMMARY — engine API: SimLedger, EvmLedger (anvil + testnet), Vercel deploy (2026-09-30, opus55-high)
 
 **Production alias: https://wi-engine.vercel.app** (sim, Upstash DB `weather-insurance`). `curl .../api/v1/health` → `{"ok":true,"mode":"sim",...,"simTime":"2026-07-15T20:00:00Z"}`.
 

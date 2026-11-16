@@ -1,0 +1,41 @@
+PD-SIM-OK
+PD-Z-OK rows 262831
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK E london
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK E singapore
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK P london
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK P singapore
+PD-LEADS {'60': True, '90': True, '180': True}
+PD-CHECK-DONE
+PEAK-RSS-MB 210 limit 1000 rc 0

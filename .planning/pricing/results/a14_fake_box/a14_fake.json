@@ -1,0 +1,302 @@
+{
+ "noedge": [
+  {
+   "expected": "no edge (A14c): B4 against M3 and M3e, every lead, hazards pooled: never 100+ taken with lower bound above 100%; picked-off points under 5 wherever 1,000+ are taken",
+   "got": {
+    "b4_cells": 14,
+    "b4_firing_100": 8,
+    "b4_lo_max": 0.895,
+    "b4_pick_max": 8.0,
+    "b2_cells": 42,
+    "b2_firing_100": 36,
+    "b2_lo_max": 0.971,
+    "per_cell_b4_lost": 1,
+    "per_cell_b2_lost": 8,
+    "per_cells": 567
+   }
+  },
+  {
+   "expected": "no edge: B2 (newest run) against M3 and M3e at 12, 24, 48 h, every lead, hazards pooled: never a lower bound above 100% on 100+ taken",
+   "got": {
+    "b4_cells": 14,
+    "b4_firing_100": 8,
+    "b4_lo_max": 0.895,
+    "b4_pick_max": 8.0,
+    "b2_cells": 42,
+    "b2_firing_100": 36,
+    "b2_lo_max": 0.971,
+    "per_cell_b4_lost": 1,
+    "per_cell_b2_lost": 8,
+    "per_cells": 567
+   }
+  },
+  {
+   "expected": "B3 (the maker's own run) never fires on M3 with capped quotes left out",
+   "got": 0
+  }
+ ],
+ "noedge_control": {
+  "as written M3@0h B4 lead 1": {
+   "fires": 13834,
+   "mean": 0.10943339893145054
+  },
+  "as written M3@0h B4 lead 2": {
+   "fires": 13620,
+   "mean": -0.06617310800652532
+  },
+  "as written M3@0h B4 lead 3": {
+   "fires": 13636,
+   "mean": -0.27631218676611946
+  },
+  "as written M3@0h B4 lead 5": {
+   "fires": 13281,
+   "mean": -0.4235629784996415
+  },
+  "as written M3@0h B4 lead 7": {
+   "fires": 12356,
+   "mean": -0.5535344935572939
+  },
+  "as written M3@0h B4 lead 10": {
+   "fires": 12578,
+   "mean": -0.7561966622562365
+  },
+  "as written M3@0h B4 lead 14": {
+   "fires": 3624,
+   "mean": -0.011311685661734017
+  },
+  "as written M3e@0h B4 lead 1": {
+   "fires": 7888,
+   "mean": -0.013116267230331435
+  },
+  "as written M3e@0h B4 lead 2": {
+   "fires": 7590,
+   "mean": -0.04699543898813607
+  },
+  "as written M3e@0h B4 lead 3": {
+   "fires": 7560,
+   "mean": -0.2995824719152679
+  },
+  "as written M3e@0h B4 lead 5": {
+   "fires": 7027,
+   "mean": -0.24053696211800313
+  },
+  "as written M3e@0h B4 lead 7": {
+   "fires": 6791,
+   "mean": -0.7080981646695012
+  },
+  "as written M3e@0h B4 lead 10": {
+   "fires": 7173,
+   "mean": -0.6600388582670152
+  },
+  "as written M3e@0h B4 lead 14": {
+   "fires": 3680,
+   "mean": 0.06471387750667412
+  },
+  "A14b rows M3@0h B4 lead 1": {
+   "fires": 13834,
+   "mean": 0.10943339893145054
+  },
+  "A14b rows M3@0h B4 lead 2": {
+   "fires": 13620,
+   "mean": -0.06617310800652532
+  },
+  "A14b rows M3@0h B4 lead 3": {
+   "fires": 13636,
+   "mean": -0.27631218676611946
+  },
+  "A14b rows M3@0h B4 lead 5": {
+   "fires": 13281,
+   "mean": -0.4235629784996415
+  },
+  "A14b rows M3@0h B4 lead 7": {
+   "fires": 12356,
+   "mean": -0.5535344935572939
+  },
+  "A14b rows M3@0h B4 lead 10": {
+   "fires": 12578,
+   "mean": -0.7561966622562365
+  },
+  "A14b rows M3@0h B4 lead 14": {
+   "fires": 3624,
+   "mean": -0.011311685661734017
+  },
+  "A14b rows M3e@0h B4 lead 1": {
+   "fires": 7888,
+   "mean": -0.013116267230331435
+  },
+  "A14b rows M3e@0h B4 lead 2": {
+   "fires": 7590,
+   "mean": -0.04699543898813607
+  },
+  "A14b rows M3e@0h B4 lead 3": {
+   "fires": 7560,
+   "mean": -0.2995824719152679
+  },
+  "A14b rows M3e@0h B4 lead 5": {
+   "fires": 7027,
+   "mean": -0.24053696211800313
+  },
+  "A14b rows M3e@0h B4 lead 7": {
+   "fires": 6791,
+   "mean": -0.7080981646695012
+  },
+  "A14b rows M3e@0h B4 lead 10": {
+   "fires": 7173,
+   "mean": -0.6600388582670152
+  },
+  "A14b rows M3e@0h B4 lead 14": {
+   "fires": 3680,
+   "mean": 0.06471387750667412
+  }
+ },
+ "edge": [
+  {
+   "expected": "recorded, edge: B2 against M3 left open 48 h at lead 1",
+   "got": [
+    14933,
+    1.548
+   ]
+  },
+  {
+   "expected": "recorded, edge: B4 against M3 and M3e",
+   "got": {
+    "b4_cells": 14,
+    "b4_firing_100": 11,
+    "b4_lo_max": 1.428,
+    "b4_pick_max": 16.73,
+    "b2_cells": 42,
+    "b2_firing_100": 36,
+    "b2_lo_max": 2.626,
+    "per_cell_b4_lost": 48,
+    "per_cell_b2_lost": 218,
+    "per_cells": 567
+   }
+  },
+  {
+   "expected": "B3 (the maker's own run) never fires on M3 with capped quotes left out",
+   "got": 0
+  }
+ ],
+ "edge_control": {
+  "as written M3@0h B4 lead 1": {
+   "fires": 22865,
+   "mean": -0.02184861922799916
+  },
+  "as written M3@0h B4 lead 2": {
+   "fires": 22898,
+   "mean": -0.024581046833380277
+  },
+  "as written M3@0h B4 lead 3": {
+   "fires": 22966,
+   "mean": 0.012154175918061838
+  },
+  "as written M3@0h B4 lead 5": {
+   "fires": 22872,
+   "mean": 1.2284569164688897e-05
+  },
+  "as written M3@0h B4 lead 7": {
+   "fires": 28454,
+   "mean": -0.014783320170286968
+  },
+  "as written M3@0h B4 lead 10": {
+   "fires": 31528,
+   "mean": -8.180803094920419e-05
+  },
+  "as written M3@0h B4 lead 14": {
+   "fires": 3624,
+   "mean": -0.011311685661734017
+  },
+  "as written M3e@0h B4 lead 1": {
+   "fires": 20629,
+   "mean": -0.06713770387530085
+  },
+  "as written M3e@0h B4 lead 2": {
+   "fires": 20064,
+   "mean": 0.004928922715264489
+  },
+  "as written M3e@0h B4 lead 3": {
+   "fires": 19552,
+   "mean": -0.05596789359924442
+  },
+  "as written M3e@0h B4 lead 5": {
+   "fires": 18402,
+   "mean": -0.011893505078880845
+  },
+  "as written M3e@0h B4 lead 7": {
+   "fires": 23095,
+   "mean": -0.12267428724166347
+  },
+  "as written M3e@0h B4 lead 10": {
+   "fires": 26128,
+   "mean": -0.009187120770837859
+  },
+  "as written M3e@0h B4 lead 14": {
+   "fires": 3680,
+   "mean": 0.06471387750667412
+  },
+  "A14b rows M3@0h B4 lead 1": {
+   "fires": 22865,
+   "mean": -0.02184861922799916
+  },
+  "A14b rows M3@0h B4 lead 2": {
+   "fires": 22898,
+   "mean": -0.024581046833380277
+  },
+  "A14b rows M3@0h B4 lead 3": {
+   "fires": 22966,
+   "mean": 0.012154175918061838
+  },
+  "A14b rows M3@0h B4 lead 5": {
+   "fires": 22872,
+   "mean": 1.2284569164688897e-05
+  },
+  "A14b rows M3@0h B4 lead 7": {
+   "fires": 28454,
+   "mean": -0.014783320170286968
+  },
+  "A14b rows M3@0h B4 lead 10": {
+   "fires": 31528,
+   "mean": -8.180803094920419e-05
+  },
+  "A14b rows M3@0h B4 lead 14": {
+   "fires": 3624,
+   "mean": -0.011311685661734017
+  },
+  "A14b rows M3e@0h B4 lead 1": {
+   "fires": 20629,
+   "mean": -0.06713770387530085
+  },
+  "A14b rows M3e@0h B4 lead 2": {
+   "fires": 20064,
+   "mean": 0.004928922715264489
+  },
+  "A14b rows M3e@0h B4 lead 3": {
+   "fires": 19552,
+   "mean": -0.05596789359924442
+  },
+  "A14b rows M3e@0h B4 lead 5": {
+   "fires": 18402,
+   "mean": -0.011893505078880845
+  },
+  "A14b rows M3e@0h B4 lead 7": {
+   "fires": 23095,
+   "mean": -0.12267428724166347
+  },
+  "A14b rows M3e@0h B4 lead 10": {
+   "fires": 26128,
+   "mean": -0.009187120770837859
+  },
+  "A14b rows M3e@0h B4 lead 14": {
+   "fires": 3680,
+   "mean": 0.06471387750667412
+  }
+ },
+ "plant": [
+  {
+   "expected": "planted leak (n0 may read a run 12 h after the sale): the clock check stops it",
+   "got": [
+    "CHECK-FAIL clock: a run later than its rule allows FKA n0 112020"
+   ]
+  }
+ ]
+}

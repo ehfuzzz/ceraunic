@@ -1,0 +1,122 @@
+{
+ "P_demo_False": {
+  "arm": "P",
+  "engine": "demo",
+  "rarer": false,
+  "hedges": 2069,
+  "covered": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "covered_sev": 1.0,
+  "premium_ratio": 1.7186955978928304,
+  "zero_pay_loss_years": 0.0,
+  "lr": 0.8558374319907059
+ },
+ "P_demo_True": {
+  "arm": "P",
+  "engine": "demo",
+  "rarer": true,
+  "hedges": 2163,
+  "covered": 0.5613110515588435,
+  "ci": [
+   0.5347408049256568,
+   0.5877664428230277
+  ],
+  "covered_sev": 0.6685428363733632,
+  "premium_ratio": 0.5679699315653899,
+  "zero_pay_loss_years": 0.40360610263522884,
+  "lr": 0.9195633751614053
+ },
+ "P_patch_False": {
+  "arm": "P",
+  "engine": "patch",
+  "rarer": false,
+  "hedges": 3209,
+  "covered": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "covered_sev": 1.0,
+  "premium_ratio": 1.8500049249216108,
+  "zero_pay_loss_years": 0.0,
+  "lr": 0.9543220654317689
+ },
+ "P_patch_True": {
+  "arm": "P",
+  "engine": "patch",
+  "rarer": true,
+  "hedges": 5271,
+  "covered": 0.4840477663066749,
+  "ci": [
+   0.465588375468423,
+   0.5033687910937904
+  ],
+  "covered_sev": 0.6124369703435419,
+  "premium_ratio": 0.49955109292720506,
+  "zero_pay_loss_years": 0.2634032634032634,
+  "lr": 0.8777803222802953
+ },
+ "D_demo_False": {
+  "arm": "D",
+  "engine": "demo",
+  "rarer": false,
+  "hedges": 143,
+  "covered": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "covered_sev": 1.0,
+  "premium_ratio": 1.9013068528951507,
+  "zero_pay_loss_years": 0.0,
+  "lr": 1.323159263375611
+ },
+ "D_demo_True": {
+  "arm": "D",
+  "engine": "demo",
+  "rarer": true,
+  "hedges": 170,
+  "covered": 0.43701171875,
+  "ci": [
+   0.30810546875,
+   0.5992141453831041
+  ],
+  "covered_sev": 0.5416165990406987,
+  "premium_ratio": 0.5710570984867637,
+  "zero_pay_loss_years": 0.5573770491803278,
+  "lr": 0.8086082902677894
+ },
+ "D_patch_False": {
+  "arm": "D",
+  "engine": "patch",
+  "rarer": false,
+  "hedges": 236,
+  "covered": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "covered_sev": 1.0,
+  "premium_ratio": 1.7146915259810607,
+  "zero_pay_loss_years": 0.0,
+  "lr": 1.2229856984597125
+ },
+ "D_patch_True": {
+  "arm": "D",
+  "engine": "patch",
+  "rarer": true,
+  "hedges": 391,
+  "covered": 0.47917624031997275,
+  "ci": [
+   0.43418177942769853,
+   0.5448518332496233
+  ],
+  "covered_sev": 0.6612136796311859,
+  "premium_ratio": 0.5389482833081733,
+  "zero_pay_loss_years": 0.32,
+  "lr": 0.985349980010562
+ }
+}

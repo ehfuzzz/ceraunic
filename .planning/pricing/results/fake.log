@@ -1,0 +1,127 @@
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/fake.py:29: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  fy = f.groupby("label").apply(lambda g: g.hit.mean() - g.E0.mean()); out["F1"]["trend_slope_per_year"] = float(np.polyfit(fy.index, fy.values, 1)[0]); out["F1"]["gap"] = float(fy.mean()); out["F1"]["gap_se_years"] = float(fy.std() / np.sqrt(len(fy)))
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/fake.py:61: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  sl = lambda d: float(np.polyfit(*(lambda s: (s.index.values, s.values))(d.groupby("label").apply(lambda g: g.val.mean())), 1)[0] * 10)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/fake.py:61: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  sl = lambda d: float(np.polyfit(*(lambda s: (s.index.values, s.values))(d.groupby("label").apply(lambda g: g.val.mean())), 1)[0] * 10)
+{
+"F1": {
+"lr_hit_E0_ask": [
+0.8358505079868525,
+0.16101276979738308,
+0.14713340486658344,
+0.192633453301575
+],
+"by_hazard": {
+"calm": [
+0.7785,
+0.1527,
+0.1468,
+0.1962
+],
+"cold": [
+0.7773,
+0.1523,
+0.1466,
+0.196
+],
+"drought": [
+0.8854,
+0.1734,
+0.1465,
+0.1958
+],
+"dry": [
+0.8366,
+0.1647,
+0.1476,
+0.1969
+],
+"heat": [
+0.8059,
+0.159,
+0.148,
+0.1973
+],
+"monsoon": [
+0.9478,
+0.1717,
+0.1497,
+0.1812
+],
+"rain": [
+0.8966,
+0.1621,
+0.1492,
+0.1808
+],
+"snow": [
+0.7159,
+0.1245,
+0.1236,
+0.1738
+],
+"swing": [
+0.8169,
+0.1616,
+0.1486,
+0.1979
+],
+"wind": [
+0.8184,
+0.1607,
+0.147,
+0.1963
+]
+},
+"n": 95303,
+"trend_slope_per_year": 3.314477768976061e-05,
+"gap": 0.01376744902261184,
+"gap_se_years": 0.0013399505883096333
+},
+"F2": {
+"heat": {
+"hit_trend": 0.17751937984496124,
+"E0": 0.14752010600775195,
+"E2": 0.13476931983240445,
+"E5": 0.17065637281427976,
+"E6": 0.1683413909436135,
+"bias_E0": 0.02999927383720931,
+"bias_E2": 0.04275006001255677,
+"bias_E5": 0.006863007030681494,
+"bias_E6": 0.009177988901347732,
+"base_bias_E0": 0.01098105213178295
+},
+"cold": {
+"hit_trend": 0.1372093023255814,
+"E0": 0.1462976668604651,
+"E2": 0.17530475390585112,
+"E5": 0.13240426356142326,
+"E6": 0.14564669818787654,
+"bias_E0": -0.009088364534883715,
+"bias_E2": -0.038095451580269724,
+"bias_E5": 0.004805038764158156,
+"bias_E6": -0.008437395862295152,
+"base_bias_E0": 0.00569719302325582
+}
+},
+"F5": {
+"k1pct_shared": 13.269999999999998,
+"k1pct_indep": 1.137219999999999
+},
+"F5_trend": {
+"true_per_decade": 1.0,
+"real_value_trend": 0.9903711484593726,
+"shuffled_value_trend": -0.13866713352007992,
+"real_bias": 0.05209522142857143,
+"shuffled_bias": 0.013000994047619053
+}
+}
+Traceback (most recent call last):
+  File "/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/fake.py", line 81, in <module>
+    bj = base[base.line.notna()].set_index("ti"); mj = mut[mut.line.notna()].set_index("ti") if "line" in mut else mut.iloc[0:0]
+              ^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/generic.py", line 6299, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'line'

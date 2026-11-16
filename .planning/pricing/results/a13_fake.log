@@ -1,0 +1,30 @@
+  ok   parser: one MEX run lands as low 18.3, high 28.3, rain 4.3 mm for 2 July; low 18.9, high 32.2, rain missing for 3 July | got [18.299999237060547, 28.299999237060547, 4.300000190734863, 18.899999618530273, 32.20000076293945, True, True]
+  ok   clock: maker reads the 12Z sale-day run, 12/24/48 h stale makers read the runs 12/24/48 h older, buyer reads the latest run at or before 18Z, nobody reads the next day's 00Z run | got {'m0': (402.0, 214932), 'm12': (302.0, 214920), 'm24': (203.0, 214908), 'm48': (4.0, 214884), 'b': (402.0, 214932)}
+  ok   clock: on 01Z/13Z runs the maker reads 01Z (13Z + 6 h is after the sale) and the buyer reads 13Z | got (1, 13)
+[edge] a13_book.py rc 0 | A13-BOOK-DONE
+[edge] a13_check.py pre rc 0 | CLOCK-OK forecast rows checked 5921640 | DELETE-THE-FUTURE-OK rows compared 2196 cases 18 | KEYS-OK stations 8 | PARITY-OK rows 2160 | A13-CHECK-PRE-OK
+[edge] a13_fit.py rc 0 | A13-FIT-DONE
+[edge] a13_check.py post rc 0 | FIT-AUDIT-OK MAV heat 3 [2015, 2016] | DELETE-THE-FUTURE-CHANCE-OK chances compared 10827 | CONTROL-OK cells with 2,000+ fires: 120 of 120 largest absolute mean, points: 0.63 | A13-CHECK-POST-OK
+[edge] a13_score.py rc 0 | A13-SCORE-DONE 19035
+  ok   MEX does not reach lead 14, so the chance is E0 and B1 never fires on the climate quote | got 0
+  ok   A13b 4: with capped quotes left out, a buyer on the maker's own run never fires; any fire it had was at an ask of 0.99 | got (0, 3246)
+  ok   A13b 5: every 15%-line cell with 100+ taken carries a second interval (stations and years together) that brackets its loss ratio; ladder rows carry none | got (1198, 0.129, 0.072)
+  ok   A13b 4, edge: block S heat 1-day lead 1, M2 against B1: with capped quotes put back it fires 100+ times with lower bound above 100% (would fail P2); with them left out it does not fire and no B1 cell fails P2 | got (122, 1.0101, 0, 0)
+  ok   MAV has no rain at lead 3 from the 12Z run, so B1 never fires there | got 0
+  ok   at lead 14 the forecast chance is E0, so the Brier gap is exactly zero | got 0.0
+  ok   a buyer of every climate-priced contract pays about what it gets back (loss ratio near 100%) | got 0.886
+  ok   edge: at lead 1 B1 fires 2,000+ times, lower bound above 100%, picked-off points above 5 | got (20839, 3.464, 45.6)
+  ok   edge: the same on held-out stations alone | got (12895, 3.45)
+  ok   edge: the better guidance (B3) also beats the climate quote at lead 1 | got (20502, 3.634)
+  ok   edge: block S (short-range guidance) shows the same at lead 1 | got (16974, 3.78)
+  ok   edge: a forecast quote left open 48 hours loses to a buyer on the newest run at lead 1 | got (16017, 1.641)
+  ok   edge: forecast Brier score is better than climate's at lead 1, interval below zero | got -0.0812
+[noedge] a13_book.py rc 0 | A13-BOOK-DONE
+[noedge] a13_check.py pre rc 0 | CLOCK-OK forecast rows checked 5921640 | DELETE-THE-FUTURE-OK rows compared 2196 cases 18 | KEYS-OK stations 8 | PARITY-OK rows 2160 | A13-CHECK-PRE-OK
+[noedge] a13_fit.py rc 0 | A13-FIT-DONE
+[noedge] a13_check.py post rc 0 | FIT-AUDIT-OK MAV heat 3 [2015, 2016] | DELETE-THE-FUTURE-CHANCE-OK chances compared 10827 | CONTROL-OK cells with 2,000+ fires: 120 of 120 largest absolute mean, points: 0.54 | A13-CHECK-POST-OK
+[noedge] a13_score.py rc 0 | A13-SCORE-DONE 19035
+  ok   MEX does not reach lead 14, so the chance is E0 and B1 never fires on the climate quote | got 0
+  ok   A13b 4: with capped quotes left out, a buyer on the maker's own run never fires; any fire it had was at an ask of 0.99 | got (0, 0)
+  WRONG A13b 5: every 15%-line cell with 100+ taken carries a second interval (stations and years together) that brackets its loss ratio; ladder rows carry none | got (1053, 0.267, 0.128)
+A13-FAKE-FAILED: A13b 5: every 15%-line cell with 100+ taken carries a second interval (stations and years together) that brackets its loss ratio; ladder rows carry none

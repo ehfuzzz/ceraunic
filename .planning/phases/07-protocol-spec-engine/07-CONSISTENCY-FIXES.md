@@ -1,4 +1,4 @@
-# 07-CONSISTENCY-FIXES (doc-only pass, 2026-09-30; no git, no code)
+# 07-CONSISTENCY-FIXES (doc-only pass, 2026-09-30, sonnet55-high; no git, no code)
 - #1/#2/#3 SPEC §8.3: labelled "illustration at seniorPremiumBps = 2000 (v0 default is 30)"; redeem now `mul_div(4·10¹⁵, 40,000,780,001, 4·10¹⁶ + 10⁶)` = 4,000,077,999 (checked in Python); 30-bps split added (11,700 / 3,888,300); base = premium net of treasury fee in §8.3, §17, §18 (only remaining "gross" is the quoted old word in §18). Memo body/App E/App F and deck S-D evidence say net of fee too.
 - #10/#28 SPEC §8.2, §17: `withdrawDelay` 12 d and `unstakeCooldown` 12 d (= houseReturnWindow + 2), deploy guard stated for both; §17 rows added for signed vintage hash (#7) and staked-WI voting with ranges + timelock (v0 owner key).
 - #12 SPEC §3 (two new registry rows: `IDW:` and weekly `PRISM…PRCP7`, names marked indicative; PAIR row labelled v0 auction listing), §6.2 (three-type note), §17 (row replaces the listed-residual TODO).

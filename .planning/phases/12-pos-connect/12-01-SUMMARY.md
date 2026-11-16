@@ -24,5 +24,5 @@ Status: done, uncommitted (workers never commit). Everything runs on fixtures; n
 - csv-source.ts was written here (Phase 10-02 had not landed). CSV location ids are matched by local key (prefix "square:"/"csv:" stripped); parity compares on that key. 10-02 should adopt or amend.
 - Order count floor of 8 per open day so the planted edge-time / DST-hour orders always exist.
 - Vercel: fixtures are read with fs at runtime; the hosted demo (Phase 13) needs `outputFileTracingIncludes` for apps/portal/fixtures/square in next.config.ts (not touched here).
-- `next dev` smoke test auto-generated agent-rules files; I deleted them. Expect it again on any dev run.
+- `next dev` smoke test auto-generated apps/portal/AGENTS.md and CLAUDE.md; I deleted them. Expect it again on any dev run.
 - Not done (12-02): sandbox seeding, recorded pages, A5/A6.

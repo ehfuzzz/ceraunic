@@ -1,0 +1,254 @@
+{
+ "hand": [
+  {
+   "expected": "parser: one MEX run lands as low 18.3, high 28.3, rain 4.3 mm for 2 July; low 18.9, high 32.2, rain missing for 3 July",
+   "got": [
+    18.299999237060547,
+    28.299999237060547,
+    4.300000190734863,
+    18.899999618530273,
+    32.20000076293945,
+    true,
+    true
+   ]
+  },
+  {
+   "expected": "clock: maker reads the 12Z sale-day run, 12/24/48 h stale makers read the runs 12/24/48 h older, buyer reads the latest run at or before 18Z, nobody reads the next day's 00Z run",
+   "got": {
+    "m0": [
+     402.0,
+     214932
+    ],
+    "m12": [
+     302.0,
+     214920
+    ],
+    "m24": [
+     203.0,
+     214908
+    ],
+    "m48": [
+     4.0,
+     214884
+    ],
+    "b": [
+     402.0,
+     214932
+    ]
+   }
+  },
+  {
+   "expected": "clock: on 01Z/13Z runs the maker reads 01Z (13Z + 6 h is after the sale) and the buyer reads 13Z",
+   "got": [
+    1,
+    13
+   ]
+  }
+ ],
+ "edge": [
+  {
+   "expected": "MEX does not reach lead 14, so the chance is E0 and B1 never fires on the climate quote",
+   "got": 0
+  },
+  {
+   "expected": "A13b 4: with capped quotes left out, a buyer on the maker's own run never fires; any fire it had was at an ask of 0.99",
+   "got": [
+    0,
+    3246
+   ]
+  },
+  {
+   "expected": "A13b 5: 15%-line cells with 100+ taken carry a second interval (stations and years together) that brackets the loss ratio (over 99% of cells; lib.lr_boot gives none when a resample has no taken contracts, shown as blank); ladder rows carry none",
+   "got": [
+    1198,
+    0,
+    0.129,
+    0.072
+   ]
+  },
+  {
+   "expected": "A13b 4, edge: block S heat 1-day lead 1, M2 against B1: with capped quotes put back it fires 100+ times with lower bound above 100% (would fail P2); with them left out it does not fire and no B1 cell fails P2",
+   "got": [
+    122,
+    1.0101,
+    0,
+    0
+   ]
+  },
+  {
+   "expected": "MAV has no rain at lead 3 from the 12Z run, so B1 never fires there",
+   "got": 0
+  },
+  {
+   "expected": "at lead 14 the forecast chance is E0, so the Brier gap is exactly zero",
+   "got": 0.0
+  },
+  {
+   "expected": "a buyer of every climate-priced contract pays about what it gets back (loss ratio near 100%)",
+   "got": 0.886
+  },
+  {
+   "expected": "edge: at lead 1 B1 fires 2,000+ times, lower bound above 100%, picked-off points above 5",
+   "got": [
+    20839,
+    3.464,
+    45.6
+   ]
+  },
+  {
+   "expected": "edge: the same on held-out stations alone",
+   "got": [
+    12895,
+    3.45
+   ]
+  },
+  {
+   "expected": "edge: the better guidance (B3) also beats the climate quote at lead 1",
+   "got": [
+    20502,
+    3.634
+   ]
+  },
+  {
+   "expected": "edge: block S (short-range guidance) shows the same at lead 1",
+   "got": [
+    16974,
+    3.78
+   ]
+  },
+  {
+   "expected": "edge: a forecast quote left open 48 hours loses to a buyer on the newest run at lead 1",
+   "got": [
+    16017,
+    1.641
+   ]
+  },
+  {
+   "expected": "edge: forecast Brier score is better than climate's at lead 1, interval below zero",
+   "got": -0.0812
+  }
+ ],
+ "noedge": [
+  {
+   "expected": "MEX does not reach lead 14, so the chance is E0 and B1 never fires on the climate quote",
+   "got": 0
+  },
+  {
+   "expected": "A13b 4: with capped quotes left out, a buyer on the maker's own run never fires; any fire it had was at an ask of 0.99",
+   "got": [
+    0,
+    0
+   ]
+  },
+  {
+   "expected": "A13b 5: 15%-line cells with 100+ taken carry a second interval (stations and years together) that brackets the loss ratio (over 99% of cells; lib.lr_boot gives none when a resample has no taken contracts, shown as blank); ladder rows carry none",
+   "got": [
+    1053,
+    1,
+    0.267,
+    0.128
+   ]
+  },
+  {
+   "expected": "MAV has no rain at lead 3 from the 12Z run, so B1 never fires there",
+   "got": 0
+  },
+  {
+   "expected": "at lead 14 the forecast chance is E0, so the Brier gap is exactly zero",
+   "got": 0.0
+  },
+  {
+   "expected": "a buyer of every climate-priced contract pays about what it gets back (loss ratio near 100%)",
+   "got": 0.886
+  },
+  {
+   "expected": "no edge: weight on the forecast feature is under 0.3 (edge case: above 2)",
+   "got": [
+    0.148,
+    3.82
+   ]
+  },
+  {
+   "expected": "no edge: B1 does not beat the climate quote (lower bound not above 100%) and picked-off points are under 5",
+   "got": [
+    0.932,
+    2.2
+   ]
+  },
+  {
+   "expected": "no edge: B3 the same",
+   "got": [
+    14452,
+    0.94
+   ]
+  },
+  {
+   "expected": "no edge: no stale forecast quote (12, 24, 48 h) loses to the newest run at any lead, hazards pooled",
+   "got": [
+    15,
+    0.941
+   ]
+  },
+  {
+   "expected": "recorded, not required: the literal reading (old run, sale lead) on the same no-edge data; a lower bound above 1 here is the false alarm that made it a sensitivity",
+   "got": [
+    15,
+    1.001,
+    2.4
+   ]
+  },
+  {
+   "expected": "no edge: forecast Brier score is within 0.01 of climate's",
+   "got": -7e-05
+  }
+ ],
+ "drivers": [
+  {
+   "expected": "part 1 driver: ends DONE, scores block X with buyers B0, B1, B2 only, no block S, and the report's first lines say P1 and P2 are read on B1 alone and that this is weaker than intended",
+   "got": [
+    "DONE",
+    [
+     "B0",
+     "B1",
+     "B2"
+    ]
+   ]
+  },
+  {
+   "expected": "part 2 driver: ends DONE, writes REPORT-A13-PART2.md, and block X holds buyer B3 rows only",
+   "got": [
+    "DONE",
+    [
+     "B3"
+    ]
+   ]
+  },
+  {
+   "expected": "part 2, edge: in block S (MAV maker) both B1 and the NBE buyer B3 beat the climate quote at lead 1",
+   "got": [
+    16974,
+    3.78,
+    17954,
+    3.749
+   ]
+  },
+  {
+   "expected": "part 2, edge: the NBE rain model has exactly zero weight on spread (it has none), the NBE heat model has a spread weight, and B3 on 1-day rain beats the climate quote at lead 1",
+   "got": [
+    0.0,
+    0.1634,
+    3490,
+    4.592
+   ]
+  },
+  {
+   "expected": "a table with one run listed twice: the driver ends STOPPED on the keys check, with nothing fitted and nothing scored",
+   "got": [
+    "STOPPED",
+    [
+     "CHECK-FAIL keys: runs not unique FKA MEX"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Phase 2 (EVAL-01) summary: station hedge quality
 
-Worker: worker, 2026-09-30. PREREG frozen 13:22:08Z; final run 13:37Z (`uv run python scripts/eval02.py --all`,
+Worker: opus55-high, 2026-09-30. PREREG frozen 13:22:08Z; final run 13:37Z (`uv run python scripts/eval02.py --all`,
 24 s, deterministic). Nothing committed or staged.
 
 ## Verdicts (rule A: K = second-bracket floor, 24 h before close, liquid = NY + CHI + MIA)

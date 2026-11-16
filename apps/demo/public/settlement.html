@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Settlement check | Ceraunic simulated weather contracts</title>
+<meta name="theme-color" content="#02286e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23023c96'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23ffb547'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="desk.css">
+<link rel="stylesheet" href="site.css">
+<style>
+  .caveats { margin:8px 0 0; padding-left:22px; font-size:17px; color:var(--ink); max-width:68ch; }
+  .caveats li { margin:0 0 8px; }
+  .answer p { margin:0 0 12px; font-size:17px; max-width:66ch; }
+  .answer ul { margin:0 0 12px; padding-left:22px; }
+  .answer li { margin:0 0 8px; font-size:17px; max-width:66ch; }
+  .answer .lead { font-size:22px; font-weight:500; color:var(--ink); line-height:1.4; }
+  .filters { display:flex; flex-wrap:wrap; gap:12px 16px; margin:10px 0; }
+  .filters label { display:flex; flex-direction:column; gap:6px; font-weight:600; font-size:15px; flex:1 1 180px; }
+  .defs dt { font-weight:600; margin-top:10px; }
+  .defs dd { margin:2px 0 0; font-size:15.5px; color:var(--muted); }
+  td.na { color:var(--muted); }
+  .pill { display:inline-block; font:600 12px/1 var(--sans); padding:4px 8px; border-radius:6px; background:var(--muted); color:#fff; white-space:nowrap; }
+  .pill.bad { background:var(--loss); } .pill.mid { background:#8a6a14; } .pill.good { background:var(--gain); }
+  .scroll.tall { max-height:70vh; overflow:auto; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-bar">
+    <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+    <nav class="site-nav" aria-label="Pages">
+      <a class="nav-map" href="index.html">Map</a>
+      <a href="desk.html">Trader desk</a>
+      <a href="settlement.html" aria-current="page">Settlement check</a>
+    </nav>
+  </div>
+  <p class="simnote" role="note">Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+</header>
+<div class="painted">
+<div class="wrap title-block">
+  <h1 class="long">How often does settling on model data differ from one station?</h1>
+  <p class="lede">A contract has to settle on some weather source. We tested two: gridded model data for the area around a city, and one weather station near it.</p>
+
+  
+</div>
+</div>
+<main class="wrap">
+  <section class="card" aria-labelledby="h-cav">
+    <h2 id="h-cav">Read this first</h2>
+    <ul class="caveats">
+      <li>A mismatch does not say which side was right. It only says the two sources differ.</li>
+      <li>This is historical gridded data, a reanalysis that arrives days late. It is not the real-time feed a live contract would need.</li>
+      <li>Radar was not tested.</li>
+      <li>One grid cell is compared with one station. A station can be kilometres from the grid cell and at a different height.</li>
+    </ul>
+  </section>
+
+  <div id="state" class="card" aria-live="polite"><p>Loading the results...</p></div>
+
+  <div id="results" hidden>
+    <section class="card answer" aria-labelledby="h-ans">
+      <h2 id="h-ans">The plain answer</h2>
+      <div id="answer"></div>
+    </section>
+
+    <section class="card" aria-labelledby="h-pool">
+      <h2 id="h-pool">All cities together, by contract</h2>
+      <p class="hint">Two intervals, both 95%. "Months" resamples year-months. "Cities + months" also resamples cities, so it is wider and is the fairer one if you mean cities in general. The cities were hand-picked, not random, and only cities with enough station data are counted.</p>
+      <div class="scroll"><table id="pooled" style="min-width:860px"><thead><tr>
+        <th>Contract</th><th>Cities</th><th>Differ on all days</th><th>Differ on days either pays</th><th>Model pays, given station pays</th><th>Station pays, given model pays</th><th>Without flagged stations</th><th>Reading</th>
+      </tr></thead><tbody></tbody></table></div>
+      <p class="hint">"Reading" follows the rules we wrote down before any number was computed: lower bound (months) of "model pays, given station pays" at 80% or more = tracks the station, 50% to 80% = partly, under 50% = does not track.</p>
+    </section>
+
+    <section class="card" aria-labelledby="h-second">
+      <h2 id="h-second">Is one station the truth? A second station near the same city</h2>
+      <p id="second-text" class="answer-p"></p>
+      <div class="scroll"><table id="second" style="min-width:720px"><thead><tr>
+        <th>Contract</th><th>Cities</th><th>Second station pays, given first pays</th><th>Model pays, given first pays</th><th>Differ on all days: second station</th><th>Differ on all days: model</th>
+      </tr></thead><tbody></tbody></table></div>
+      <p class="hint">Same days, same cities. The second station is often a few km to about 20 km from the first and uses the first station's line. It does better than the model in most contracts, but it still misses some of the first station's paying days. So neither source is a clean truth.</p>
+    </section>
+
+    <section class="card" id="burst" aria-labelledby="h-burst">
+      <h2 id="h-burst">Rain-burst check</h2>
+      <div id="burst"></div>
+    </section>
+
+    <section class="card" aria-labelledby="h-rows">
+      <h2 id="h-rows">City by contract</h2>
+      <div class="filters">
+        <label>Contract<select id="f-contract"></select></label>
+        <label>Day alignment<select id="f-align">
+          <option value="main">As written: same day on both</option>
+          <option value="aligned">Best-lined-up shift (station day moved by up to 1)</option>
+        </select></label>
+      </div>
+      <dl class="defs" id="defs"></dl>
+      <p class="hint">Mismatch rate: the share of all days on which exactly one source says the contract pays. Rows without enough data are kept and marked.</p>
+      <div class="scroll tall"><table id="rows" style="min-width:900px"><thead><tr>
+        <th>City</th><th>Contract</th><th>Line</th><th>Station, distance</th><th>Station pays</th><th>Model pays</th><th>Mismatch rate</th><th>Model pays, given station pays</th><th>Station pays, given model pays</th><th>Days</th><th class="wrapok">Notes</th>
+      </tr></thead><tbody></tbody></table></div>
+    </section>
+  </div>
+</main>
+<div class="harbour" aria-hidden="true"></div>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+      <p>Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+    </div>
+    <div class="foot-legal">
+      <p>Past weather in this demo comes from historical gridded data, not a live feed. Radar isn't used. Not insurance, not an offer.</p>
+      <p>A research demo from Ceraunic. Nothing here is advice or an offer.</p>
+    </div>
+    <div class="foot-links">
+      <p><a href="settlement.html">How well does this data match stations?</a></p>
+      <p>Map data from Natural Earth and NOAA.</p>
+      <details class="credits"><summary>Credits</summary>
+        <p>Credits: gridded model data from Open-Meteo (CC BY 4.0), which uses ERA5 from Copernicus. Station data from NOAA GHCN-Daily and NOAA Global Hourly (for the hourly rain check).</p>
+      </details>
+    </div>
+  </div>
+</footer>
+<script type="module" src="settlement.js"></script>
+</body>
+</html>

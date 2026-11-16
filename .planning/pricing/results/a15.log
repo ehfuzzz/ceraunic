@@ -1,0 +1,58 @@
+2026-11-13T02:20:13Z driver up pid 28162 (A15_SCORE=1 A15_FROM=start)
+2026-11-13T02:20:13Z START check-pre
+CLOCK-OK A15 run columns checked 16219639 (Blend run + 2 h + staleness, MEX run + 6 h + staleness, B6 runs at or before the sale, MAV run + 6 h); B5/B7 saved runs equal the newest run at or before the sale on 3671359 rows
+  join heat 1d scored 592053 | MEX saved 592053 joined 592053 covered 422895 | MAV saved 1565217 joined 253737 covered 169158
+  join heat 3d scored 196980 | MEX saved 196980 joined 196980 covered 140700 | MAV saved 521586 joined 84420 covered 56280
+  join heat 7d scored 84000 | MEX saved 84000 joined 84000 covered 60000 | MAV no file
+  join cold 1d scored 592053 | MEX saved 592053 joined 592053 covered 422895 | MAV saved 1565217 joined 253737 covered 253677
+  join cold 3d scored 196980 | MEX saved 196980 joined 196980 covered 140700 | MAV saved 521556 joined 84420 covered 84420
+  join cold 7d scored 84000 | MEX saved 84000 joined 84000 covered 60000 | MAV no file
+  join rain 1d scored 549955 | MEX saved 549955 joined 549955 covered 314260 | MAV saved 1405713 joined 235695 covered 157082
+  join rain 3d scored 190820 | MEX saved 190820 joined 190820 covered 109040 | MAV saved 484536 joined 81780 covered 54466
+  join rain 7d scored 82348 | MEX saved 82348 joined 82348 covered 47056 | MAV no file
+JOIN-OK B5 (MEX) saved/joined/covered [2569189, 2569189, 1717546] B7 (MAV) saved/joined/covered [6063825, 993789, 775083] (each saved chance joins to at most one scored row)
+FILL-OK every stored F4 model uses A14b rule 2 (feature): 36 models
+A15-CHECK-PRE-OK
+PEAK-RSS-MB 290 limit 1400 rc 0
+2026-11-13T02:20:18Z END check-pre rc=0 PEAK-RSS-MB 290 limit 1400 rc 0
+2026-11-13T02:20:18Z START fit
+2026-11-13T02:20:23Z a15 fit heat 1 F4-universe rows 969213 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 592053 rows with B6 507474 with B5 422895 with B7 169158
+2026-11-13T02:20:26Z a15 fit heat 3 F4-universe rows 322800 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 196980 rows with B6 168840 with B5 140700 with B7 56280
+2026-11-13T02:20:27Z a15 fit heat 7 F4-universe rows 138053 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 84000 rows with B6 72000 with B5 60000 with B7 0
+2026-11-13T02:20:32Z a15 fit cold 1 F4-universe rows 969213 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 592053 rows with B6 507474 with B5 422895 with B7 253677
+2026-11-13T02:20:34Z a15 fit cold 3 F4-universe rows 322800 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 196980 rows with B6 168840 with B5 140700 with B7 84420
+2026-11-13T02:20:36Z a15 fit cold 7 F4-universe rows 138060 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 84000 rows with B6 72000 with B5 60000 with B7 0
+2026-11-13T02:20:40Z a15 fit rain 1 F4-universe rows 901983 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 549955 rows with B6 471390 with B5 314260 with B7 157082
+2026-11-13T02:20:43Z a15 fit rain 3 F4-universe rows 312659 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 190820 rows with B6 163560 with B5 109040 with B7 54466
+2026-11-13T02:20:44Z a15 fit rain 7 F4-universe rows 135273 B6 models per lead {1: [2023, 2024, 2025, 2026], 2: [2023, 2024, 2025, 2026], 3: [2023, 2024, 2025, 2026], 5: [2023, 2024, 2025, 2026], 7: [2023, 2024, 2025, 2026], 10: [2023, 2024, 2025, 2026], 14: []} scored rows 82348 rows with B6 70584 with B5 47056 with B7 0
+A15-FIT-DONE
+PEAK-RSS-MB 890 limit 1400 rc 0
+2026-11-13T02:20:45Z END fit rc=0 PEAK-RSS-MB 890 limit 1400 rc 0
+2026-11-13T02:20:45Z START check-post
+PARITY-OK fresh M4 (Blend run + 2 h, MEX run + 6 h) equals A14's saved F4 on 2569189 scored rows (largest gap under 2e-6)
+CLOCK-OK A15 chance-file run columns checked 26685679
+FIT-AUDIT-OK B6 heat 7 leads [1, 2] models 216
+DELETE-THE-FUTURE-CHANCE-OK scored rows compared 1675 (each: fresh M4, stale M4 at 12, 24, 48 h, B6) station-years [('KSEA', 2023), ('KSEA', 2024), ('KPHX', 2024)]
+ACCOUNTING-OK station x maker cases 6
+CONTROL-OK cells with 2,000+ fires: 42 of 56 largest absolute mean, points: 0.17
+A15-CHECK-POST-OK
+PEAK-RSS-MB 529 limit 1400 rc 0
+2026-11-13T02:21:17Z END check-post rc=0 PEAK-RSS-MB 529 limit 1400 rc 0
+2026-11-13T02:21:17Z START score
+2026-11-13T02:22:34Z scored heat 1 514920 76 s
+2026-11-13T02:23:24Z scored heat 3 171540 126 s
+2026-11-13T02:24:03Z scored heat 7 73380 165 s
+2026-11-13T02:25:20Z scored cold 1 514920 242 s
+2026-11-13T02:26:10Z scored cold 3 171540 292 s
+2026-11-13T02:26:51Z scored cold 7 73380 333 s
+2026-11-13T02:27:59Z scored rain 1 482312 401 s
+2026-11-13T02:28:46Z scored rain 3 166979 448 s
+2026-11-13T02:29:23Z scored rain 7 72161 485 s
+A15-SCORE-DONE 22344
+PEAK-RSS-MB 579 limit 1400 rc 0
+2026-11-13T02:30:50Z END score rc=0 PEAK-RSS-MB 579 limit 1400 rc 0
+2026-11-13T02:30:50Z START table
+A15-TABLE-DONE
+PEAK-RSS-MB 160 limit 1400 rc 0
+2026-11-13T02:30:56Z END table rc=0 PEAK-RSS-MB 160 limit 1400 rc 0
+2026-11-13T02:30:56Z A15-DONE. Results in results/a15 (REPORT-A15.md, TABLES-A15.md, summary.json). All numbers simulated.

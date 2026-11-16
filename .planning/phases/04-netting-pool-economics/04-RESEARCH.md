@@ -70,7 +70,7 @@ Station IDs and record starts (GHCN-D inventory, checked today): Central Park US
 
 **Installation:**
 ```bash
-cd ~/weather-insurance && uv add arch
+cd /Users/ehfuzzz/Desktop/weather-insurance && uv add arch
 ```
 
 ## Sector Elasticity Priors (freeze in 04-01 before any netting number)
@@ -570,7 +570,7 @@ participation {0.5, 2, 10 %} × cutoff {24 h, 2 h} × fee {0, 10, 25, 50 bps} ×
 - Solvency II Directive 2009/138/EC Art. 101(3) (VaR 99.5 %, one year) — `https://www.legislation.gov.uk/eudr/2009/138/article/101`
 - Roth Tran (2022 WP / 2023 Mgmt Sci), "Sellin' in the Rain" — `https://www.frbsf.org/wp-content/uploads/wp2022-02.pdf` (Tables 3–4, Section 5); FRBSF Economic Letter 2022-23 `https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/08/impact-of-weather-on-retail-sales/`
 - Deryugina (2021), "Climate Change and the Economy: The Role of Consumer Demand" — `https://ormir.giesbusiness.illinois.edu/docs/librariesprovider9/pdf/climate-change-and-the-economy_-the-role-of-consumer-demand.pdf`
-- hl-mm ins1 / ins2 (read-only) — `~/hl-mm-wt/corpus-fix/reports/ins1/README.md`, `prior/hl-mm-ins/reports/ins1/results.txt`, `prior/hl-mm-ins/reports/ins2/README.md`
+- hl-mm ins1 / ins2 (read-only) — `/Users/ehfuzzz/Desktop/hl-mm-wt/corpus-fix/reports/ins1/README.md`, `prior/hl-mm-ins/reports/ins1/results.txt`, `prior/hl-mm-ins/reports/ins2/README.md`
 
 ### Secondary (MEDIUM confidence)
 - Lazo, Lawson, Larsen & Waldman (2011), BAMS 92:709–720, DOI 10.1175/2011BAMS2928.1 — via UCAR release `https://news.ucar.edu/4810/economic-cost-weather-may-total-485-billion-us` (full text blocked)

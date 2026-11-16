@@ -1,0 +1,67 @@
+{
+  "read": "Rain is what hurts here: a sudden burst empties the terrace and a wet summer thins out the whole season. A very hot spell can also keep people indoors. This is a sample answer for testing.",
+  "hedges": [
+    {
+      "hazard": "burst1h",
+      "threshold": 10,
+      "monthFrom": 6,
+      "monthTo": 8,
+      "days": "season",
+      "dows": null,
+      "side": "yes",
+      "lossPerEvent": 4000,
+      "lossAssumption": "One burst closes the terrace for a busy evening and means some repairs. We guessed $4,000.",
+      "title": "Cover for a summer cloudburst",
+      "why": "One heavy hour can flood the terrace and cancel a night of bookings.",
+      "otherSide": "A flood-repair firm sells this side, since a burst brings it work."
+    },
+    {
+      "hazard": "rain",
+      "threshold": 100,
+      "monthFrom": 5,
+      "monthTo": 9,
+      "days": "season",
+      "dows": [5, 6],
+      "side": "yes",
+      "lossPerEvent": 12000,
+      "lossAssumption": "A wet season on Fridays and Saturdays could take about a tenth off yearly sales. We guessed $12,000.",
+      "title": "Cover for a wet run of weekends",
+      "why": "Most of the money comes in on Friday and Saturday nights, so rain on those days counts most.",
+      "otherSide": "A cinema gets busier when it rains on weekends, so it can sell this side."
+    },
+    {
+      "hazard": "heat",
+      "threshold": 30,
+      "monthFrom": 6,
+      "monthTo": 8,
+      "days": "season",
+      "dows": null,
+      "side": "no",
+      "lossPerEvent": 2500,
+      "lossAssumption": "A warm summer brings the crowd in. A summer with no warm spell could cost about $2,500 in sales.",
+      "title": "Cover for a summer that never warms up",
+      "why": "A rooftop does best on warm evenings. This one pays if the warm spell never comes.",
+      "otherSide": "A cooling firm that does well in a warm summer can take the other side."
+    },
+    {
+      "hazard": "not-a-hazard",
+      "threshold": 1,
+      "monthFrom": 1,
+      "monthTo": 2,
+      "days": "season",
+      "dows": null,
+      "side": "yes",
+      "lossPerEvent": 100,
+      "lossAssumption": "This line is here so tests can check that a bad hedge gets dropped.",
+      "title": "This should never show",
+      "why": "It should fail the check.",
+      "otherSide": "Nobody."
+    }
+  ],
+  "assumptions": [
+    "A busy night brings in about $4,000. AI estimate, change it if wrong.",
+    "The terrace is open from May to September. AI estimate.",
+    "Most of the money comes in on Fridays and Saturdays. AI estimate."
+  ],
+  "source": "ai"
+}

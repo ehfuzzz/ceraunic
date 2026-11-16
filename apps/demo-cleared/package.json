@@ -1,0 +1,17 @@
+{
+  "name": "ceraunic-demo-cleared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Simulated weather-hedging demo, cleared data sources only. Worker serves /api/* and static assets from public/.",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "deploy": "./build.sh && wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.4.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.156.2"
+  }
+}

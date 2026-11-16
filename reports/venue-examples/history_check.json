@@ -1,0 +1,134 @@
+[
+ {
+  "who": "Outdoor festival (3-day weekend)",
+  "place": "Austin, Texas",
+  "years": "1981 to 2026",
+  "all_years": "13 of 46",
+  "share_all": 0.283,
+  "last20": "3 of 20",
+  "share_last20": 0.15,
+  "share_last20_recent_weighted": 0.092,
+  "model_chance": 0.1472,
+  "price": 0.247,
+  "price_over_share_all": -0.126,
+  "paid_years": [
+   1981,
+   1985,
+   1990,
+   1993,
+   1995,
+   1997,
+   1998,
+   1999,
+   2001,
+   2004,
+   2007,
+   2009,
+   2019
+  ]
+ },
+ {
+  "who": "Builder (wet month stops work)",
+  "place": "Seattle",
+  "years": "1981 to 2026",
+  "all_years": "6 of 46",
+  "share_all": 0.13,
+  "last20": "1 of 20",
+  "share_last20": 0.05,
+  "share_last20_recent_weighted": 0.06,
+  "model_chance": 0.1495,
+  "price": 0.196,
+  "price_over_share_all": 0.503,
+  "paid_years": [
+   1986,
+   1990,
+   1992,
+   1998,
+   2006,
+   2020
+  ]
+ },
+ {
+  "who": "Ski resort (poor snow season)",
+  "place": "Park City, Utah",
+  "years": "1981 to 2026",
+  "all_years": "4 of 46",
+  "share_all": 0.087,
+  "last20": "3 of 20",
+  "share_last20": 0.15,
+  "share_last20_recent_weighted": 0.196,
+  "model_chance": 0.1993,
+  "price": 0.281,
+  "price_over_share_all": 2.232,
+  "paid_years": [
+   1992,
+   2015,
+   2018,
+   2026
+  ]
+ },
+ {
+  "who": "Delivery firm (big one-day snowfall)",
+  "place": "Chicago",
+  "years": "1981 to 2026",
+  "all_years": "5 of 46",
+  "share_all": 0.109,
+  "last20": "2 of 20",
+  "share_last20": 0.1,
+  "share_last20_recent_weighted": 0.144,
+  "model_chance": 0.1494,
+  "price": 0.226,
+  "price_over_share_all": 1.079,
+  "paid_years": [
+   1998,
+   1999,
+   2002,
+   2019,
+   2024
+  ]
+ },
+ {
+  "who": "Farm (dry growing season)",
+  "place": "Des Moines, Iowa",
+  "years": "1981 to 2026",
+  "all_years": "2 of 46",
+  "share_all": 0.043,
+  "last20": "2 of 20",
+  "share_last20": 0.1,
+  "share_last20_recent_weighted": 0.058,
+  "model_chance": 0.1425,
+  "price": 0.192,
+  "price_over_share_all": 3.416,
+  "paid_years": [
+   2012,
+   2013
+  ]
+ },
+ {
+  "who": "Heating supplier (hard freeze)",
+  "place": "Boston",
+  "years": "1981 to 2026",
+  "all_years": "12 of 46",
+  "share_all": 0.261,
+  "last20": "4 of 20",
+  "share_last20": 0.2,
+  "share_last20_recent_weighted": 0.128,
+  "model_chance": 0.143,
+  "price": 0.232,
+  "price_over_share_all": -0.111,
+  "paid_years": [
+   1981,
+   1982,
+   1984,
+   1986,
+   1994,
+   1996,
+   2003,
+   2004,
+   2009,
+   2011,
+   2014,
+   2018
+  ]
+ }
+]

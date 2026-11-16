@@ -1,0 +1,18 @@
+{
+ "snapshots": 113022,
+ "events": 4530,
+ "sum_ask_median": 1.1300000000000001,
+ "sum_bid_median": 0.94,
+ "viol_yes_prefee": 701,
+ "viol_no_prefee": 4078,
+ "viol_yes": 67,
+ "viol_no": 255,
+ "persist_yes": 4,
+ "persist_no": 84,
+ "tradeable_yes": 0,
+ "tradeable_no": 35,
+ "legacy_events": 308,
+ "legacy_snaps": 8366,
+ "legacy_mono_viol": 1,
+ "runtime_s": 5.5954999923706055
+}

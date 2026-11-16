@@ -20,6 +20,7 @@ Read first on resume: this file, then .planning/STATE.md, then .planning/PROJECT
 7. Security: rotate the Main Brain Upstash token (printed into a worker transcript by `upstash redis list`).
 
 ## Routing on resume
+Seat = Fable (orchestrate, review, commit); workers via the Agent tool (opus55-high hard, opus55-medium bounded, sonnet55-high default); commit subsets with a private GIT_INDEX_FILE; workers never commit. Ledger: ~/.claude/worker-ledger.jsonl.
 
 ## Update 2026-09-30 ~17:05Z — pause lifted, Wave E running
 Five workers dispatched (all checkpointable; the seat commits each as it lands):
@@ -27,7 +28,7 @@ A rain cover end to end (engine pricing → API quoting → portal coverage → 
 If stopped mid-wave: each worker writes its SUMMARY under its phase dir; anything uncommitted is listed by `git status`; commit with the private-index method and re-dispatch only what has no SUMMARY.
 
 ## Update ~17:30Z
-- Consistency review landed (07-CONSISTENCY.md, 28 items) + seat rulings (07-CONTEXT.md last addendum). Doc fixes running (07-CONSISTENCY-FIXES.md); contract items (withdrawDelay 12 d + guard, 3 tests) folded into the audit worker; portal copy items folded into the rain worker. Rendered crypto deck republished (v5) with the three claim fixes.
+- Consistency review landed (07-CONSISTENCY.md, 28 items) + seat rulings (07-CONTEXT.md last addendum). Doc fixes running (sonnet, 07-CONSISTENCY-FIXES.md); contract items (withdrawDelay 12 d + guard, 3 tests) folded into the audit worker; portal copy items folded into the rain worker. Rendered crypto deck republished (v5) with the three claim fixes.
 - Still running: A rain cover, B audit, C rain book, E legal recheck, F doc fixes. Commit each on landing; STATE.md 'Last activity' tracks it.
 
 ## Update ~18:05Z
@@ -43,11 +44,11 @@ If stopped mid-wave: each worker writes its SUMMARY under its phase dir; anythin
 ## Update 2026-09-30T19:12:06Z
 - 13-RAIN committed (rain cover live at wi-portal.vercel.app, smoke 15/15). docs/SPEC.md left uncommitted on purpose: it holds E-A's rain rows AND 08-HARDEN's §6 edits; commit it when both land.
 - Seat ruling in 07-CONTEXT.md: trace = dry (KXRAIN settled 26/26 trace days NO). E-A agent continues: TRACE_IS_WET=False, drop trace charge, SPEC §3/§7.1/§17/§18, portal copy, reseed (smoke B8 payout  → ), redeploy, smoke, evidence json reports/eval-01/trace_kxrain_2026.json, appends "Trace flip" to 13-RAIN-SUMMARY.md.
-- Then: pass for report §2/§11 trace caveat + memo/deck outline; seat updates fintech slide 7 card + the "rain comes next" lines in gen.py/render_decks.py and republishes f07 (+ any shared slide).
+- Then: sonnet pass for report §2/§11 trace caveat + memo/deck outline; seat updates fintech slide 7 card + the "rain comes next" lines in gen.py/render_decks.py and republishes f07 (+ any shared slide).
 
 ## Update 2026-09-30T19:25:15Z
 - Landed: 366840f trace flip (rain cover = measurable rain only, matches KXRAIN 216/216; demo reseeded, smoke 15/15) and 8c98a2e 08-HARDEN (findings 1–6, 41 forge tests, fixtures 3,251 events, SPEC §6.1/§8.2/§18). Tree clean.
-- Running: 13-RAIN-DOCS (report §2/§11 trace caveat, memo claim-window line, build_decks slide 7 + status) → 13-RAIN-DOCS-SUMMARY.md; 09-LAPSE (API epoch lapse step, cancel route, mirror handlers, portal claim-by) → 09-LAPSE-SUMMARY.md, NOT deployed.
+- Running: 13-RAIN-DOCS (sonnet; report §2/§11 trace caveat, memo claim-window line, build_decks slide 7 + status) → 13-RAIN-DOCS-SUMMARY.md; 09-LAPSE (sonnet; API epoch lapse step, cancel route, mirror handlers, portal claim-by) → 09-LAPSE-SUMMARY.md, NOT deployed.
 - Seat still owes: republish fintech slide f07 (gen.py already edited + rendered in scratchpad; scripts/render_decks.py synced); after 09-LAPSE lands: deploy-engine.sh + deploy-portal.sh, smoke, commit.
 - Known: engine deploy at the trace flip shipped 08-HARDEN's engine edits early (tests + golden green at the time). Per-address order cap can be sidestepped with ~10 wallets (house exemption is the real protection) — logged in 08-AUDIT.
 
@@ -65,6 +66,7 @@ If stopped mid-wave: each worker writes its SUMMARY under its phase dir; anythin
 
 ## Update 2026-09-30T19:34:57Z — autonomous scope complete
 - 09-LAPSE deployed and smoked (15/15, no reseed needed); SMOKE.md + 04-seeded-pool.png committed. Nothing is running.
+- Where things stand: demo https://wi-portal.vercel.app (heat / cool / rain cover, sim mode); decks crypto v8 https://claude.ai/artifact/TNEgKg3DaDynk7bapydLCg, fintech v8 https://claude.ai/artifact/NntUWTLnyse7eER21zQFxa (both private; {{TEAM_LINE}} still on the last slide); report reports/EVALUATION.md; memos reports/pitch/14-*, 15-*.
 - Resume rule unchanged: commit with the private index; run `forge test` and `uv run pytest -q` before touching contracts/engine; re-dispatch only phases with no SUMMARY. All Wave E summaries exist (04-RAIN, 04-RAIN-PLACE, 13-RAIN, 13-RAIN-DOCS, 08-AUDIT hardening section, 09-LAPSE, 02-TRACE-SENSITIVITY).
 
 ## Update 2026-09-30T20:29:07Z — owner GSD round
@@ -86,7 +88,7 @@ If stopped mid-wave: each worker writes its SUMMARY under its phase dir; anythin
 - Resume checklist: read this file's last three sections; `git status` must be clean; then either the Phase 3 re-pull (after the gate) or the owner items (team line, testnet "deployed", Square "square token in").
 
 ## Resume window 2026-09-30T22:20:19Z → 22:50Z (owner relay via ORFE session)
-- Running: 03-GAPFILL (fetches the missing tmax 2026-08-01 PRISM disc day, which is fetchable now, re-runs eval03 --all, make report, build_decks, prints old→new; hard stop 22:42Z with restore-on-abort). Lands as 03-GAPFILL-SUMMARY.md. If it changed numbers: commit + fix hand-written deck numbers if they moved; if aborted: nothing to do.
+- Running: 03-GAPFILL (sonnet; fetches the missing tmax 2026-08-01 PRISM disc day, which is fetchable now, re-runs eval03 --all, make report, build_decks, prints old→new; hard stop 22:42Z with restore-on-abort). Lands as 03-GAPFILL-SUMMARY.md. If it changed numbers: commit + fix hand-written deck numbers if they moved; if aborted: nothing to do.
 
 ## PAUSE 2026-09-30T22:22:33Z (end of the owner's 30-minute window; same pause rules as before)
 - Gap-fill did not happen: PRISM's real limit is 2 downloads per file per Pacific day (IP block threatened on repeats). 03-GAPFILL-SUMMARY.md has the details; nothing changed, tree clean.
@@ -96,9 +98,10 @@ If stopped mid-wave: each worker writes its SUMMARY under its phase dir; anythin
 - Owner typed "tell all other agents to now resume" in this session; relayed to all peer sessions. This session is resumed as well: the 2026-10-01 11:47 EDT cron (Phase 3 re-pull) will be acted on. Nothing else to do before the PRISM gate except owner items.
 
 ## Update 2026-09-30T23:28:15Z — worker transport changed
+- Owner confirmed: all workers via Qasim Omer's CLI login (headless `claude -p`), seat orchestrates only, no Agent-tool workers. Dispatcher: scripts/qrun.sh (also $S/qrun.sh in the seat scratchpad). Brief files → $S/q/<name>.brief.md; logs $S/q/<name>.log with QRUN-DONE; inbox $S/q/inbox/<name>.txt.
 - Cron for the Phase 3 re-pull re-created at 2026-10-01 03:17 EDT (07:17Z): the worker first sets the gate constant in scripts/phase3_repull.sh to 2026-10-01T07:00:00Z (PRISM resets at Pacific midnight), then runs it, then the default prism pull once for the 08-01 tmax day, eval03 --all, report, decks, and writes 03-REPULL-SUMMARY.md. Seat then commits, fixes hand-written pair counts, republishes slides, notifies owner.
 
-## Update 2026-10-02 — Phase 3 PRISM re-pull done (worker: worker; nothing committed)
+## Update 2026-10-02 — Phase 3 PRISM re-pull done (worker: opus55-medium; nothing committed)
 - `bash scripts/phase3_repull.sh` ran 06:21-08:27Z, exit 0: 2008 PRISM files for the 9 missing cells (each requested once), `eval03.py --all`, `make report`, `build_decks.py`. Log `var/phase3-repull/run-2026-10-02.log`; old -> new `var/phase3-repull/changes.tsv` (var/ is gitignored, so the headline table is copied into 03-REPULL-SUMMARY.md).
 - G1-P now runs on 37/37 temperature and 26/26 rain pairs (was 27 and 19). The 46 pairs already evaluated did not move. Rain G1-P ΔHE +0.186 -> +0.229 [0.119, 0.318]; HE 0.864 -> 0.808. Rain winner still G1-P, survivors still G1-P and R-A; temperature still "nothing survives". Lead over R-A +0.112 [0.032, 0.238]; lead over the failing runner-up P-A-IDW +0.062 [−0.008, 0.229] (CI now includes 0). Rain G1-P* P1 False -> True (continuity design, still fails P3). Temperature runner-up G1-P -> P-A-IDW (order swap only).
 - Vintage flag ("2 days differ"): it is one calendar day, 2026-09-26, counted once for tmax and once for ppt (Phase 1 had PRISM release 1, the re-pull got release 2). Outside train and test (eval ends 2026-08-31). Every other day matched at all 1,494 disc cells. The new numbers stand.
@@ -108,8 +111,17 @@ If stopped mid-wave: each worker writes its SUMMARY under its phase dir; anythin
 
 ## Update 2026-10-02T10:05Z — seat note after the re-pull text pass
 - Slide S-G (`sg`, slide 14 in both decks) changed in scripts/render_decks.py: rain residual now "+0.23, on all 26 pairs"; best heat design now reads +0.06 (was +0.05; G1-P +0.061 on all 37 pairs, still under the +0.10 bar); sources line updated to match.
+- NOT republished: both Slides artifacts (crypto TNEgKg3DaDynk7bapydLCg, fintech NntUWTLnyse7eER21zQFxa) return "not found" from the account signed in today. They were published under a different login on 2026-09-30. To republish: sign in to that account, run `python3 scripts/render_decks.py`, publish `scripts/<deck>/project/slides/sg.html` to each artifact. Until then the live decks still show "+0.19, on 19 of 26 pairs".
 - Open: tmax 2026-08-01 disc gap-fill (deviation 6), not before 2026-10-03T08:33Z. Phase 17 still waits on the owner.
 
 ## Update 2026-10-02T11:40Z — venue census merged; Kalshi settlement source finding
 - `orfe-t5` merged into main (b19cc6c): COST-STACK and VENUE-CENSUS under reports/orfe-t5/. Census answer: no venue prices a 7-day single-city cover under 2x burn in the tails or lists a daily contract a week ahead. ForecastEx lists next day only with no tail strikes; Polymarket US (Central Park, Midway, Miami Intl on the NWS climate report, day-ahead two-degree brackets) is the second in-window ladder; over-the-counter capacity starts around $50K premium.
 - FINDING TO CHECK BEFORE ANY NEW HEDGE NUMBER: Kalshi's own series record for KXHIGHNY names The Weather Company (weather.com/kalshi) as the settlement source (seat re-read the public API record 2026-10-02); Kalshi's help page still says NWS. The census puts the change in place by 2026-08-17. Phases 1-2 measured hedge quality against the NWS climate report. If the daily-high ladders now settle on a different source, the station-leg basis numbers for dates after the change need a re-check (compare Kalshi settled values with the NWS CLI values for the same days; the recorder and settled-market data already on disk can answer it with no new spend). Not started; owner call whether to book it.
+
+## Update 2026-11-16 — finish pass (cloud session)
+
+- **Merged:** #1 (COLD NO tier B), #2 (outside makers by key, ops kit), #3 (docs/STATUS.md). **Open:** #4 (ops timers ship in the release, `deploy/ship.sh`) and #5 (COLD NO figures corrected: under H-2.0 it is 100.4%, 98.5-102.2, not 102-103%), plus the settlement-check PR.
+- **Settlement source check: done.** Rules frozen first. Kalshi settled highs equal the NWS CLI highs: KXHIGHNY 104 of 104 days (2026-08-01 to 11-13), KXHIGHCHI 105 of 105, KXHIGHMIA 104 of 105 (08-29, 90 vs 85; the CLI gives that high at 5:11 AM). The station-leg numbers don't move. `.planning/settlement-source-check/`.
+- **Deviation 6: still open, owner's laptop.** PRISM (services.nacse.org) is refused by the cloud workspace's proxy, and the disc cache is only on the laptop. On the laptop, after a Pacific midnight, with no PRISM request for that file today: `uv run python scripts/pull_grids.py prism` once, then `uv run python scripts/eval03.py --all`, compare `reports/eval-03/results.json` with the copy before, `make report`, `python3 scripts/build_decks.py`.
+- **Owner-only, unchanged:** testnet upgrade (`cd apps/venue && deploy/ship.sh` once #4 is merged; needs the AWS login), HyperEVM deploy (`contracts/RUNBOOK.md`, wallet signing), admitting makers (`tools/new-maker.mjs`), counsel.
+- **New pitch material:** investor update (Docs) https://claude.ai/artifact/11ktrWKiNQ3dmNGHKnV6me and a 9-slide deck https://claude.ai/artifact/DnhLXqYEDzneYdkipCYDMd, both private. The deck's last slide has a [Team line] placeholder.

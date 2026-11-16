@@ -1,0 +1,159 @@
+{
+ "verdicts": [
+  {
+   "period": "all",
+   "station": "pooled",
+   "rel_ok": false,
+   "max_bin_dev": 0.07199917791092891,
+   "bias": -0.12442490028146669,
+   "bias_ci": [
+    -0.213,
+    -0.038
+   ],
+   "bias_ok": true,
+   "vr": 0.6640331212263882,
+   "vr_ci": [
+    0.629,
+    0.703
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "all",
+   "station": "NYC",
+   "rel_ok": false,
+   "max_bin_dev": 0.07199917791092891,
+   "bias": 0.17708388661424315,
+   "bias_ci": [
+    0.033,
+    0.303
+   ],
+   "bias_ok": true,
+   "vr": 0.654385075253741,
+   "vr_ci": [
+    0.592,
+    0.722
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "all",
+   "station": "MDW",
+   "rel_ok": false,
+   "max_bin_dev": 0.07199917791092891,
+   "bias": -0.28996296921819315,
+   "bias_ci": [
+    -0.423,
+    -0.148
+   ],
+   "bias_ok": true,
+   "vr": 0.6958846680659021,
+   "vr_ci": [
+    0.626,
+    0.765
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "all",
+   "station": "MIA",
+   "rel_ok": false,
+   "max_bin_dev": 0.07199917791092891,
+   "bias": -0.43614811012827553,
+   "bias_ci": [
+    -0.577,
+    -0.304
+   ],
+   "bias_ok": true,
+   "vr": 0.6239863225847707,
+   "vr_ci": [
+    0.539,
+    0.71
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "2025+",
+   "station": "pooled",
+   "rel_ok": false,
+   "max_bin_dev": 0.0715063657527919,
+   "bias": -0.01758389103443635,
+   "bias_ci": [
+    -0.13,
+    0.099
+   ],
+   "bias_ok": true,
+   "vr": 0.6645463558583221,
+   "vr_ci": [
+    0.61,
+    0.714
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "2025+",
+   "station": "NYC",
+   "rel_ok": false,
+   "max_bin_dev": 0.0715063657527919,
+   "bias": 0.23220001744534113,
+   "bias_ci": [
+    0.064,
+    0.404
+   ],
+   "bias_ok": true,
+   "vr": 0.6586959961151595,
+   "vr_ci": [
+    0.578,
+    0.744
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "2025+",
+   "station": "MDW",
+   "rel_ok": false,
+   "max_bin_dev": 0.0715063657527919,
+   "bias": -0.02791998622223761,
+   "bias_ci": [
+    -0.222,
+    0.144
+   ],
+   "bias_ok": true,
+   "vr": 0.6336363646481245,
+   "vr_ci": [
+    0.544,
+    0.726
+   ],
+   "vr_ok": false,
+   "verdict": "A-biased"
+  },
+  {
+   "period": "2025+",
+   "station": "MIA",
+   "rel_ok": false,
+   "max_bin_dev": 0.0715063657527919,
+   "bias": -0.433358262436292,
+   "bias_ci": [
+    -0.59,
+    -0.28
+   ],
+   "bias_ok": true,
+   "vr": 0.752489687451493,
+   "vr_ci": [
+    0.628,
+    0.881
+   ],
+   "vr_ok": true,
+   "verdict": "A-biased"
+  }
+ ],
+ "runtime_s": 134.87097096443176,
+ "cli_mismatch": 0.0006079555323953434,
+ "n_tmax_missing": 9349
+}

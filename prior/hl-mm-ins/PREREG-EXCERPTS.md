@@ -1,10 +1,11 @@
 # Pre-registration excerpts (verbatim)
 
-Source: ~/hl-mm-wt/corpus-fix/reports/S4-RESULTS.md (uncommitted worktree at copy time, 2026-09-30). Line references are to that file. Text below each header is copied verbatim.
+Source: /Users/ehfuzzz/Desktop/hl-mm-wt/corpus-fix/reports/S4-RESULTS.md (uncommitted worktree at copy time, 2026-09-30). Line references are to that file. Text below each header is copied verbatim.
 
 ## 1. ins1 pre-registration (S4-RESULTS.md lines 1536-1552)
 
 ## Pre-registered: ins1 — insurance payoffs from Kalshi event-contract ladders (course PDF 3a)
+_2026-09-29 23:40Z, before any hedge-error number was computed. Seat-run (Fable) analysis, no worker: plan quota 91%, kl3 occupies the one worker slot._
 
 **Question.** Can a progressive (linear-above-threshold) weather payout be replicated from Kalshi's bracketed event contracts at executable bid/ask, and what is the hedge error by source?
 

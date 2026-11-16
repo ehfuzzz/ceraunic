@@ -1,0 +1,22 @@
+2026-11-13T00:44:15Z start; versions 3.12.16 1.26.4 2.2.2 14.0.2
+2026-11-13T00:44:15Z code sha256 fb68da15e3e64701 fill=feature
+2026-11-13T00:44:15Z fake noedge start
+2026-11-13T00:45:03Z fake noedge rc=1 PEAK-RSS-MB 354 limit 1400 rc 1
+2026-11-13T00:45:03Z finish: STOP fake noedge rc=1
+2026-11-13T00:46:11Z restart after adding the missing input folders (power, era5, ghcn)
+2026-11-13T00:46:12Z start; versions 3.12.16 1.26.4 2.2.2 14.0.2
+2026-11-13T00:46:12Z code sha256 fb68da15e3e64701 fill=feature
+2026-11-13T00:46:12Z fake noedge start
+2026-11-13T00:55:06Z fake noedge rc=1 PEAK-RSS-MB 727 limit 1400 rc 1
+2026-11-13T00:55:06Z finish: STOP fake noedge rc=1
+2026-11-13T00:57:16Z restart with A14c's rehearsal mark (a14_fake.py one line)
+2026-11-13T00:57:16Z start; versions 3.12.16 1.26.4 2.2.2 14.0.2
+2026-11-13T00:57:16Z code sha256 fb7cf26688ffca4f fill=feature
+2026-11-13T00:57:16Z fake noedge start
+2026-11-13T01:06:13Z fake noedge rc=0 PEAK-RSS-MB 725 limit 1400 rc 0
+2026-11-13T01:06:13Z fake edge start
+2026-11-13T01:16:27Z fake edge rc=0 PEAK-RSS-MB 695 limit 1400 rc 0
+2026-11-13T01:16:27Z fake plant start
+2026-11-13T01:16:38Z fake plant rc=0 PEAK-RSS-MB 233 limit 1400 rc 0
+2026-11-13T01:16:38Z real driver start
+2026-11-13T01:27:13Z finish: DRIVER rc=0 DONE

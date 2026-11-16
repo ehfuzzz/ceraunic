@@ -26,7 +26,7 @@ Reentrancy (no token hooks; ledgers never read balanceOf); EIP-712 domain + repl
 - Seat scope: withdrawDelay 12 d (Deploy + engine), guard `withdrawDelay ≥ houseReturnWindow + 2 d` and `unstakeCooldown ≥ houseReturnWindow + 2 d`; parity pool cases relative to withdrawDelay; Makefile anvil HOUSE_RETURN_WINDOW_S ≤ 1 d or delays raised so the guard passes; three tests to 12 days.
 
 ## Hardening pass (08-HARDEN)
-2026-09-30. Every numbered step ended with `forge test` and `uv run pytest tests/engine tests/api -q` green. For each finding the proof test was written first and run on the unfixed code (failure shown below), then the fix went in and the test passed. New tests live in `contracts/test/Hardening.t.sol`.
+2026-09-30, opus55-high. Every numbered step ended with `forge test` and `uv run pytest tests/engine tests/api -q` green. For each finding the proof test was written first and run on the unfixed code (failure shown below), then the fix went in and the test passed. New tests live in `contracts/test/Hardening.t.sol`.
 
 ### Seat scope (step 1)
 - `withdrawDelay` default 12 d in `script/Deploy.s.sol` (`WITHDRAW_DELAY_S`) and `src/wi/engine/state.py`.

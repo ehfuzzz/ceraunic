@@ -32,5 +32,26 @@
   "what": "Data gap, not yet filled: the Phase 1 PRISM disc cache has no tmax file for label 2026-08-01 (CLI day 2026-07-31), so every design that uses the PRISM cell at S (G1-P, G1-P*, R-P) drops that one test day for temperature. The 2026-10-02 re-pull fetched that file for the 9 extra cells only; filling the discs needs one more download of the same file, and PRISM allows at most 2 downloads of a file per Pacific-time day and threatens IP blocks, so it was left for 2026-10-03. Fill: after 2026-10-03T08:33Z (PRISM's Pacific-day reset is 07:00Z, but the puller's own 24 h gate holds this file until 08:24:38Z; `pull_grids.py prism --dry-run` shows the plan without network) run `uv run python scripts/pull_grids.py prism` once, then `uv run python scripts/eval03.py --all`, and compare results.json before and after (the same pull also fetches ppt and tmax 2026-09-30, outside the windows).",
   "pre_freeze": "every test day present for every design",
   "status": "OPEN"
+ },
+ {
+  "utc": "2026-11-13T03:28:30Z",
+  "kind": "addendum",
+  "what": "Addendum ADDENDUM-MARKUP.md frozen at 2026-11-13T03:28:01Z before any after-cost number: after-cost HE (eval-01 HE_ladder formula, fee 0) for D0 alone and D0+G1-P, premium = train-window mean payout x (1+m), m in {0, 0.10, 0.25, 0.50}; eval-03 P1 applied after cost. Adds a new analysis; changes no frozen rule or existing number.",
+  "file": "reports/eval-03/ADDENDUM-MARKUP.md",
+  "sha256": "a9e007b7095dde50101e37c9313e5c27f169484a114f98f580d9c9a82a6e5351"
+ },
+ {
+  "utc": "2026-11-13T04:16:38Z",
+  "kind": "addendum",
+  "what": "Addendum ADDENDUM-VAULT-RETURN.md frozen before any number: three arms per pair (no hedge; station contract at Kalshi's measured load 24.6 %; stand-alone grid contract H(P[c(b)]) priced so the vault expects 10/20/30 % a year at 25/50/100 % use), measures HE, average cost, worst-10 % period loss, vault book return; pass marks H1-H3 at 50 % use. Adds a new analysis; changes no frozen rule or existing number.",
+  "file": "reports/eval-03/ADDENDUM-VAULT-RETURN.md",
+  "sha256": "180018e95219ba25429215e2695bd1ccbacf36251f502d849c02573f1a047f3d"
+ },
+ {
+  "utc": "2026-11-13T04:19:42Z",
+  "kind": "addendum",
+  "what": "Addendum ADDENDUM-FAR.md frozen before any pull or number: ASOS points in four distance bands from the nearest Kalshi settlement station (30 a band, chosen by sha256 order), arms no hedge / nearest Kalshi-style station contract / NASA POWER cell contract (NOAA nClimGrid second), each series on its own trailing strike; pass marks F1-F3 on the two bands beyond 150 km. Adds a new analysis and a new data pull; changes no frozen rule or existing number.",
+  "file": "reports/eval-03/ADDENDUM-FAR.md",
+  "sha256": "5496fcb6d5b793e6d3ad4927dfa9192f68b37623077b499ccc3fd1bb2f06cfba"
  }
 ]

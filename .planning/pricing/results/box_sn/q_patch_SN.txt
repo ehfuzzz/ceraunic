@@ -1,0 +1,22 @@
+                             0                    1                    2                    3
+engine                    demo                 demo                patch                patch
+period          all test years              2015 on       all test years              2015 on
+cities                      58                   58                   58                   58
+contracts               289217                46766               292725                47359
+hit                      0.181                0.184                0.159                0.163
+p                        0.159                 0.16                0.155                0.156
+ask                      0.204                0.205                0.193                0.193
+lr                       0.888                0.897                0.827                0.844
+lo                       0.879                0.878                0.817                0.822
+hi                       0.897                0.916                0.836                0.864
+lo2                      0.872                0.862                0.808                0.805
+hi2                      0.905                0.937                0.847                0.886
+verdict    maker made a margin  maker made a margin  maker made a margin  maker made a margin
+h_cold                   0.699                0.626                0.602                0.544
+h_drought                0.903                0.947                0.861                0.911
+h_dry                    0.901                 0.93                0.853                0.893
+h_heat                   0.903                1.026                0.794                0.916
+h_monsoon                1.004                0.993                 0.94                0.935
+h_rain                   0.932                0.863                0.903                 0.84
+h_snow                   0.768                0.757                0.797                0.793
+PEAK-RSS-MB 344 limit 12000 rc 0

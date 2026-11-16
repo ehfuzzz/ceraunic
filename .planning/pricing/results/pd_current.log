@@ -1,0 +1,233 @@
+PD-SIM-OK
+PD-Z-OK rows 262831
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK E london
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK E singapore
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK P london
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK P singapore
+PD-LEADS {'60': True, '90': True, '180': True}
+PD-CHECK-DONE
+PEAK-RSS-MB 204 limit 1000 rc 0
+PROVISIONAL until EP33. Simulation only: no real maker, buyer, fill or trade.
+07:56:04Z block E demo lead
+07:56:27Z  lead 30 22 s
+07:56:54Z  lead 60 50 s
+07:57:20Z  lead 90 75 s
+07:57:44Z  lead 180 99 s
+07:57:45Z  LEAD-30-MATCHES-A11 E demo
+07:57:45Z done E demo lead 100 s
+07:57:47Z block E demo caps
+07:57:57Z  caps E3 10 s
+07:58:09Z  caps E5h 22 s
+07:58:21Z  caps E9b 33 s
+07:58:34Z  caps E6 46 s
+07:58:46Z  caps E7 59 s
+07:58:56Z  caps Zrec 69 s
+07:58:57Z done E demo caps 70 s
+07:58:58Z block E demo packs
+07:58:59Z  shuffled ok CY {'E3': (0, None), 'E5h': (0, None), 'E9b': (0, None), 'E6': (14, None), 'E7': (0, None), 'Zrec': (0, None)}
+07:59:23Z  type CY 24 s
+07:59:24Z  shuffled ok CS {'E3': (4, None), 'E5h': (0, None), 'E9b': (5, None), 'E6': (112, 0.6), 'E7': (13, None), 'Zrec': (1, None)}
+07:59:51Z  type CS 52 s
+07:59:54Z  shuffled ok HRS {'E3': (299, -0.26), 'E5h': (136, 0.51), 'E9b': (507, -0.02), 'E6': (741, -0.1), 'E7': (756, -0.09), 'Zrec': (132, 0.07)}
+08:00:16Z  type HRS 77 s
+08:00:18Z  shuffled ok HRY {'E3': (37, None), 'E5h': (13, None), 'E9b': (111, -0.06), 'E6': (141, -0.2), 'E7': (184, 0.05), 'Zrec': (17, None)}
+08:00:37Z  type HRY 98 s
+08:00:37Z done E demo packs 98 s
+08:00:42Z block POWER demo lead
+08:01:06Z  lead 30 23 s
+08:01:33Z  lead 60 51 s
+08:01:59Z  lead 90 77 s
+08:02:22Z  lead 180 100 s
+08:02:23Z  LEAD-30-MATCHES-A11 POWER demo
+08:02:23Z done POWER demo lead 101 s
+08:02:25Z block POWER demo caps
+08:02:34Z  caps E3 9 s
+08:02:44Z  caps E5h 19 s
+08:02:55Z  caps E9b 29 s
+08:03:05Z  caps M2 40 s
+08:03:15Z  caps E6 50 s
+08:03:26Z  caps E7 61 s
+08:03:34Z  caps Zrec 69 s
+08:03:36Z done POWER demo caps 70 s
+08:03:37Z block POWER demo packs
+08:03:37Z  shuffled ok CY {'E3': (0, None), 'E5h': (0, None), 'E9b': (0, None), 'E6': (0, None), 'E7': (4, None), 'Zrec': (0, None)}
+08:03:41Z  type CY 4 s
+08:03:42Z  shuffled ok CS {'E3': (20, None), 'E5h': (6, None), 'E9b': (64, None), 'E6': (26, None), 'E7': (129, -0.05), 'Zrec': (5, None)}
+08:03:47Z  type CS 9 s
+08:03:49Z  shuffled ok HRS {'E3': (301, -0.75), 'E5h': (196, 0.3), 'E9b': (589, 0.31), 'E6': (412, -0.2), 'E7': (718, 0.05), 'Zrec': (131, -0.15)}
+08:04:09Z  type HRS 32 s
+08:04:10Z  shuffled ok HRY {'E3': (29, None), 'E5h': (3, None), 'E9b': (118, 0.03), 'E6': (51, None), 'E7': (164, 0.18), 'Zrec': (25, None)}
+08:04:15Z  type HRY 37 s
+08:04:15Z done POWER demo packs 37 s
+08:04:19Z block E patch lead
+08:04:36Z  lead 30 17 s
+08:04:58Z  lead 60 39 s
+08:05:19Z  lead 90 60 s
+08:05:39Z  lead 180 80 s
+08:05:40Z  LEAD-30-MATCHES-A11 E patch
+08:05:40Z done E patch lead 81 s
+08:05:41Z block E patch caps
+08:05:46Z  caps E3 4 s
+08:05:57Z  caps E5h 15 s
+08:06:08Z  caps E9b 26 s
+08:06:20Z  caps E6 39 s
+08:06:32Z  caps E7 50 s
+08:06:41Z  caps Zrec 59 s
+08:06:42Z done E patch caps 60 s
+08:06:43Z block E patch packs
+08:06:44Z  shuffled ok CY {'E3': (0, None), 'E5h': (0, None), 'E9b': (0, None), 'E6': (8, None), 'E7': (0, None), 'Zrec': (0, None)}
+08:07:08Z  type CY 24 s
+08:07:09Z  shuffled ok CS {'E3': (0, None), 'E5h': (1, None), 'E9b': (0, None), 'E6': (76, None), 'E7': (3, None), 'Zrec': (1, None)}
+08:07:35Z  type CS 51 s
+08:07:37Z  shuffled ok HRS {'E3': (48, None), 'E5h': (99, None), 'E9b': (330, -0.09), 'E6': (663, -0.08), 'E7': (455, -0.07), 'Zrec': (69, None)}
+08:07:58Z  type HRS 74 s
+08:07:59Z  shuffled ok HRY {'E3': (0, None), 'E5h': (3, None), 'E9b': (74, None), 'E6': (151, -0.07), 'E7': (101, 0.16), 'Zrec': (1, None)}
+08:08:18Z  type HRY 94 s
+08:08:18Z done E patch packs 94 s
+08:08:23Z block POWER patch lead
+08:08:39Z  lead 30 16 s
+08:09:00Z  lead 60 36 s
+08:09:19Z  lead 90 56 s
+08:09:36Z  lead 180 73 s
+08:09:37Z  LEAD-30-MATCHES-A11 POWER patch
+08:09:37Z done POWER patch lead 74 s
+08:09:38Z block POWER patch caps
+08:09:42Z  caps E3 3 s
+08:09:52Z  caps E5h 13 s
+08:10:02Z  caps E9b 23 s
+08:10:12Z  caps E6 33 s
+08:10:23Z  caps E7 44 s
+08:10:31Z  caps Zrec 52 s
+08:10:32Z done POWER patch caps 53 s
+08:10:33Z block POWER patch packs
+08:10:34Z  shuffled ok CY {'E3': (0, None), 'E5h': (0, None), 'E9b': (0, None), 'E6': (0, None), 'E7': (0, None), 'Zrec': (0, None)}
+08:10:37Z  type CY 3 s
+08:10:38Z  shuffled ok CS {'E3': (0, None), 'E5h': (2, None), 'E9b': (21, None), 'E6': (6, None), 'E7': (14, None), 'Zrec': (0, None)}
+08:10:42Z  type CS 8 s
+MT-FAIL-CLOSED shuffled pack signal not within 1 point POWER patch HRS Zrec {'fires': 81, 'mean': -1.4348002838569796} FROZEN-CONTROL-FAILED, nothing read
+PEAK-RSS-MB 751 limit 1000 rc 4
+PD-SIM-OK
+PD-Z-OK rows 262831
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK E london
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK E singapore
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK P london
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/core.py:113: RuntimeWarning: Mean of empty slice
+  M = np.nanmean(V[:, :, SH], axis=1) if np.isfinite(V[:, :, SH]).any() else np.full(len(labels), np.nan)
+PD-DELETE-OK P singapore
+PD-LEADS {'60': True, '90': True, '180': True}
+PD-CHECK-DONE
+PEAK-RSS-MB 205 limit 1000 rc 0
+PROVISIONAL until EP33. Simulation only: no real maker, buyer, fill or trade.
+08:12:22Z skip E demo lead
+08:12:22Z skip E demo caps
+08:12:23Z block E demo packs
+08:12:31Z  shuffled ok CY {'E3': (0.0, None), 'E5h': (0.0, None), 'E9b': (0.0, None), 'E6': (16.55, None), 'E7': (0.0, None), 'Zrec': (0.0, None)}
+08:12:55Z  type CY 32 s
+08:13:05Z  shuffled ok CS {'E3': (6.7, None), 'E5h': (0.6, None), 'E9b': (3.05, None), 'E6': (118.1, -0.15), 'E7': (13.7, None), 'Zrec': (0.8, None)}
+08:13:31Z  type CS 67 s
+08:13:41Z  shuffled ok HRS {'E3': (311.65, -0.25), 'E5h': (151.0, -0.15), 'E9b': (507.9, -0.02), 'E6': (759.8, -0.07), 'E7': (744.2, 0.04), 'Zrec': (127.8, 0.27)}
+08:14:04Z  type HRS 100 s
+08:14:12Z  shuffled ok HRY {'E3': (26.95, None), 'E5h': (14.6, None), 'E9b': (115.6, -0.11), 'E6': (151.5, -0.04), 'E7': (178.3, 0.0), 'Zrec': (19.4, None)}
+08:14:32Z  type HRY 128 s
+08:14:32Z done E demo packs 128 s
+08:14:35Z skip POWER demo lead
+08:14:35Z skip POWER demo caps
+08:14:37Z block POWER demo packs
+08:14:43Z  shuffled ok CY {'E3': (0.05, None), 'E5h': (0.0, None), 'E9b': (0.95, None), 'E6': (0.2, None), 'E7': (2.3, None), 'Zrec': (0.0, None)}
+08:14:46Z  type CY 9 s
+08:14:54Z  shuffled ok CS {'E3': (16.8, None), 'E5h': (4.65, None), 'E9b': (72.25, 0.24), 'E6': (24.25, None), 'E7': (129.6, -0.2), 'Zrec': (2.2, None)}
+08:14:58Z  type CS 21 s
+08:15:06Z  shuffled ok HRS {'E3': (295.85, -0.09), 'E5h': (195.4, 0.0), 'E9b': (587.1, 0.07), 'E6': (381.5, 0.12), 'E7': (729.75, -0.01), 'Zrec': (135.2, -0.19)}
+08:15:26Z  type HRS 49 s
+08:15:32Z  shuffled ok HRY {'E3': (29.05, None), 'E5h': (5.6, None), 'E9b': (118.85, 0.09), 'E6': (47.55, None), 'E7': (156.3, 0.31), 'Zrec': (22.9, None)}
+08:15:37Z  type HRY 60 s
+08:15:37Z done POWER demo packs 60 s
+08:15:40Z skip E patch lead
+08:15:40Z skip E patch caps
+08:15:41Z block E patch packs
+08:15:49Z  shuffled ok CY {'E3': (0.0, None), 'E5h': (0.0, None), 'E9b': (0.0, None), 'E6': (8.25, None), 'E7': (0.0, None), 'Zrec': (0.0, None)}
+08:16:13Z  type CY 32 s
+08:16:24Z  shuffled ok CS {'E3': (0.1, None), 'E5h': (0.05, None), 'E9b': (0.25, None), 'E6': (79.6, 0.05), 'E7': (1.25, None), 'Zrec': (0.65, None)}
+08:16:49Z  type CS 68 s
+08:17:00Z  shuffled ok HRS {'E3': (45.75, None), 'E5h': (101.95, 0.12), 'E9b': (336.9, 0.21), 'E6': (678.1, -0.17), 'E7': (466.7, 0.01), 'Zrec': (71.45, 0.46)}
+08:17:21Z  type HRS 99 s
+08:17:29Z  shuffled ok HRY {'E3': (0.6, None), 'E5h': (7.1, None), 'E9b': (71.65, 0.08), 'E6': (144.0, -0.17), 'E7': (102.6, 0.11), 'Zrec': (3.25, None)}
+08:17:48Z  type HRY 127 s
+08:17:48Z done E patch packs 127 s
+08:17:52Z skip POWER patch lead
+08:17:52Z skip POWER patch caps
+08:17:54Z block POWER patch packs
+08:18:00Z  shuffled ok CY {'E3': (0.0, None), 'E5h': (0.0, None), 'E9b': (0.2, None), 'E6': (0.0, None), 'E7': (0.0, None), 'Zrec': (0.0, None)}
+08:18:03Z  type CY 9 s
+08:18:11Z  shuffled ok CS {'E3': (0.85, None), 'E5h': (0.9, None), 'E9b': (22.55, None), 'E6': (6.05, None), 'E7': (21.65, None), 'Zrec': (2.5, None)}
+08:18:14Z  type CS 20 s
+08:18:22Z  shuffled ok HRS {'E3': (42.1, None), 'E5h': (95.45, -0.25), 'E9b': (413.3, -0.03), 'E6': (199.8, 0.23), 'E7': (446.15, -0.0), 'Zrec': (90.95, -0.18)}
+08:18:41Z  type HRS 46 s
+08:18:47Z  shuffled ok HRY {'E3': (0.25, None), 'E5h': (1.05, None), 'E9b': (80.6, -0.01), 'E6': (16.1, None), 'E7': (82.75, 0.25), 'Zrec': (9.7, None)}
+08:18:50Z  type HRY 56 s
+08:18:50Z done POWER patch packs 56 s
+PD-DONE current
+PEAK-RSS-MB 625 limit 1000 rc 0
+PD-TABLE-DONE

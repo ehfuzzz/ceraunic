@@ -1,6 +1,6 @@
 # EVAL-01 pre-registration — station hedge quality
 Frozen: 2026-09-30T13:22:08Z (UTC). Written before any Phase 2 number was produced.
-Author: worker, plan `.planning/phases/02-station-hedge-quality/02-PLAN.md` Task 1.
+Author: opus55-high worker, plan `.planning/phases/02-station-hedge-quality/02-PLAN.md` Task 1.
 
 Nothing below is a result. The only numbers are thresholds, dates, sizes and seeds. Priors quoted from ins1
 (prior/hl-mm-ins/reports/ins1) are labelled as priors. Any change after this timestamp goes in the Deviations

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Desk | Ceraunic simulated weather contracts</title>
+<meta name="theme-color" content="#02286e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23023c96'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23ffb547'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="desk.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-bar">
+    <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+    <nav class="site-nav" aria-label="Pages">
+      <a class="nav-map" href="index.html">Map</a>
+      <a href="desk.html" aria-current="page">Trader desk</a>
+      <a href="settlement.html">Settlement check</a>
+    </nav>
+  </div>
+  <p class="simnote" role="note">Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+</header>
+<div class="painted">
+<div class="wrap title-block">
+  <h1>Desk</h1>
+  <p class="lede">Ask simulated makers for a price on a weather contract, or try a leveraged position on a real past window and watch what the margin rules do.</p>
+
+  
+</div>
+</div>
+<main class="wrap">
+  <section class="card" aria-labelledby="h-contract">
+    <h2 id="h-contract">The contract</h2>
+    <div class="modes" role="tablist" aria-label="Mode">
+      <button type="button" role="tab" id="tab-binary" aria-selected="true" aria-controls="panel-binary">Get quotes</button>
+      <button type="button" role="tab" id="tab-futures" aria-selected="false" aria-controls="panel-futures">Leverage on a past window</button>
+    </div>
+    <form id="form" class="grid" autocomplete="off" onsubmit="return false">
+      <label>City<select id="city"></select></label>
+      <label>What it measures<select id="hazard"></select></label>
+      <p id="hazard-plain" class="hint span2"></p>
+      <label><span id="thr-label">Line</span><input id="threshold" type="number" inputmode="decimal"></label>
+      <p id="thr-chance" class="hint span3" aria-live="polite"></p>
+      <label>Window length (days)<input id="days" type="number" inputmode="numeric" min="1" max="120" step="1"></label>
+      <label><span id="start-label">Window starts</span><input id="start" type="date"></label>
+      <label>Size (dollars of payout)<input id="size" type="number" inputmode="numeric" min="10" step="10" value="1000"></label>
+      <label class="span2">Side
+        <select id="side">
+          <option value="yes">Yes: pays if it happens</option>
+          <option value="no">No: pays if it does not happen</option>
+        </select>
+      </label>
+    </form>
+    <p id="form-msg" class="msg" role="status"></p>
+    <div id="burst-note" class="notice" hidden role="note"></div>
+  </section>
+
+  <section id="panel-binary" class="card" role="tabpanel" aria-labelledby="tab-binary">
+    <h2>Fair value and quotes</h2>
+    <div id="fair" class="fair" aria-live="polite"></div>
+    <div class="row-controls">
+      <label class="inline">Quote seed<input id="seed" type="number" inputmode="numeric" value="7" min="1" step="1"></label>
+      <button type="button" class="btn solid" id="rfq">Request quotes</button>
+    </div>
+    <p class="hint">The same seed gives the same quotes, so a result can be repeated. The makers are made up.</p>
+    <p id="rfq-status" class="msg" role="status"></p>
+    <div class="scroll" id="quotes-wrap" hidden>
+      <table id="quotes">
+        <thead><tr><th>Maker</th><th>Replies in</th><th>YES bid / ask</th><th>You pay per $1</th><th>Fee on size</th><th>Up to</th><th>Total</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <h3>Blotter (simulated)</h3>
+    <div class="scroll">
+      <table id="blotter">
+        <thead><tr><th>Time</th><th>Contract</th><th>Side</th><th>Size</th><th>Maker</th><th>Price per $1</th><th>Fee</th><th>Total</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p id="blotter-empty" class="hint">Nothing here yet. Accept a quote above to add a simulated line.</p>
+    <button type="button" class="btn ghost-dark" id="blotter-clear" hidden>Clear blotter</button>
+  </section>
+
+  <section id="panel-futures" class="card" role="tabpanel" aria-labelledby="tab-futures" hidden>
+    <h2>Leverage on a real past window</h2>
+    <p class="explain">Makers quote customers directly. The small vault only fills gaps at the start and takes over positions that run out of margin.</p>
+    <p class="hint">Pick a window that already happened (2015 to 2025). The price each day comes from the real weather table: it is the share of other years in which this window would have paid, given the days seen so far. It is climate, not a forecast.</p>
+    <div class="presets" id="presets">
+      <button type="button" class="btn ghost-dark" data-preset="calm">Preset: settles, margin holds</button>
+      <button type="button" class="btn ghost-dark" data-preset="liq">Preset: liquidation</button>
+      <button type="button" class="btn ghost-dark" data-preset="gap">Preset: jump past margin</button>
+    </div>
+    <div class="row-controls">
+      <label class="inline grow">Leverage: <b class="num" id="lev-out">3x</b>
+        <input id="lev" type="range" min="1" max="10" step="1" value="3">
+      </label>
+      <label class="inline">Cash set aside for top-ups ($)<input id="reserve" type="number" inputmode="numeric" min="0" step="5" value="50"></label>
+      <label class="inline">Days held before the window<input id="lead" type="number" inputmode="numeric" min="0" max="30" step="1" value="14"></label>
+      <button type="button" class="btn solid" id="run">Run it</button>
+    </div>
+    <p class="hint">Margin rises to the full amount before the outcome, so holding to the end needs the cash for it. Cash set aside is drawn on automatically when equity falls under the requirement; with none, a position usually goes to the vault as the margin rises.</p>
+    <p id="fut-status" class="msg" role="status"></p>
+    <div id="fut-result" hidden>
+      <div id="fut-summary" class="summary"></div>
+      <figure class="chart"><figcaption>Price of YES, day by day (0 = the window starts)</figcaption><div id="chart-price"></div></figure>
+      <figure class="chart"><figcaption>Your equity against the margin required (dollars)</figcaption><div id="chart-money"></div></figure>
+      <div class="scroll">
+        <table id="fut-table">
+          <thead><tr><th>Days known</th><th>Price</th><th>Margin required</th><th>Equity</th><th>Top-up</th><th>Status</th><th>Vault result</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="hint">Required margin starts at a small share of the full amount at risk and rises to 100% before the window ends. If equity falls under the requirement, the position passes to the vault and you get back what is left after a 0.5% fee.</p>
+    </div>
+  </section>
+</main>
+<div class="harbour" aria-hidden="true"></div>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+      <p>Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+    </div>
+    <div class="foot-legal">
+      <p>Past weather in this demo comes from historical gridded data, not a live feed. Radar isn't used. Not insurance, not an offer.</p>
+      <p>Nothing here is advice or an offer.</p>
+    </div>
+    <div class="foot-links">
+      <p><a href="settlement.html">How well does this data match stations?</a></p>
+      <p>Map data from Natural Earth and NOAA.</p>
+    </div>
+  </div>
+</footer>
+<script type="module" src="desk.js"></script>
+</body>
+</html>

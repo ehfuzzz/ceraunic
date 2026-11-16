@@ -1,0 +1,640 @@
+{
+ "simulated": true,
+ "note": "Written by tools/price-check.mjs. Simple YES contracts, line nearest a 15% chance, 30 days ahead, $10,000, best simulated ask, fee left out.",
+ "firstYear": 1986,
+ "lastYear": 2026,
+ "cities": 16,
+ "overall": {
+  "contracts": 141383,
+  "lossRatio": 0.789,
+  "low": 0.774,
+  "high": 0.805,
+  "verdict": "kept",
+  "hitRate": 0.151,
+  "chancePriced": 0.153,
+  "meanAsk": 0.191
+ },
+ "sameYearsLossRatio": null,
+ "byYear": [
+  {
+   "year": 1986,
+   "contracts": 3466,
+   "lossRatio": 0.789
+  },
+  {
+   "year": 1987,
+   "contracts": 3474,
+   "lossRatio": 0.801
+  },
+  {
+   "year": 1988,
+   "contracts": 3475,
+   "lossRatio": 0.825
+  },
+  {
+   "year": 1989,
+   "contracts": 3472,
+   "lossRatio": 0.777
+  },
+  {
+   "year": 1990,
+   "contracts": 3472,
+   "lossRatio": 0.726
+  },
+  {
+   "year": 1991,
+   "contracts": 3470,
+   "lossRatio": 0.753
+  },
+  {
+   "year": 1992,
+   "contracts": 3473,
+   "lossRatio": 0.699
+  },
+  {
+   "year": 1993,
+   "contracts": 3477,
+   "lossRatio": 0.709
+  },
+  {
+   "year": 1994,
+   "contracts": 3479,
+   "lossRatio": 0.767
+  },
+  {
+   "year": 1995,
+   "contracts": 3474,
+   "lossRatio": 0.786
+  },
+  {
+   "year": 1996,
+   "contracts": 3478,
+   "lossRatio": 0.729
+  },
+  {
+   "year": 1997,
+   "contracts": 3467,
+   "lossRatio": 0.862
+  },
+  {
+   "year": 1998,
+   "contracts": 3466,
+   "lossRatio": 0.896
+  },
+  {
+   "year": 1999,
+   "contracts": 3471,
+   "lossRatio": 0.768
+  },
+  {
+   "year": 2000,
+   "contracts": 3476,
+   "lossRatio": 0.873
+  },
+  {
+   "year": 2001,
+   "contracts": 3477,
+   "lossRatio": 0.752
+  },
+  {
+   "year": 2002,
+   "contracts": 3473,
+   "lossRatio": 0.793
+  },
+  {
+   "year": 2003,
+   "contracts": 3473,
+   "lossRatio": 0.767
+  },
+  {
+   "year": 2004,
+   "contracts": 3468,
+   "lossRatio": 0.807
+  },
+  {
+   "year": 2005,
+   "contracts": 3465,
+   "lossRatio": 0.709
+  },
+  {
+   "year": 2006,
+   "contracts": 3465,
+   "lossRatio": 0.722
+  },
+  {
+   "year": 2007,
+   "contracts": 3465,
+   "lossRatio": 0.758
+  },
+  {
+   "year": 2008,
+   "contracts": 3455,
+   "lossRatio": 0.716
+  },
+  {
+   "year": 2009,
+   "contracts": 3443,
+   "lossRatio": 0.759
+  },
+  {
+   "year": 2010,
+   "contracts": 3448,
+   "lossRatio": 0.872
+  },
+  {
+   "year": 2011,
+   "contracts": 3451,
+   "lossRatio": 0.746
+  },
+  {
+   "year": 2012,
+   "contracts": 3450,
+   "lossRatio": 0.845
+  },
+  {
+   "year": 2013,
+   "contracts": 3450,
+   "lossRatio": 0.737
+  },
+  {
+   "year": 2014,
+   "contracts": 3461,
+   "lossRatio": 0.775
+  },
+  {
+   "year": 2015,
+   "contracts": 3457,
+   "lossRatio": 0.82
+  },
+  {
+   "year": 2016,
+   "contracts": 3459,
+   "lossRatio": 0.815
+  },
+  {
+   "year": 2017,
+   "contracts": 3466,
+   "lossRatio": 0.753
+  },
+  {
+   "year": 2018,
+   "contracts": 3471,
+   "lossRatio": 0.864
+  },
+  {
+   "year": 2019,
+   "contracts": 3473,
+   "lossRatio": 0.826
+  },
+  {
+   "year": 2020,
+   "contracts": 3472,
+   "lossRatio": 0.854
+  },
+  {
+   "year": 2021,
+   "contracts": 3470,
+   "lossRatio": 0.839
+  },
+  {
+   "year": 2022,
+   "contracts": 3468,
+   "lossRatio": 0.799
+  },
+  {
+   "year": 2023,
+   "contracts": 3466,
+   "lossRatio": 0.777
+  },
+  {
+   "year": 2024,
+   "contracts": 3465,
+   "lossRatio": 0.831
+  },
+  {
+   "year": 2025,
+   "contracts": 3472,
+   "lossRatio": 0.798
+  },
+  {
+   "year": 2026,
+   "contracts": 2710,
+   "lossRatio": 0.883
+  }
+ ],
+ "byHazard": [
+  {
+   "hazard": "monsoon",
+   "contracts": 14929,
+   "lossRatio": 0.939,
+   "low": 0.863,
+   "high": 1.018,
+   "verdict": "close",
+   "hitRate": 0.169,
+   "chancePriced": 0.148,
+   "meanAsk": 0.18
+  },
+  {
+   "hazard": "rain",
+   "contracts": 15445,
+   "lossRatio": 0.891,
+   "low": 0.856,
+   "high": 0.928,
+   "verdict": "kept",
+   "hitRate": 0.153,
+   "chancePriced": 0.148,
+   "meanAsk": 0.171
+  },
+  {
+   "hazard": "heat",
+   "contracts": 15640,
+   "lossRatio": 0.809,
+   "low": 0.743,
+   "high": 0.876,
+   "verdict": "kept",
+   "hitRate": 0.156,
+   "chancePriced": 0.155,
+   "meanAsk": 0.192
+  },
+  {
+   "hazard": "swing",
+   "contracts": 15585,
+   "lossRatio": 0.805,
+   "low": 0.773,
+   "high": 0.837,
+   "verdict": "kept",
+   "hitRate": 0.149,
+   "chancePriced": 0.148,
+   "meanAsk": 0.185
+  },
+  {
+   "hazard": "dry",
+   "contracts": 15431,
+   "lossRatio": 0.804,
+   "low": 0.771,
+   "high": 0.84,
+   "verdict": "kept",
+   "hitRate": 0.176,
+   "chancePriced": 0.172,
+   "meanAsk": 0.218
+  },
+  {
+   "hazard": "wind",
+   "contracts": 15093,
+   "lossRatio": 0.796,
+   "low": 0.763,
+   "high": 0.829,
+   "verdict": "kept",
+   "hitRate": 0.151,
+   "chancePriced": 0.152,
+   "meanAsk": 0.19
+  },
+  {
+   "hazard": "calm",
+   "contracts": 15680,
+   "lossRatio": 0.791,
+   "low": 0.756,
+   "high": 0.825,
+   "verdict": "kept",
+   "hitRate": 0.146,
+   "chancePriced": 0.147,
+   "meanAsk": 0.185
+  },
+  {
+   "hazard": "drought",
+   "contracts": 15307,
+   "lossRatio": 0.79,
+   "low": 0.727,
+   "high": 0.851,
+   "verdict": "kept",
+   "hitRate": 0.164,
+   "chancePriced": 0.156,
+   "meanAsk": 0.207
+  },
+  {
+   "hazard": "snow",
+   "contracts": 2813,
+   "lossRatio": 0.787,
+   "low": 0.678,
+   "high": 0.901,
+   "verdict": "kept",
+   "hitRate": 0.133,
+   "chancePriced": 0.132,
+   "meanAsk": 0.169
+  },
+  {
+   "hazard": "cold",
+   "contracts": 15460,
+   "lossRatio": 0.502,
+   "low": 0.46,
+   "high": 0.543,
+   "verdict": "kept",
+   "hitRate": 0.096,
+   "chancePriced": 0.154,
+   "meanAsk": 0.192
+  }
+ ],
+ "byCity": [
+  {
+   "city": "paris",
+   "contracts": 9200,
+   "lossRatio": 0.864,
+   "low": 0.801,
+   "high": 0.932,
+   "verdict": "kept",
+   "hitRate": 0.159,
+   "chancePriced": 0.146,
+   "meanAsk": 0.184
+  },
+  {
+   "city": "singapore",
+   "contracts": 8421,
+   "lossRatio": 0.85,
+   "low": 0.787,
+   "high": 0.919,
+   "verdict": "kept",
+   "hitRate": 0.172,
+   "chancePriced": 0.164,
+   "meanAsk": 0.203
+  },
+  {
+   "city": "saopaulo",
+   "contracts": 8809,
+   "lossRatio": 0.834,
+   "low": 0.773,
+   "high": 0.898,
+   "verdict": "kept",
+   "hitRate": 0.154,
+   "chancePriced": 0.147,
+   "meanAsk": 0.185
+  },
+  {
+   "city": "sydney",
+   "contracts": 8809,
+   "lossRatio": 0.828,
+   "low": 0.765,
+   "high": 0.89,
+   "verdict": "kept",
+   "hitRate": 0.153,
+   "chancePriced": 0.146,
+   "meanAsk": 0.184
+  },
+  {
+   "city": "newyork",
+   "contracts": 9279,
+   "lossRatio": 0.816,
+   "low": 0.762,
+   "high": 0.868,
+   "verdict": "kept",
+   "hitRate": 0.151,
+   "chancePriced": 0.147,
+   "meanAsk": 0.185
+  },
+  {
+   "city": "miami",
+   "contracts": 8755,
+   "lossRatio": 0.809,
+   "low": 0.75,
+   "high": 0.866,
+   "verdict": "kept",
+   "hitRate": 0.157,
+   "chancePriced": 0.157,
+   "meanAsk": 0.195
+  },
+  {
+   "city": "london",
+   "contracts": 9171,
+   "lossRatio": 0.802,
+   "low": 0.745,
+   "high": 0.859,
+   "verdict": "kept",
+   "hitRate": 0.148,
+   "chancePriced": 0.146,
+   "meanAsk": 0.184
+  },
+  {
+   "city": "madrid",
+   "contracts": 9236,
+   "lossRatio": 0.797,
+   "low": 0.753,
+   "high": 0.843,
+   "verdict": "kept",
+   "hitRate": 0.149,
+   "chancePriced": 0.149,
+   "meanAsk": 0.187
+  },
+  {
+   "city": "toronto",
+   "contracts": 9342,
+   "lossRatio": 0.791,
+   "low": 0.731,
+   "high": 0.847,
+   "verdict": "kept",
+   "hitRate": 0.147,
+   "chancePriced": 0.148,
+   "meanAsk": 0.185
+  },
+  {
+   "city": "mexicocity",
+   "contracts": 8700,
+   "lossRatio": 0.787,
+   "low": 0.739,
+   "high": 0.837,
+   "verdict": "kept",
+   "hitRate": 0.153,
+   "chancePriced": 0.156,
+   "meanAsk": 0.194
+  },
+  {
+   "city": "tokyo",
+   "contracts": 9027,
+   "lossRatio": 0.779,
+   "low": 0.72,
+   "high": 0.837,
+   "verdict": "kept",
+   "hitRate": 0.143,
+   "chancePriced": 0.146,
+   "meanAsk": 0.184
+  },
+  {
+   "city": "seoul",
+   "contracts": 9221,
+   "lossRatio": 0.751,
+   "low": 0.702,
+   "high": 0.798,
+   "verdict": "kept",
+   "hitRate": 0.138,
+   "chancePriced": 0.146,
+   "meanAsk": 0.184
+  },
+  {
+   "city": "lagos",
+   "contracts": 8379,
+   "lossRatio": 0.746,
+   "low": 0.691,
+   "high": 0.8,
+   "verdict": "kept",
+   "hitRate": 0.151,
+   "chancePriced": 0.165,
+   "meanAsk": 0.203
+  },
+  {
+   "city": "dubai",
+   "contracts": 8017,
+   "lossRatio": 0.741,
+   "low": 0.694,
+   "high": 0.79,
+   "verdict": "kept",
+   "hitRate": 0.152,
+   "chancePriced": 0.166,
+   "meanAsk": 0.205
+  },
+  {
+   "city": "delhi",
+   "contracts": 8803,
+   "lossRatio": 0.739,
+   "low": 0.691,
+   "high": 0.793,
+   "verdict": "kept",
+   "hitRate": 0.142,
+   "chancePriced": 0.153,
+   "meanAsk": 0.191
+  },
+  {
+   "city": "mumbai",
+   "contracts": 8214,
+   "lossRatio": 0.694,
+   "low": 0.646,
+   "high": 0.742,
+   "verdict": "kept",
+   "hitRate": 0.142,
+   "chancePriced": 0.166,
+   "meanAsk": 0.204
+  }
+ ],
+ "recent": {
+  "from": 2020,
+  "overall": {
+   "contracts": 23523,
+   "lossRatio": 0.824,
+   "low": 0.8,
+   "high": 0.849,
+   "verdict": "kept",
+   "hitRate": 0.157,
+   "chancePriced": 0.153,
+   "meanAsk": 0.19
+  },
+  "byHazard": [
+   {
+    "hazard": "heat",
+    "contracts": 2606,
+    "lossRatio": 0.84,
+    "low": 0.729,
+    "high": 0.963,
+    "verdict": "kept",
+    "hitRate": 0.162,
+    "chancePriced": 0.155,
+    "meanAsk": 0.192
+   },
+   {
+    "hazard": "cold",
+    "contracts": 2589,
+    "lossRatio": 0.416,
+    "low": 0.334,
+    "high": 0.491,
+    "verdict": "kept",
+    "hitRate": 0.08,
+    "chancePriced": 0.155,
+    "meanAsk": 0.192
+   },
+   {
+    "hazard": "rain",
+    "contracts": 2620,
+    "lossRatio": 0.988,
+    "low": 0.929,
+    "high": 1.063,
+    "verdict": "close",
+    "hitRate": 0.17,
+    "chancePriced": 0.148,
+    "meanAsk": 0.172
+   },
+   {
+    "hazard": "dry",
+    "contracts": 2559,
+    "lossRatio": 0.816,
+    "low": 0.732,
+    "high": 0.91,
+    "verdict": "kept",
+    "hitRate": 0.171,
+    "chancePriced": 0.164,
+    "meanAsk": 0.21
+   },
+   {
+    "hazard": "snow",
+    "contracts": 467,
+    "lossRatio": 0.758,
+    "low": 0.573,
+    "high": 0.946,
+    "verdict": "kept",
+    "hitRate": 0.126,
+    "chancePriced": 0.13,
+    "meanAsk": 0.167
+   },
+   {
+    "hazard": "wind",
+    "contracts": 2501,
+    "lossRatio": 0.777,
+    "low": 0.641,
+    "high": 0.912,
+    "verdict": "kept",
+    "hitRate": 0.149,
+    "chancePriced": 0.154,
+    "meanAsk": 0.191
+   },
+   {
+    "hazard": "calm",
+    "contracts": 2624,
+    "lossRatio": 0.789,
+    "low": 0.664,
+    "high": 0.91,
+    "verdict": "kept",
+    "hitRate": 0.144,
+    "chancePriced": 0.145,
+    "meanAsk": 0.182
+   },
+   {
+    "hazard": "monsoon",
+    "contracts": 2493,
+    "lossRatio": 1.229,
+    "low": 1.148,
+    "high": 1.311,
+    "verdict": "lost",
+    "hitRate": 0.221,
+    "chancePriced": 0.148,
+    "meanAsk": 0.18
+   },
+   {
+    "hazard": "drought",
+    "contracts": 2464,
+    "lossRatio": 0.823,
+    "low": 0.67,
+    "high": 1.002,
+    "verdict": "close",
+    "hitRate": 0.175,
+    "chancePriced": 0.162,
+    "meanAsk": 0.213
+   },
+   {
+    "hazard": "swing",
+    "contracts": 2600,
+    "lossRatio": 0.798,
+    "low": 0.701,
+    "high": 0.886,
+    "verdict": "kept",
+    "hitRate": 0.147,
+    "chancePriced": 0.147,
+    "meanAsk": 0.185
+   }
+  ]
+ }
+}

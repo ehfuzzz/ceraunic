@@ -1,0 +1,505 @@
+{
+  "label": "measured, past weather, NASA POWER grid cells",
+  "rulesSha256": "c1406abdec2f2630f137b03e622159d38666021dd4424900ba825941a8b8fdc1",
+  "requests": {
+    "requests": 16,
+    "bytes": 16303974,
+    "failures": 0
+  },
+  "pooled": {
+    "pairsUsed": 8,
+    "pairsDropped": 0,
+    "medianA_pearson": 0.7109560014372507,
+    "medianA_spearman": 0.6965468639887245,
+    "medianB_pearson": 0.7471283068256047,
+    "medianHE_C": 0.4048674202783802,
+    "medianHE_C_own": 1,
+    "medianHE_D": 0.2943112242165673,
+    "medianHE_D_own": 1,
+    "pairsHE_C_ge_0_5": 3,
+    "pairsHE_D_ge_0_5": 4,
+    "markOneContractServesBothSides": false
+  },
+  "pairs": [
+    {
+      "pair": "Vail / Denver",
+      "dropped": false,
+      "resortCell": "c:39.5,-106.25",
+      "cityCell": "c:39.5,-105",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.1957284127184964,
+        "spearman": 0.08484848484848485
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.37029195058396747
+      },
+      "C": {
+        "cross": {
+          "he": -0.17413115609684504,
+          "lo": -0.5134466280944519,
+          "hi": 0.08261699584347779,
+          "skipped": 0,
+          "b": 0.8835328308189936
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "medianResort": 330.05000000000007,
+        "medianCity": 102.05000000000001,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": -0.1239165895882901,
+          "lo": -0.2469606304017199,
+          "hi": -0.017830299879631535,
+          "skipped": 0,
+          "b": 0.4541402645533471
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 27.880000000000003,
+        "p80City": 9.960000000000003,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 340.30454545454546,
+        "city": 111.38409090909089
+      }
+    },
+    {
+      "pair": "Park City / Salt Lake City",
+      "dropped": false,
+      "resortCell": "c:40.5,-111.25",
+      "cityCell": "c:41,-111.875",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.9036153819188054,
+        "spearman": 0.911768851303735
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.8772270870590403
+      },
+      "C": {
+        "cross": {
+          "he": 0.8376760896373614,
+          "lo": 0.621780340823645,
+          "hi": 0.9288960138683059,
+          "skipped": 1,
+          "b": 1.4761531134987667
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 1,
+          "b": 1
+        },
+        "medianResort": 350.45000000000005,
+        "medianCity": 180.89999999999992,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.6579539645082488,
+          "lo": 0.5553306919994312,
+          "hi": 0.7460183331471739,
+          "skipped": 0,
+          "b": 0.5329235447180184
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 37.48000000000001,
+        "p80City": 19.260000000000005,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 408.33409090909095,
+        "city": 214.1840909090909
+      }
+    },
+    {
+      "pair": "Killington / Boston",
+      "dropped": false,
+      "resortCell": "c:43.5,-72.5",
+      "cityCell": "c:42.5,-71.25",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.6385396282688817,
+        "spearman": 0.6635658914728683
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.6695819751499781
+      },
+      "C": {
+        "cross": {
+          "he": 0.41758890706667096,
+          "lo": -0.003758807682336776,
+          "hi": 0.7379956534495676,
+          "skipped": 5,
+          "b": 0.5247881717616217
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 3,
+          "b": 1
+        },
+        "medianResort": 206.79999999999995,
+        "medianCity": 154.7,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.08501227563698865,
+          "lo": -0.15328797004197206,
+          "hi": 0.28141857270815235,
+          "skipped": 0,
+          "b": 0.8123872280643346
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 19.900000000000002,
+        "p80City": 15.88,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 221.87727272727264,
+        "city": 171.97499999999994
+      }
+    },
+    {
+      "pair": "Whistler / Vancouver",
+      "dropped": false,
+      "resortCell": "c:50,-123.125",
+      "cityCell": "c:49.5,-123.125",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.7833723746056197,
+        "spearman": 0.7295278365045806
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.8368730117802883
+      },
+      "C": {
+        "cross": {
+          "he": 0.3921459334900894,
+          "lo": -0.11259981255042836,
+          "hi": 0.7588666500678939,
+          "skipped": 0,
+          "b": 1.097305539626773
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "medianResort": 1109,
+        "medianCity": 850.5500000000001,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.5195093728587504,
+          "lo": 0.3293083753034674,
+          "hi": 0.6506124731408992,
+          "skipped": 0,
+          "b": 0.5933308828846428
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 106.54,
+        "p80City": 89.56,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 1054.7136363636366,
+        "city": 826.1750000000001
+      }
+    },
+    {
+      "pair": "Chamonix / Lyon",
+      "dropped": false,
+      "resortCell": "c:46,6.875",
+      "cityCell": "c:46,5",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.14045840919602492,
+        "spearman": 0.18787878787878787
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.19102096218813763
+      },
+      "C": {
+        "cross": {
+          "he": -0.2102357478095782,
+          "lo": -0.6168592166217449,
+          "hi": 0.20515305634148726,
+          "skipped": 0,
+          "b": 8.964029903771568
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "medianResort": 788.2499999999998,
+        "medianCity": 33.500000000000014,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.006176912426316794,
+          "lo": -0.015031437492991283,
+          "hi": 0.025480575219800138,
+          "skipped": 0,
+          "b": 0.011722614740264635
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 72.96000000000002,
+        "p80City": 3.180000000000001,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 763.1340909090908,
+        "city": 36.43409090909092
+      }
+    },
+    {
+      "pair": "Niseko / Sapporo",
+      "dropped": false,
+      "resortCell": "c:43,140.625",
+      "cityCell": "c:43,141.25",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.943169067890976,
+        "spearman": 0.9368569415081043
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.9093865812309451
+      },
+      "C": {
+        "cross": {
+          "he": 0.8098071923896707,
+          "lo": 0.5375999504055723,
+          "hi": 0.9169256181432379,
+          "skipped": 0,
+          "b": 1.3946766546458529
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "medianResort": 368.9,
+        "medianCity": 315.4000000000001,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.5969023688333763,
+          "lo": 0.4406009298332012,
+          "hi": 0.6887862494111824,
+          "skipped": 0,
+          "b": 0.7395799644667448
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 30.38,
+        "p80City": 26.28,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 370.4295454545456,
+        "city": 320.6272727272728
+      }
+    },
+    {
+      "pair": "Mammoth Lakes / Reno",
+      "dropped": false,
+      "resortCell": "c:37.5,-118.75",
+      "cityCell": "c:39.5,-120",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.9137926066275248,
+        "spearman": 0.8780436243514554
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.8246746385012312
+      },
+      "C": {
+        "cross": {
+          "he": 0.8120765103393626,
+          "lo": 0.6161903020246366,
+          "hi": 0.9160774951963031,
+          "skipped": 0,
+          "b": 0.8230868140150591
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "medianResort": 165.60000000000002,
+        "medianCity": 143.14999999999998,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.503610172796146,
+          "lo": 0.3740961958998065,
+          "hi": 0.5835027999225442,
+          "skipped": 0,
+          "b": 0.5447186481190349
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 18.48,
+        "p80City": 15.88,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 190.04545454545453,
+        "city": 161.82045454545457
+      }
+    },
+    {
+      "pair": "Stowe / New York",
+      "dropped": false,
+      "resortCell": "c:44.5,-72.5",
+      "cityCell": "c:40.5,-73.75",
+      "droppedWinters": [],
+      "A": {
+        "n": 44,
+        "pearson": 0.16085252710738768,
+        "spearman": 0.17231051140053846
+      },
+      "B": {
+        "n": 724,
+        "pearson": 0.11742636128183079
+      },
+      "C": {
+        "cross": {
+          "he": -0.17374671085463378,
+          "lo": -0.4991682791588113,
+          "hi": 0.12965448279381042,
+          "skipped": 0,
+          "b": 0.49395389116714067
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "medianResort": 286.95000000000005,
+        "medianCity": 70.2,
+        "trainWinters": 22,
+        "testWinters": 22
+      },
+      "D": {
+        "cross": {
+          "he": 0.007613745948121697,
+          "lo": -0.0379836115624011,
+          "hi": 0.04801704863865074,
+          "skipped": 0,
+          "b": 0.17989513857963677
+        },
+        "own": {
+          "he": 1,
+          "lo": 1,
+          "hi": 1,
+          "skipped": 0,
+          "b": 1
+        },
+        "p80Resort": 26.5,
+        "p80City": 8.280000000000001,
+        "trainWeeks": 362,
+        "testWeeks": 362
+      },
+      "meanWinterSnowCm": {
+        "resort": 297.9340909090909,
+        "city": 89.14772727272728
+      }
+    }
+  ]
+}

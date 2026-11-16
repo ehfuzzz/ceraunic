@@ -75,7 +75,7 @@ Checked on this Mac today: `vercel whoami` = ehfuzzz (CLI 50.13.2; latest is 61.
 | Vercel CLI | 50.13.2 local; use `npx -y vercel@latest` (61.1.0) | Deploy both projects; FastAPI preset needs ≥ 48.1.8 |
 | Upstash CLI | 0.3.0 (logged in, PAYG) | `upstash redis create -n wi-demo -r us-east-1` (seat or owner action; produces a credential) |
 | anvil / forge | 1.8.3 (`~/.foundry/bin`) | Local `anvil` mode; `make -C contracts anvil deploy-anvil` |
-| Playwright | 1.59.1 in `~/Mile Buy Club/node_modules` | Smoke test. **Bundled Chromium is not installed; use `channel: 'chrome'`** (verified today) |
+| Playwright | 1.59.1 in `/Users/ehfuzzz/Desktop/Mile Buy Club/node_modules` | Smoke test. **Bundled Chromium is not installed; use `channel: 'chrome'`** (verified today) |
 
 ### Alternatives considered
 | Instead of | Could use | Tradeoff |
@@ -635,12 +635,12 @@ export async function execute<T>(config: Config, ex: Execution<T>, confirm: (has
 
 ## Playwright smoke at the public URL
 
-**Reuse pattern (verified today):** `createRequire('~/Mile Buy Club/package.json')` → `require('playwright')` (1.59.1). `chromium.launch()` fails because `~/Library/Caches/ms-playwright/chromium_headless_shell-1217` is missing; `chromium.launch({ channel: 'chrome' })` works (it loaded example.com, status 200). There is no repo-level Playwright config in MBC worth copying: `apps/web/playwright.marketing-render.config.ts` is a webServer-based renderer config. Owner practice is plain scripts (`scripts/dev/profile-hero.mjs`), so use a script, not `@playwright/test`.
+**Reuse pattern (verified today):** `createRequire('/Users/ehfuzzz/Desktop/Mile Buy Club/package.json')` → `require('playwright')` (1.59.1). `chromium.launch()` fails because `~/Library/Caches/ms-playwright/chromium_headless_shell-1217` is missing; `chromium.launch({ channel: 'chrome' })` works (it loaded example.com, status 200). There is no repo-level Playwright config in MBC worth copying: `apps/web/playwright.marketing-render.config.ts` is a webServer-based renderer config. Owner practice is plain scripts (`scripts/dev/profile-hero.mjs`), so use a script, not `@playwright/test`.
 
 ```js
 // scripts/smoke-demo.mjs   URL=https://<portal-prod-alias> ADMIN_TOKEN=... node scripts/smoke-demo.mjs
 import { createRequire } from "node:module";
-const require = createRequire("~/Mile Buy Club/package.json");
+const require = createRequire("/Users/ehfuzzz/Desktop/Mile Buy Club/package.json");
 const { chromium } = require("playwright");
 const BASE = process.env.URL ?? "http://localhost:3000";
 const api = async (p, init = {}) => {

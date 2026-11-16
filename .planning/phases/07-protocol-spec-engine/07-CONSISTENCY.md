@@ -1,4 +1,4 @@
-# 07-CONSISTENCY — fresh-eyes cross-check, 2026-09-30 (worker, read-only; no other file edited, no git)
+# 07-CONSISTENCY — fresh-eyes cross-check, 2026-09-30 (opus55-medium, read-only; no other file edited, no git)
 
 Law used: 07-CONTEXT (base + 4 addenda), 05-SEAT-RULINGS, 08-COOLDOWN-SUMMARY. "Doc" = text/comment only; "Code" = changes behaviour, a test or a script.
 

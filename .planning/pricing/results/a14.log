@@ -1,0 +1,80 @@
+2026-11-13T01:16:38Z driver up pid 29230 (A14_SCORE=1 A14B_NBE_LIVE=1 A14_FROM=start)
+2026-11-13T01:16:38Z START feat
+2026-11-13T01:16:39Z a14 feat KNYC 71511
+2026-11-13T01:16:39Z a14 feat KMDW 71490
+2026-11-13T01:16:40Z a14 feat KMIA 71511
+2026-11-13T01:16:40Z a14 feat KAUS 71511
+2026-11-13T01:16:41Z a14 feat KDEN 71511
+2026-11-13T01:16:41Z a14 feat KPHL 71511
+2026-11-13T01:16:41Z a14 feat KLAX 64540
+2026-11-13T01:16:42Z a14 feat KIAH 71511
+2026-11-13T01:16:42Z a14 feat KPHX 68851
+2026-11-13T01:16:43Z a14 feat KSEA 71490
+2026-11-13T01:16:43Z a14 feat KBOS 71511
+2026-11-13T01:16:44Z a14 feat KATL 71511
+2026-11-13T01:16:44Z a14 feat KDFW 71511
+2026-11-13T01:16:45Z a14 feat KMSP 71511
+2026-11-13T01:16:45Z a14 feat KDCA 71511
+2026-11-13T01:16:46Z a14 feat KLAS 68403
+2026-11-13T01:16:46Z a14 feat KSFO 64866
+2026-11-13T01:16:47Z a14 feat KDTW 71511
+2026-11-13T01:16:47Z a14 feat KMSY 71511
+2026-11-13T01:16:48Z a14 feat KSLC 71476
+A14-FEAT-DONE
+PEAK-RSS-MB 176 limit 1400 rc 0
+2026-11-13T01:16:48Z END feat rc=0 PEAK-RSS-MB 176 limit 1400 rc 0
+2026-11-13T01:16:48Z START check-pre
+  a13_check pre: ACCOUNTING-OK on 3 stations
+  a13_check pre: CLOCK-OK forecast rows checked 16064061
+  a13_check pre: DELETE-THE-FUTURE-OK rows compared 2190 cases 18
+  a13_check pre: UNITS-OK station-days 30
+  a13_check pre: KEYS-OK stations 20
+  a13_check pre: PARITY-OK rows 2160
+  a13_check pre: A13-CHECK-PRE-OK
+KEYS-OK A14 feature tables 20 stations; nb equals part 2 NBE_b on 1381867 rows; xb run equals MEX m0 run on 1381867 rows
+CLOCK-OK A14 run columns checked 18102888 (NBE maker run + 2 h + staleness, 6-hour sensitivity, B4 runs at or before the sale, MEX piece run + 6 h + staleness)
+UNITS-OK raw XND rows checked against the table spread 30
+DELETE-THE-FUTURE-OK A14 feature rows compared 561 sale days 18 station-years [('KSEA', 2023), ('KSEA', 2024), ('KPHX', 2024)]
+A14-CHECK-PRE-OK
+PEAK-RSS-MB 349 limit 1400 rc 0
+2026-11-13T01:17:03Z END check-pre rc=0 PEAK-RSS-MB 349 limit 1400 rc 0
+2026-11-13T01:17:03Z START fit
+2026-11-13T01:17:09Z a14 fit heat 1 F4 rows 969213 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 592053 rows with no F4 0
+2026-11-13T01:17:11Z a14 fit heat 3 F4 rows 322800 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 196980 rows with no F4 0
+2026-11-13T01:17:12Z a14 fit heat 7 F4 rows 138053 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 84000 rows with no F4 0
+2026-11-13T01:17:18Z a14 fit cold 1 F4 rows 969213 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 592053 rows with no F4 0
+2026-11-13T01:17:20Z a14 fit cold 3 F4 rows 322800 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 196980 rows with no F4 0
+2026-11-13T01:17:21Z a14 fit cold 7 F4 rows 138060 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 84000 rows with no F4 0
+2026-11-13T01:17:25Z a14 fit rain 1 F4 rows 901983 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 549955 rows with no F4 0
+2026-11-13T01:17:27Z a14 fit rain 3 F4 rows 312659 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 190820 rows with no F4 0
+2026-11-13T01:17:29Z a14 fit rain 7 F4 rows 135273 label years with an F4 model [2023, 2024, 2025, 2026] scored rows 82348 rows with no F4 0
+A14-FIT-DONE
+PEAK-RSS-MB 642 limit 1400 rc 0
+2026-11-13T01:17:29Z END fit rc=0 PEAK-RSS-MB 642 limit 1400 rc 0
+2026-11-13T01:17:29Z START check-post
+FIT-AUDIT-OK F4 heat 7 [2023, 2024] models 36
+PARITY-OK M3 fresh equals part 2's B3 chance on 2569189 scored rows (largest gap under 2e-6)
+DELETE-THE-FUTURE-CHANCE-OK scored rows compared 1675 (each: M3 at 6 runs, the 6-hour row, MEX piece at 4 staleness, M3e both sides at 4 staleness, B4)
+ACCOUNTING-OK station x maker cases 6
+CONTROL-OK cells with 2,000+ fires: 28 of 28 largest absolute mean, points: 0.17
+A14-CHECK-POST-OK
+PEAK-RSS-MB 753 limit 1400 rc 0
+2026-11-13T01:18:07Z END check-post rc=0 PEAK-RSS-MB 753 limit 1400 rc 0
+2026-11-13T01:18:07Z START score
+2026-11-13T01:19:20Z scored heat 1 514920 72 s
+2026-11-13T01:20:07Z scored heat 3 171540 118 s
+2026-11-13T01:20:42Z scored heat 7 73380 154 s
+2026-11-13T01:21:57Z scored cold 1 514920 229 s
+2026-11-13T01:22:43Z scored cold 3 171540 275 s
+2026-11-13T01:23:22Z scored cold 7 73380 314 s
+2026-11-13T01:24:26Z scored rain 1 482312 378 s
+2026-11-13T01:25:09Z scored rain 3 166979 421 s
+2026-11-13T01:25:44Z scored rain 7 72161 456 s
+A14-SCORE-DONE 19992
+PEAK-RSS-MB 596 limit 1400 rc 0
+2026-11-13T01:27:06Z END score rc=0 PEAK-RSS-MB 596 limit 1400 rc 0
+2026-11-13T01:27:06Z START table
+A14-TABLE-DONE
+PEAK-RSS-MB 154 limit 1400 rc 0
+2026-11-13T01:27:13Z END table rc=0 PEAK-RSS-MB 154 limit 1400 rc 0
+2026-11-13T01:27:13Z A14-DONE. Results in results/a14 (REPORT-A14.md, TABLES-A14.md, summary.json). All numbers simulated.

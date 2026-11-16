@@ -1,0 +1,114 @@
+{
+ "as written M3@0h B4 lead 1": {
+  "fires": 14302,
+  "mean": 0.01401379197289887
+ },
+ "as written M3@0h B4 lead 2": {
+  "fires": 14071,
+  "mean": -0.06500653145318058
+ },
+ "as written M3@0h B4 lead 3": {
+  "fires": 14048,
+  "mean": -0.43110796875808993
+ },
+ "as written M3@0h B4 lead 5": {
+  "fires": 13284,
+  "mean": -0.4173300402607543
+ },
+ "as written M3@0h B4 lead 7": {
+  "fires": 12426,
+  "mean": -0.457248635295302
+ },
+ "as written M3@0h B4 lead 10": {
+  "fires": 13563,
+  "mean": -0.11258625461386895
+ },
+ "as written M3@0h B4 lead 14": {
+  "fires": 3624,
+  "mean": -0.011311685661734017
+ },
+ "as written M3e@0h B4 lead 1": {
+  "fires": 8126,
+  "mean": 0.004783628721913846
+ },
+ "as written M3e@0h B4 lead 2": {
+  "fires": 7819,
+  "mean": -0.0729592545397334
+ },
+ "as written M3e@0h B4 lead 3": {
+  "fires": 7811,
+  "mean": -0.2926424191433369
+ },
+ "as written M3e@0h B4 lead 5": {
+  "fires": 6948,
+  "mean": -0.08796184458345624
+ },
+ "as written M3e@0h B4 lead 7": {
+  "fires": 6782,
+  "mean": -0.7054245867952386
+ },
+ "as written M3e@0h B4 lead 10": {
+  "fires": 8657,
+  "mean": -0.7180059797042598
+ },
+ "as written M3e@0h B4 lead 14": {
+  "fires": 3680,
+  "mean": 0.06471387750667412
+ },
+ "A14b rows M3@0h B4 lead 1": {
+  "fires": 14302,
+  "mean": 0.01401379197289887
+ },
+ "A14b rows M3@0h B4 lead 2": {
+  "fires": 14071,
+  "mean": -0.06500653145318058
+ },
+ "A14b rows M3@0h B4 lead 3": {
+  "fires": 14048,
+  "mean": -0.43110796875808993
+ },
+ "A14b rows M3@0h B4 lead 5": {
+  "fires": 13284,
+  "mean": -0.4173300402607543
+ },
+ "A14b rows M3@0h B4 lead 7": {
+  "fires": 12426,
+  "mean": -0.457248635295302
+ },
+ "A14b rows M3@0h B4 lead 10": {
+  "fires": 13563,
+  "mean": -0.11258625461386895
+ },
+ "A14b rows M3@0h B4 lead 14": {
+  "fires": 3624,
+  "mean": -0.011311685661734017
+ },
+ "A14b rows M3e@0h B4 lead 1": {
+  "fires": 8126,
+  "mean": 0.004783628721913846
+ },
+ "A14b rows M3e@0h B4 lead 2": {
+  "fires": 7819,
+  "mean": -0.0729592545397334
+ },
+ "A14b rows M3e@0h B4 lead 3": {
+  "fires": 7811,
+  "mean": -0.2926424191433369
+ },
+ "A14b rows M3e@0h B4 lead 5": {
+  "fires": 6948,
+  "mean": -0.08796184458345624
+ },
+ "A14b rows M3e@0h B4 lead 7": {
+  "fires": 6782,
+  "mean": -0.7054245867952386
+ },
+ "A14b rows M3e@0h B4 lead 10": {
+  "fires": 8657,
+  "mean": -0.7180059797042598
+ },
+ "A14b rows M3e@0h B4 lead 14": {
+  "fires": 3680,
+  "mean": 0.06471387750667412
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "cities": 58,
+ "tmax_gain_total": 3483,
+ "tmin_gain_total": 3481,
+ "rain_gain_total": 3119,
+ "snow_gain_total": 1768,
+ "tmax_cities_no_gain": 52,
+ "rain_cities_no_gain": 52,
+ "tmax_overlap_days": 981237,
+ "rain_overlap_days": 950587,
+ "tmax_overlap_changed": 2,
+ "rain_overlap_changed": 1,
+ "tmax_lost_before_cut": 0,
+ "rain_lost_before_cut": 0,
+ "tmax_added_before_cut": 175,
+ "rain_added_before_cut": 206,
+ "max_old_last": "2026-10-30",
+ "max_new_last": "2026-10-30",
+ "new_last_before_2026": 35,
+ "rain_new_last_before_2026": 38,
+ "power_minus_station_median": {
+  "tmax": {
+   "2021": -1.672,
+   "2022": -1.882,
+   "2023": -1.401,
+   "2024": -1.731,
+   "2025": -1.625,
+   "2026": -1.694
+  },
+  "rain": {
+   "2021": -0.021,
+   "2022": 0.145,
+   "2023": 0.143,
+   "2024": 0.152,
+   "2025": 0.151,
+   "2026": 0.059
+  }
+ },
+ "power_minus_station_cities": {
+  "tmax": {
+   "2021": 41,
+   "2022": 45,
+   "2023": 43,
+   "2024": 42,
+   "2025": 34,
+   "2026": 20
+  },
+  "rain": {
+   "2021": 37,
+   "2022": 39,
+   "2023": 42,
+   "2024": 39,
+   "2025": 33,
+   "2026": 16
+  }
+ }
+}

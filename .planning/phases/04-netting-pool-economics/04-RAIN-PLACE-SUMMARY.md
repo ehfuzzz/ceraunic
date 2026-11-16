@@ -1,4 +1,4 @@
-# Rain book placement (worker, 2026-09-30)
+# Rain book placement (sonnet55-high, 2026-09-30)
 
 - `scripts/build_report.py`: `rain` = rain_book.json added to FILES; EVALUATION §7 gets a keyed "weekly rain book" paragraph (end of §7); §11 gets the caveat line (32-month history, weekly wet-day residual untested by Phase 3, depth a 10 % guess). Sums (704 / 205,019 contracts, 291×, $282k) are CALC entries; 32 months and 10 % are PRE constants naming rain_book.md / PREREG-rain.md.
 - Stale lines fixed so the report doesn't contradict itself: §6 product note, §10 pilot line, §11 "not sized" clause, and the brief-checklist EVAL-05 row now say the rain book is sized in §7 (modelled, not built).

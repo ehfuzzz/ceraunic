@@ -1,0 +1,52 @@
+rows ti0 846923 left out after archive end 107575 share 0.127
+M3@0h   BE lead  1 mine: taken  104004 lr  0.829 | scorer: taken  104004 lr  0.829 lo  0.793 hi  0.869 OK
+M3@0h   B4 lead  1 mine: taken   11461 lr  1.292 | scorer: taken   11461 lr  1.292 lo  1.266 hi  1.327 OK
+M3@0h   B0 lead  1 mine: taken   68607 lr  0.304 | scorer: taken   68607 lr  0.304 lo  0.288 hi  0.321 OK
+M3@0h   BE lead  2 mine: taken  104063 lr  0.821 | scorer: taken  104063 lr  0.821 lo  0.785 hi  0.859 OK
+M3@0h   B4 lead  2 mine: taken   11322 lr  1.238 | scorer: taken   11322 lr  1.238 lo  1.204 hi  1.280 OK
+M3@0h   B0 lead  2 mine: taken   67916 lr  0.341 | scorer: taken   67916 lr  0.341 lo  0.322 hi  0.357 OK
+M3@0h   BE lead  3 mine: taken  104093 lr  0.806 | scorer: taken  104093 lr  0.806 lo  0.772 hi  0.841 OK
+M3@0h   B4 lead  3 mine: taken   10631 lr  1.203 | scorer: taken   10631 lr  1.203 lo  1.162 hi  1.250 OK
+M3@0h   B0 lead  3 mine: taken   67158 lr  0.381 | scorer: taken   67158 lr  0.381 lo  0.363 hi  0.394 OK
+M3@0h   BE lead  5 mine: taken  104408 lr  0.813 | scorer: taken  104408 lr  0.813 lo  0.779 hi  0.850 OK
+M3@0h   B4 lead  5 mine: taken    9284 lr  1.182 | scorer: taken    9284 lr  1.182 lo  1.129 hi  1.222 OK
+M3@0h   B0 lead  5 mine: taken   66456 lr  0.531 | scorer: taken   66456 lr  0.531 lo  0.518 hi  0.558 OK
+M3@0h   BE lead  7 mine: taken  104774 lr  0.826 | scorer: taken  104774 lr  0.826 lo  0.797 hi  0.868 OK
+M3@0h   B4 lead  7 mine: taken    6945 lr  1.068 | scorer: taken    6945 lr  1.068 lo  1.001 hi  1.162 OK
+M3@0h   B0 lead  7 mine: taken   65722 lr  0.716 | scorer: taken   65722 lr  0.716 lo  0.680 hi  0.803 OK
+M3@0h   BE lead 10 mine: taken  105364 lr  0.888 | scorer: taken  105364 lr  0.888 lo  0.855 hi  0.944 OK
+M3@0h   B4 lead 10 mine: taken   11783 lr  1.215 | scorer: taken   11783 lr  1.215 lo  1.115 hi  1.390 OK
+M3@0h   B0 lead 10 mine: taken   66246 lr  1.062 | scorer: taken   66246 lr  1.062 lo  1.000 hi  1.209 OK
+M3@0h   BE lead 14 mine: taken  105913 lr  0.838 | scorer: taken  105913 lr  0.838 lo  0.794 hi  0.902 OK
+M3@0h   B4 lead 14 mine: taken       0 lr    nan | scorer: taken       0 lr    nan lo    nan hi    nan OK
+M3@0h   B0 lead 14 mine: taken   31265 lr  1.008 | scorer: taken   31265 lr  1.008 lo  0.955 hi  1.078 OK
+M3e@0h  BE lead  1 mine: taken  103010 lr  0.603 | scorer: taken  103010 lr  0.603 lo  0.570 hi  0.638 OK
+M3e@0h  B4 lead  1 mine: taken     593 lr  1.380 | scorer: taken     593 lr  1.380 lo  1.336 hi  1.414 OK
+M3e@0h  B0 lead  1 mine: taken   56729 lr  0.184 | scorer: taken   56729 lr  0.184 lo  0.166 hi  0.201 OK
+M3e@0h  BE lead  2 mine: taken  102990 lr  0.590 | scorer: taken  102990 lr  0.590 lo  0.558 hi  0.624 OK
+M3e@0h  B4 lead  2 mine: taken     615 lr  1.327 | scorer: taken     615 lr  1.327 lo  1.250 hi  1.389 OK
+M3e@0h  B0 lead  2 mine: taken   55691 lr  0.215 | scorer: taken   55691 lr  0.215 lo  0.199 hi  0.231 OK
+M3e@0h  BE lead  3 mine: taken  102971 lr  0.576 | scorer: taken  102971 lr  0.576 lo  0.544 hi  0.608 OK
+M3e@0h  B4 lead  3 mine: taken     522 lr  1.209 | scorer: taken     522 lr  1.209 lo  1.185 hi  1.226 OK
+M3e@0h  B0 lead  3 mine: taken   54458 lr  0.237 | scorer: taken   54458 lr  0.237 lo  0.226 hi  0.249 OK
+M3e@0h  BE lead  5 mine: taken  103175 lr  0.558 | scorer: taken  103175 lr  0.558 lo  0.527 hi  0.592 OK
+M3e@0h  B4 lead  5 mine: taken     282 lr  1.132 | scorer: taken     282 lr  1.132 lo  1.080 hi  1.260 OK
+M3e@0h  B0 lead  5 mine: taken   51231 lr  0.325 | scorer: taken   51231 lr  0.325 lo  0.311 hi  0.345 OK
+M3e@0h  BE lead  7 mine: taken  103508 lr  0.546 | scorer: taken  103508 lr  0.546 lo  0.515 hi  0.581 OK
+M3e@0h  B4 lead  7 mine: taken       0 lr    nan | scorer: taken       0 lr    nan lo    nan hi    nan OK
+M3e@0h  B0 lead  7 mine: taken   48455 lr  0.487 | scorer: taken   48455 lr  0.487 lo  0.466 hi  0.527 OK
+M3e@0h  BE lead 10 mine: taken  104477 lr  0.617 | scorer: taken  104477 lr  0.617 lo  0.590 hi  0.658 OK
+M3e@0h  B4 lead 10 mine: taken      81 lr  2.166 | scorer: taken      81 lr  2.166 lo  0.000 hi  3.515 OK
+M3e@0h  B0 lead 10 mine: taken   51861 lr  0.852 | scorer: taken   51861 lr  0.852 lo  0.801 hi  0.970 OK
+M3e@0h  BE lead 14 mine: taken  105913 lr  0.838 | scorer: taken  105913 lr  0.838 lo  0.794 hi  0.902 OK
+M3e@0h  B4 lead 14 mine: taken       0 lr    nan | scorer: taken       0 lr    nan lo    nan hi    nan OK
+M3e@0h  B0 lead 14 mine: taken   31265 lr  1.008 | scorer: taken   31265 lr  1.008 lo  0.955 hi  1.078 OK
+lead  1 rows  105209 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.78%  M3e at cap 1.73%
+lead  2 rows  105267 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.78%  M3e at cap 1.80%
+lead  3 rows  105325 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.81%  M3e at cap 1.88%
+lead  5 rows  105557 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.72%  M3e at cap 1.90%
+lead  7 rows  105729 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.54%  M3e at cap 1.74%
+lead 10 rows  105958 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.20%  M3e at cap 1.03%
+lead 14 rows  106303 fresh Blend run older than 24 h: 0.00%  no run: 0.00%  M3 at cap 0.00%  M3e at cap 0.00%
+labels [2023, 2024, 2025, 2026] rows by label {2023: 219450, 2024: 220353, 2025: 219793, 2026: 79752}
+VERIFY ALL-MATCH

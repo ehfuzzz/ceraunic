@@ -4,7 +4,7 @@ Prepared 2026-09-30. Nothing was downloaded from PRISM while preparing this; eve
 
 ## Run it
 
-    cd ~/weather-insurance
+    cd /Users/ehfuzzz/Desktop/weather-insurance
     bash scripts/phase3_repull.sh              # on or after 2026-10-01T15:40:00Z
     bash scripts/phase3_repull.sh --dry-run    # any time: gate status + files it would fetch, writes nothing
 

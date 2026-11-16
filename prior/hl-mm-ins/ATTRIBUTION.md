@@ -1,10 +1,10 @@
 # Attribution: hl-mm ins1 / ins2 (prior work)
 
-- Source: `~/hl-mm-wt/corpus-fix` (a worktree of the owner's hl-mm repo). The worktree was uncommitted at copy time (nothing from it was committed; files were read and copied, never modified; no git run there).
+- Source: `/Users/ehfuzzz/Desktop/hl-mm-wt/corpus-fix` (a worktree of the owner's hl-mm repo). The worktree was uncommitted at copy time (nothing from it was committed; files were read and copied, never modified; no git run there).
 - Copy date: 2026-09-30.
-- Authors: ins1 was a seat-run analysis in the hl-mm session, pre-registered 2026-09-29 23:40Z, results 2026-09-30 00:20Z. ins2 was a worker run (worker, worktree `ins2`), pre-registered 2026-09-30 05:58Z, read 06:08Z.
+- Authors: ins1 was a seat-run (Fable) analysis in the hl-mm session, pre-registered 2026-09-29 23:40Z, results 2026-09-30 00:20Z. ins2 was a worker run (sonnet55-high, worktree `ins2`), pre-registered 2026-09-30 05:58Z, read 06:08Z.
 - Layout is preserved relative to the hl-mm repo root: `reports/ins1/`, `scripts/ins2/`, `reports/ins2/`. `PREREG-EXCERPTS.md` holds the verbatim pre-registration text from `reports/S4-RESULTS.md` with line references.
-- Exception: four small ins2 outputs that do not exist in `corpus-fix` were copied from the sibling worktree `~/hl-mm-wt/ins2` (same date): `reports/ins2/results.txt`, `results_label_day_unshifted.json`, `results_label_day_unshifted.txt`, `revision.txt`. The other files in both worktrees were compared with `diff -rq` and are identical.
+- Exception: four small ins2 outputs that do not exist in `corpus-fix` were copied from the sibling worktree `/Users/ehfuzzz/Desktop/hl-mm-wt/ins2` (same date): `reports/ins2/results.txt`, `results_label_day_unshifted.json`, `results_label_day_unshifted.txt`, `revision.txt`. The other files in both worktrees were compared with `diff -rq` and are identical.
 - Not copied: the ~40 MB Kalshi candle cache (`candles.json`, output of `pull_candles.py`); it was not found on disk. See `data/manifests/imported-2026-09-30.md`.
 - The code is imported as history and as a reference for reproduction; paths inside the scripts (`var/ins2/...`, `candles.json`) refer to the hl-mm layout and are not rewired here. New code lives under `src/wi/`.
 

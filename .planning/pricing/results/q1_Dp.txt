@@ -1,0 +1,114 @@
+-- main
+All test years             n=  19864 hit=0.177 p=0.160 ask=0.206 LR=  85.9 [ 83.0, 88.9] [80,91] maker made a margin
+2015-2026                  n=  19864 hit=0.177 p=0.160 ask=0.206 LR=  85.9 [ 83.0, 88.9] [80,91] maker made a margin
+-- hazard
+calm                       n=   2240 hit=0.157 p=0.147 ask=0.198 LR=  79.4 [ 64.3, 93.1] [63,96] maker made a margin
+cold                       n=   2171 hit=0.131 p=0.165 ask=0.215 LR=  61.0 [ 47.3, 74.0] [44,78] maker made a margin
+drought                    n=   2081 hit=0.194 p=0.168 ask=0.218 LR=  88.9 [ 74.1,110.4] [60,127] can't tell
+dry                        n=   2136 hit=0.191 p=0.168 ask=0.218 LR=  87.7 [ 79.0, 97.0] [68,109] maker made a margin
+heat                       n=   2199 hit=0.185 p=0.161 ask=0.211 LR=  87.4 [ 72.3,104.2] [66,112] can't tell
+monsoon                    n=   2097 hit=0.243 p=0.160 ask=0.192 LR= 126.5 [115.2,137.0] [84,179] maker lost
+rain                       n=   2236 hit=0.174 p=0.149 ask=0.181 LR=  96.2 [ 88.2,104.5] [76,123] can't tell
+snow                       n=    405 hit=0.116 p=0.130 ask=0.181 LR=  64.0 [ 49.9, 84.8] [39,98] maker made a margin
+swing                      n=   2191 hit=0.162 p=0.162 ask=0.212 LR=  76.3 [ 67.5, 83.0] [63,90] maker made a margin
+wind                       n=   2108 hit=0.171 p=0.164 ask=0.214 LR=  79.7 [ 67.2, 91.6] [63,94] maker made a margin
+-- hazard_recent
+calm 2015-2026             n=   2240 hit=0.157 p=0.147 ask=0.198 LR=  79.4 [ 64.3, 93.1] [63,96] maker made a margin
+cold 2015-2026             n=   2171 hit=0.131 p=0.165 ask=0.215 LR=  61.0 [ 47.3, 74.0] [44,78] maker made a margin
+drought 2015-2026          n=   2081 hit=0.194 p=0.168 ask=0.218 LR=  88.9 [ 74.1,110.4] [60,127] can't tell
+dry 2015-2026              n=   2136 hit=0.191 p=0.168 ask=0.218 LR=  87.7 [ 79.0, 97.0] [68,109] maker made a margin
+heat 2015-2026             n=   2199 hit=0.185 p=0.161 ask=0.211 LR=  87.4 [ 72.3,104.2] [66,112] can't tell
+monsoon 2015-2026          n=   2097 hit=0.243 p=0.160 ask=0.192 LR= 126.5 [115.2,137.0] [84,179] maker lost
+rain 2015-2026             n=   2236 hit=0.174 p=0.149 ask=0.181 LR=  96.2 [ 88.2,104.5] [76,123] can't tell
+snow 2015-2026             n=    405 hit=0.116 p=0.130 ask=0.181 LR=  64.0 [ 49.9, 84.8] [39,98] maker made a margin
+swing 2015-2026            n=   2191 hit=0.162 p=0.162 ask=0.212 LR=  76.3 [ 67.5, 83.0] [63,90] maker made a margin
+wind 2015-2026             n=   2108 hit=0.171 p=0.164 ask=0.214 LR=  79.7 [ 67.2, 91.6] [63,94] maker made a margin
+-- region
+east_asia                  n=   2614 hit=0.170 p=0.151 ask=0.198 LR=  85.8 [ 80.8, 90.6] [77,95] maker made a margin
+europe                     n=   3897 hit=0.183 p=0.154 ask=0.200 LR=  91.5 [ 85.5,101.1] [83,104] can't tell
+latam                      n=   2461 hit=0.180 p=0.153 ask=0.200 LR=  90.2 [ 84.2, 97.3] [83,98] maker made a margin
+mideast_africa             n=   2220 hit=0.178 p=0.173 ask=0.219 LR=  81.4 [ 77.3, 85.6] [69,90] maker made a margin
+north_america              n=   3859 hit=0.169 p=0.155 ask=0.202 LR=  83.9 [ 77.9, 89.5] [71,93] maker made a margin
+oceania                    n=   1254 hit=0.151 p=0.153 ask=0.200 LR=  75.5 [ 70.8, 79.8] [71,80] maker made a margin
+se_asia                    n=   1150 hit=0.223 p=0.179 ask=0.224 LR=  99.7 [ 94.5,104.4] [94,104] can't tell
+south_asia                 n=   2409 hit=0.174 p=0.174 ask=0.220 LR=  79.3 [ 70.9, 86.2] [63,98] maker made a margin
+-- climate
+arid                       n=   2360 hit=0.188 p=0.170 ask=0.216 LR=  87.2 [ 79.7, 95.0] [79,98] maker made a margin
+continental                n=   2618 hit=0.164 p=0.152 ask=0.199 LR=  82.5 [ 73.0, 91.8] [72,94] maker made a margin
+highland                   n=   1212 hit=0.182 p=0.156 ask=0.203 LR=  90.0 [ 82.3, 99.9] [81,100] maker made a margin
+temperate                  n=   9022 hit=0.176 p=0.152 ask=0.199 LR=  88.3 [ 84.8, 93.7] [82,96] maker made a margin
+tropical                   n=   4652 hit=0.180 p=0.174 ask=0.220 LR=  81.9 [ 76.3, 88.7] [69,95] maker made a margin
+-- rarity
+target 15%                 n=  19864 hit=0.177 p=0.160 ask=0.206 LR=  85.9 [ 83.0, 88.9]  maker made a margin
+target 15% 2015-2026       n=  19864 hit=0.177 p=0.160 ask=0.206 LR=  85.9 [ 83.0, 88.9]  maker made a margin
+target 3%                  n=  20173 hit=0.108 p=0.088 ask=0.137 LR=  78.7 [ 72.3, 84.5]  maker made a margin
+target 3% 2015-2026        n=  20173 hit=0.108 p=0.088 ask=0.137 LR=  78.7 [ 72.3, 84.5]  maker made a margin
+target 5%                  n=  20173 hit=0.114 p=0.093 ask=0.142 LR=  80.6 [ 74.6, 86.2]  maker made a margin
+target 5% 2015-2026        n=  20173 hit=0.114 p=0.093 ask=0.142 LR=  80.6 [ 74.6, 86.2]  maker made a margin
+target 10%                 n=  20173 hit=0.142 p=0.120 ask=0.168 LR=  84.1 [ 79.1, 88.9]  maker made a margin
+target 10% 2015-2026       n=  20173 hit=0.142 p=0.120 ask=0.168 LR=  84.1 [ 79.1, 88.9]  maker made a margin
+target 25%                 n=  20173 hit=0.257 p=0.244 ask=0.288 LR=  89.3 [ 85.8, 92.6]  maker made a margin
+target 25% 2015-2026       n=  20173 hit=0.257 p=0.244 ask=0.288 LR=  89.3 [ 85.8, 92.6]  maker made a margin
+target 40%                 n=  20173 hit=0.385 p=0.386 ask=0.424 LR=  90.7 [ 89.7, 91.6]  maker made a margin
+target 40% 2015-2026       n=  20173 hit=0.385 p=0.386 ask=0.424 LR=  90.7 [ 89.7, 91.6]  maker made a margin
+no-side, pays 15%          n=  18863 hit=0.211 p=0.177 ask=0.223 LR=  94.7 [ 92.0, 97.5]  maker made a margin
+-- calib
+(-0.001, 0.03]             n=   5853 hit=0.079 p=0.026 ask=0.076 LR= 104.6 [ 89.5,125.7]  can't tell
+(0.03, 0.05]               n=  10414 hit=0.082 p=0.040 ask=0.090 LR=  91.0 [ 72.8,113.6]  can't tell
+(0.05, 0.1]                n=  25522 hit=0.096 p=0.071 ask=0.122 LR=  78.9 [ 71.1, 87.0]  maker made a margin
+(0.1, 0.15]                n=  22811 hit=0.146 p=0.122 ask=0.169 LR=  86.3 [ 80.2, 92.4]  maker made a margin
+(0.15, 0.2]                n=  12515 hit=0.178 p=0.168 ask=0.215 LR=  82.7 [ 78.3, 88.1]  maker made a margin
+(0.2, 0.3]                 n=  19805 hit=0.251 p=0.244 ask=0.287 LR=  87.4 [ 84.0, 90.0]  maker made a margin
+(0.3, 0.4]                 n=  10810 hit=0.354 p=0.352 ask=0.392 LR=  90.4 [ 88.5, 92.7]  maker made a margin
+(0.4, 0.6]                 n=  11928 hit=0.421 p=0.446 ask=0.482 LR=  87.3 [ 86.1, 89.4]  maker made a margin
+(0.6, 0.8]                 n=   1016 hit=0.605 p=0.669 ask=0.712 LR=  85.0 [ 74.0, 96.3]  maker made a margin
+-- lead
+lead 7                     n=  19864 hit=0.177 p=0.160 ask=0.200 LR=  88.7 [ 85.7, 91.8]  maker made a margin
+lead 14                    n=  19864 hit=0.177 p=0.160 ask=0.202 LR=  87.9 [ 84.9, 90.9]  maker made a margin
+lead 30                    n=  19864 hit=0.177 p=0.160 ask=0.206 LR=  85.9 [ 83.0, 88.9]  maker made a margin
+lead 60                    n=  19864 hit=0.177 p=0.160 ask=0.210 LR=  84.2 [ 81.2, 87.2]  maker made a margin
+lead 90                    n=  19864 hit=0.177 p=0.160 ask=0.210 LR=  84.2 [ 81.2, 87.2]  maker made a margin
+-- size
+size $1,000                n=  19864 hit=0.177 p=0.160 ask=0.199 LR=  89.1 [ 86.1, 92.2]  maker made a margin
+size $10,000               n=  19864 hit=0.177 p=0.160 ask=0.206 LR=  85.9 [ 83.0, 88.9]  maker made a margin
+size $100,000              n=  19864 hit=0.177 p=0.160 ask=0.217 LR=  81.6 [ 78.7, 84.5]  maker made a margin
+-- is/wf {'contracts': 19795, 'lr_wf': 0.8574, 'lr_is': 0.7554, 'gap': 0.102, 'lo': 0.093, 'hi': 0.1103, 'hit_wf': 0.1763, 'p_wf': 0.1592, 'hit_is': 0.1538, 'p_is': 0.1577, 'bias_wf': {'mean': 0.01709819156794152, 'lo': 0.01074870755705197, 'hi': 0.023011469680228158}, 'bias_is': {'mean': -0.0038975721659398974, 'lo': -0.010465076524258526, 'hi': 0.002371915896892397}}
+{'hazard': 'calm', 'lr_wf': 0.794, 'lr_is': 0.705, 'bias_wf': 0.01, 'bias_is': -0.008}
+{'hazard': 'cold', 'lr_wf': 0.611, 'lr_is': 0.552, 'bias_wf': -0.033, 'bias_is': -0.046}
+{'hazard': 'drought', 'lr_wf': 0.879, 'lr_is': 0.767, 'bias_wf': 0.024, 'bias_is': -0.0}
+{'hazard': 'dry', 'lr_wf': 0.873, 'lr_is': 0.758, 'bias_wf': 0.023, 'bias_is': -0.002}
+{'hazard': 'heat', 'lr_wf': 0.875, 'lr_is': 0.766, 'bias_wf': 0.024, 'bias_is': 0.001}
+{'hazard': 'monsoon', 'lr_wf': 1.266, 'lr_is': 1.067, 'bias_wf': 0.084, 'bias_is': 0.045}
+{'hazard': 'rain', 'lr_wf': 0.962, 'lr_is': 0.84, 'bias_wf': 0.026, 'bias_is': 0.003}
+{'hazard': 'snow', 'lr_wf': 0.647, 'lr_is': 0.627, 'bias_wf': -0.013, 'bias_is': -0.017}
+{'hazard': 'swing', 'lr_wf': 0.756, 'lr_is': 0.685, 'bias_wf': -0.001, 'bias_is': -0.016}
+{'hazard': 'wind', 'lr_wf': 0.796, 'lr_is': 0.732, 'bias_wf': 0.006, 'bias_is': -0.007}
+-- trend
+{'hazard': 'calm', 'bias_all': 0.01, 'slope_per_decade': -0.081, 'lo': -0.313, 'hi': 0.209, 'e91': nan, 'e05': nan, 'e15': 0.01}
+{'hazard': 'cold', 'bias_all': -0.034, 'slope_per_decade': -0.164, 'lo': -0.303, 'hi': -0.045, 'e91': nan, 'e05': nan, 'e15': -0.034}
+{'hazard': 'drought', 'bias_all': 0.026, 'slope_per_decade': 0.155, 'lo': -0.255, 'hi': 0.545, 'e91': nan, 'e05': nan, 'e15': 0.026}
+{'hazard': 'dry', 'bias_all': 0.023, 'slope_per_decade': 0.038, 'lo': -0.121, 'hi': 0.166, 'e91': nan, 'e05': nan, 'e15': 0.023}
+{'hazard': 'heat', 'bias_all': 0.024, 'slope_per_decade': 0.153, 'lo': 0.02, 'hi': 0.427, 'e91': nan, 'e05': nan, 'e15': 0.024}
+{'hazard': 'monsoon', 'bias_all': 0.083, 'slope_per_decade': -0.014, 'lo': -0.145, 'hi': 0.124, 'e91': nan, 'e05': nan, 'e15': 0.083}
+{'hazard': 'rain', 'bias_all': 0.026, 'slope_per_decade': -0.054, 'lo': -0.183, 'hi': 0.088, 'e91': nan, 'e05': nan, 'e15': 0.026}
+{'hazard': 'snow', 'bias_all': -0.014, 'slope_per_decade': 0.228, 'lo': 0.007, 'hi': 0.428, 'e91': nan, 'e05': nan, 'e15': -0.014}
+{'hazard': 'swing', 'bias_all': -0.0, 'slope_per_decade': -0.063, 'lo': -0.203, 'hi': 0.026, 'e91': nan, 'e05': nan, 'e15': -0.0}
+{'hazard': 'wind', 'bias_all': 0.007, 'slope_per_decade': -0.068, 'lo': -0.323, 'hi': 0.131, 'e91': nan, 'e05': nan, 'e15': 0.007}
+-- lat
+{'hazard': 'heat', 'band': 'tropics <23.5', 'contracts': 521, 'bias': 0.007, 'bias_recent': 0.007, 'lr': 0.824, 'lr_recent': 0.824}
+{'hazard': 'heat', 'band': 'mid 23.5-45', 'contracts': 1398, 'bias': 0.025, 'bias_recent': 0.025, 'lr': 0.873, 'lr_recent': 0.873}
+{'hazard': 'heat', 'band': 'high >45', 'contracts': 280, 'bias': 0.048, 'bias_recent': 0.048, 'lr': 0.988, 'lr_recent': 0.988}
+{'hazard': 'cold', 'band': 'tropics <23.5', 'contracts': 502, 'bias': -0.049, 'bias_recent': -0.049, 'lr': 0.618, 'lr_recent': 0.618}
+{'hazard': 'cold', 'band': 'mid 23.5-45', 'contracts': 1389, 'bias': -0.031, 'bias_recent': -0.031, 'lr': 0.601, 'lr_recent': 0.601}
+{'hazard': 'cold', 'band': 'high >45', 'contracts': 280, 'bias': -0.019, 'bias_recent': -0.019, 'lr': 0.641, 'lr_recent': 0.641}
+-- stale {'lr': 0.889, 'lo': 0.848, 'hi': 0.927, 'p_gt100': 1.0, 'p_lt100': 0.0, 'n': 19638, 'years': 6, 'hit': 0.19, 'p': 0.166}
+{'hazard': 'calm', 'lr': 0.825, 'bias': 0.018, 'lr_recent': 0.825}
+{'hazard': 'cold', 'lr': 0.59, 'bias': -0.04, 'lr_recent': 0.59}
+{'hazard': 'drought', 'lr': 0.875, 'bias': 0.024, 'lr_recent': 0.875}
+{'hazard': 'dry', 'lr': 0.905, 'bias': 0.031, 'lr_recent': 0.905}
+{'hazard': 'heat', 'lr': 0.917, 'bias': 0.034, 'lr_recent': 0.917}
+{'hazard': 'monsoon', 'lr': 1.338, 'bias': 0.103, 'lr_recent': 1.338}
+{'hazard': 'rain', 'lr': 1.039, 'bias': 0.041, 'lr_recent': 1.039}
+{'hazard': 'snow', 'lr': 0.674, 'bias': -0.008, 'lr_recent': 0.674}
+{'hazard': 'swing', 'lr': 0.798, 'bias': 0.007, 'lr_recent': 0.798}
+{'hazard': 'wind', 'lr': 0.814, 'bias': 0.01, 'lr_recent': 0.814}

@@ -1,0 +1,45 @@
+old demo 1961-2026            287925  18.1  15.9  20.4   88.9 (87.9-89.8; 87-91) maker made a margin cold:70 drought:90 dry:90 heat:90 monsoon:101 rain:93 snow:77
+old demo 2015-2026             45474  18.4  16.0  20.4   89.9 (88.0-91.9; 86-94) maker made a margin cold:62 drought:94 dry:94 heat:103 monsoon:101 rain:86 snow:74
+old demo 2015-2024             41559  18.4  16.0  20.5   89.8 (87.8-92.0; 86-94) maker made a margin cold:62 drought:93 dry:93 heat:102 monsoon:102 rain:86 snow:76
+new demo 1961-2026            289217  18.1  15.9  20.4   88.8 (87.9-89.7; 87-90) maker made a margin cold:70 drought:90 dry:90 heat:90 monsoon:100 rain:93 snow:77
+new demo 2015-2026             46766  18.4  16.0  20.5   89.7 (87.8-91.6; 86-94) maker made a margin cold:63 drought:95 dry:93 heat:103 monsoon:99 rain:86 snow:76
+new demo 2015-2024             41595  18.4  16.0  20.5   89.9 (87.8-92.1; 86-94) maker made a margin cold:63 drought:94 dry:93 heat:102 monsoon:102 rain:86 snow:76
+old patch 1961-2026           291421  16.0  15.5  19.3   82.7 (81.7-83.7; 81-85) maker made a margin cold:60 drought:86 dry:85 heat:79 monsoon:94 rain:90 snow:80
+old patch 2015-2026            46055  16.3  15.5  19.3   84.6 (82.2-86.7; 81-89) maker made a margin cold:54 drought:90 dry:90 heat:92 monsoon:95 rain:84 snow:79
+old patch 2015-2024            42104  16.3  15.6  19.3   84.5 (82.0-86.9; 80-89) maker made a margin cold:54 drought:90 dry:89 heat:91 monsoon:96 rain:84 snow:79
+new patch 1961-2026           292725  15.9  15.5  19.3   82.7 (81.7-83.6; 81-85) maker made a margin cold:60 drought:86 dry:85 heat:79 monsoon:94 rain:90 snow:80
+new patch 2015-2026            47359  16.3  15.6  19.3   84.4 (82.2-86.4; 81-89) maker made a margin cold:54 drought:91 dry:89 heat:92 monsoon:94 rain:84 snow:79
+new patch 2015-2024            42140  16.4  15.6  19.3   84.5 (82.0-86.9; 80-89) maker made a margin cold:54 drought:90 dry:89 heat:91 monsoon:96 rain:84 snow:79
+old demo                         25-26    3915  18.5  15.9  20.4   91.0 m 79-102 q 78-103 cold:60/739 drought:106/547 dry:106/634 heat:107/724 monsoon:85/537 rain:86/703 snow:51/31
+new demo                         25-26    5171  18.1  16.0  20.4   88.5 m 79-98 q 80-98 cold:63/954 drought:106/740 dry:97/837 heat:106/940 monsoon:74/721 rain:86/910 snow:75/69
+old patch                        25-26    3951  16.2  15.2  18.9   85.8 m 72-100 q 71-101 cold:57/742 drought:94/549 dry:105/641 heat:96/731 monsoon:81/544 rain:83/712 snow:70/32
+new patch                        25-26    5219  15.9  15.3  19.1   83.3 m 72-95 q 72-95 cold:58/959 drought:97/745 dry:94/845 heat:95/949 monsoon:70/728 rain:85/921 snow:78/72
+new demo, rows absent from old   25-26    1256  16.8  16.3  20.6   81.4 m 63-101 q 62-104 cold:74/215 drought:106/193 dry:72/203 heat:101/216 monsoon:40/184 rain:85/207 snow:94/38
+{'both': 279960, 'only_old': 0, 'only_new': 0, 'chance_differs': 0, 'hit_differs': 0} old recent rows missing from new 0
+    label  contracts  cities    hit  chance     lr
+0    2015       4173      56  0.193   0.159  0.950
+1    2016       4047      56  0.175   0.158  0.870
+2    2017       4056      56  0.179   0.157  0.888
+3    2018       4153      55  0.187   0.159  0.920
+4    2019       4277      57  0.174   0.161  0.849
+5    2020       4320      56  0.175   0.160  0.857
+6    2021       4067      55  0.191   0.162  0.928
+7    2022       4167      56  0.182   0.162  0.882
+8    2023       4249      55  0.197   0.165  0.946
+9    2024       4050      54  0.184   0.162  0.895
+10   2025       2713      52  0.191   0.161  0.926
+11   2026       1202      17  0.173   0.154  0.873
+    label  contracts  cities    hit  chance     lr
+0    2015       4173      56  0.193   0.159  0.950
+1    2016       4047      56  0.175   0.158  0.870
+2    2017       4056      56  0.179   0.157  0.888
+3    2018       4153      55  0.187   0.159  0.920
+4    2019       4277      57  0.174   0.161  0.849
+5    2020       4320      56  0.175   0.160  0.857
+6    2021       4067      55  0.191   0.162  0.928
+7    2022       4167      56  0.182   0.162  0.882
+8    2023       4249      55  0.197   0.165  0.946
+9    2024       4086      54  0.186   0.162  0.899
+10   2025       3401      53  0.183   0.162  0.887
+11   2026       1770      22  0.177   0.157  0.882
+PEAK-RSS-MB 381 limit 12000 rc 0

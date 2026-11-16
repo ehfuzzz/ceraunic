@@ -1,0 +1,26 @@
+ACCOUNTING-OK
+PEAK-RSS-MB 3 limit 1000 rc 0
+DM-DELETE-THE-FUTURE-OK rows 2707
+PEAK-RSS-MB 154 limit 1000 rc 0
+PROVISIONAL until EP33. Simulation only: no real maker, buyer, fill or trade.
+CHECKS-OK E demo: leave-one-out, scored-hit shuffle, inside buyer
+SHUFFLED-OK E demo {'E3': (15236, -0.03), 'E5h': (12637, -0.52), 'E9b': (13549, -0.17), 'E6': (16252, -0.18), 'E7': (15751, -0.06), 'Zrec': (9718, 0.17)}
+07:30:22Z block E demo
+07:31:32Z done E demo 70 s
+CHECKS-OK POWER demo: leave-one-out, scored-hit shuffle, inside buyer
+SHUFFLED-OK POWER demo {'E3': (11368, -0.14), 'E5h': (11135, -0.29), 'E9b': (13554, -0.2), 'E6': (12406, -0.09), 'E7': (14335, -0.13), 'Zrec': (8147, -0.1)}
+07:31:39Z block POWER demo
+07:32:58Z done POWER demo 79 s
+07:32:59Z block POWER demo M2 in defence
+07:34:09Z done POWER demo M2 in defence 69 s
+CHECKS-OK E patch: leave-one-out, scored-hit shuffle, inside buyer
+SHUFFLED-OK E patch {'E3': (8170, -0.05), 'E5h': (15330, -0.03), 'E9b': (12525, -0.12), 'E6': (19151, 0.1), 'E7': (12287, 0.19), 'Zrec': (10928, -0.2)}
+07:34:17Z block E patch
+07:35:25Z done E patch 68 s
+CHECKS-OK POWER patch: leave-one-out, scored-hit shuffle, inside buyer
+SHUFFLED-OK POWER patch {'E3': (6388, -0.3), 'E5h': (11578, -0.21), 'E9b': (14097, -0.19), 'E6': (13187, -0.21), 'E7': (12199, -0.2), 'Zrec': (9757, -0.09)}
+07:35:32Z block POWER patch
+07:36:32Z done POWER patch 59 s
+DM-DONE dm_current
+PEAK-RSS-MB 609 limit 1000 rc 0
+DM-TABLE-DONE

@@ -1,6 +1,7 @@
 CME WEATHER PREMIUM REDO - PRE-REGISTRATION
 Written 2026-10-24 17:55 ET, before any redo number was computed.
-Honesty note: this is NOT blind. The section-8 numbers (CME-KALSHI-WEATHER-FACTS.md) and both reviews were read first. What is fixed here, before running, is every definition below.
+Honesty note: this is NOT blind. The section-8 numbers (CME-KALSHI-WEATHER-FACTS.md) and both reviews
+(FABLE-U6, ASTRA-U6) were read first. What is fixed here, before running, is every definition below.
 The original pre-registration is CME-KALSHI-WEATHER-FACTS.md section 7(b); changes to it are listed under DEVIATIONS.
 
 QUESTION (owner): does the CME settle reflect how the weather turns out, or the participants' need to hedge?

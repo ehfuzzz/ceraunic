@@ -1,0 +1,7 @@
+[Unit]
+Description=Ceraunic testnet backup
+After=ceraunic-testnet.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/ceraunic/current/deploy/ops/ceraunic-ops.sh backup

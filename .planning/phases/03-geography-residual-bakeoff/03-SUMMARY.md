@@ -1,6 +1,6 @@
 # Phase 3 summary: geography basis (EVAL-02) and residual bake-off (EVAL-03)
 
-Worker: worker, 2026-09-30. PREREG frozen verbatim 15:40:52Z; data-quality check 16:03:13Z, before any HE; final run 16:14Z. `uv run python scripts/eval03.py --all` takes about 15 s, and two runs give identical results.json apart from `written_utc`.
+Worker: opus55-high, 2026-09-30. PREREG frozen verbatim 15:40:52Z; data-quality check 16:03:13Z, before any HE; final run 16:14Z. `uv run python scripts/eval03.py --all` takes about 15 s, and two runs give identical results.json apart from `written_utc`.
 
 **Updated 2026-10-02** after the PRISM re-pull that resolved deviation 1 (re-run 08:27:30Z). The tables below carry the new numbers; the 2026-09-30 values and every change are in `03-REPULL-SUMMARY.md`.
 

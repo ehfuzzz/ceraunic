@@ -1,6 +1,6 @@
 # Phase 4 rain extension: weekly rain two-leg book
 
-worker, 2026-09-30. PREREG-rain frozen 18:45:48Z before any number; final run 2026-09-30T18:57:45Z (`uv run python scripts/eval04_rain.py`, ~26 s; two runs byte-identical apart from `written_utc`/`runtime_s`). Outputs: reports/eval-04-05/{PREREG-rain.md, rain_book.json, rain_book.md}; cache data/cache/eval04_rain/. No Phase 4 or junior output touched.
+opus55-medium worker, 2026-09-30. PREREG-rain frozen 18:45:48Z before any number; final run 2026-09-30T18:57:45Z (`uv run python scripts/eval04_rain.py`, ~26 s; two runs byte-identical apart from `written_utc`/`runtime_s`). Outputs: reports/eval-04-05/{PREREG-rain.md, rain_book.json, rain_book.md}; cache data/cache/eval04_rain/. No Phase 4 or junior output touched.
 
 ## Verdicts vs PREREG-rain (keys in rain_book.json)
 | ID | Result | Verdict |

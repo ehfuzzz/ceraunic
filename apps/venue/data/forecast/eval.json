@@ -1,0 +1,2092 @@
+{
+ "note": "SIMULATED. No real maker, buyer or trade. Out-of-sample scores of the forecast method (src/forecast.js); see tools/eval-forecast.mjs for the rules.",
+ "method": "F-1.0",
+ "period": {
+  "firstSaleDate": "2025-01-01",
+  "lastWindowEnd": "2026-10-31",
+  "months": 22
+ },
+ "places": 20,
+ "money": {
+  "line": "near a 15% past-weather chance",
+  "side": "yes",
+  "sizeDollars": 100,
+  "fee": 0.01,
+  "tier": "B"
+ },
+ "intervals": "95%, resampling 22 calendar months, 1000 draws",
+ "cells": [
+  {
+   "reading": "HEAT",
+   "lead": 1,
+   "counts": {
+    "nServed": 58299,
+    "nNBE": 58299,
+    "nMEX": 58299,
+    "nNotServed": 0,
+    "r1Offered": 19345,
+    "r1Taken": 6034,
+    "r2Offered": 19345,
+    "r2Taken": 8641
+   },
+   "brierPast": {
+    "value": 0.16054,
+    "interval": [
+     0.14433,
+     0.17937
+    ]
+   },
+   "brierServed": {
+    "value": 0.10355,
+    "interval": [
+     0.09323,
+     0.11366
+    ]
+   },
+   "brierNBE": {
+    "value": 0.10355,
+    "interval": [
+     0.09323,
+     0.11366
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.16054,
+    "interval": [
+     0.14433,
+     0.17937
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10678,
+    "interval": [
+     0.09629,
+     0.11684
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.16054,
+    "interval": [
+     0.14433,
+     0.17937
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.29946,
+    "interval": [
+     2.00996,
+     2.63743
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.17578,
+    "interval": [
+     0.10282,
+     0.25967
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.05699,
+    "interval": [
+     -0.07182,
+     -0.04534
+    ]
+   }
+  },
+  {
+   "reading": "HEAT",
+   "lead": 2,
+   "counts": {
+    "nServed": 58240,
+    "nNBE": 58240,
+    "nMEX": 58240,
+    "nNotServed": 0,
+    "r1Offered": 19325,
+    "r1Taken": 6037,
+    "r2Offered": 19325,
+    "r2Taken": 8480
+   },
+   "brierPast": {
+    "value": 0.16055,
+    "interval": [
+     0.14429,
+     0.17937
+    ]
+   },
+   "brierServed": {
+    "value": 0.10623,
+    "interval": [
+     0.09597,
+     0.11645
+    ]
+   },
+   "brierNBE": {
+    "value": 0.10623,
+    "interval": [
+     0.09597,
+     0.11645
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.16055,
+    "interval": [
+     0.14429,
+     0.17937
+    ]
+   },
+   "brierMEX": {
+    "value": 0.1118,
+    "interval": [
+     0.10074,
+     0.12243
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.16055,
+    "interval": [
+     0.14429,
+     0.17937
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.26153,
+    "interval": [
+     1.97352,
+     2.6005
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.21055,
+    "interval": [
+     0.14322,
+     0.28827
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.05432,
+    "interval": [
+     -0.06931,
+     -0.0425
+    ]
+   }
+  },
+  {
+   "reading": "HEAT",
+   "lead": 3,
+   "counts": {
+    "nServed": 58181,
+    "nNBE": 58181,
+    "nMEX": 58181,
+    "nNotServed": 0,
+    "r1Offered": 19305,
+    "r1Taken": 5930,
+    "r2Offered": 19305,
+    "r2Taken": 8398
+   },
+   "brierPast": {
+    "value": 0.16058,
+    "interval": [
+     0.14436,
+     0.17937
+    ]
+   },
+   "brierServed": {
+    "value": 0.111,
+    "interval": [
+     0.10069,
+     0.12119
+    ]
+   },
+   "brierNBE": {
+    "value": 0.111,
+    "interval": [
+     0.10069,
+     0.12119
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.16058,
+    "interval": [
+     0.14436,
+     0.17937
+    ]
+   },
+   "brierMEX": {
+    "value": 0.11615,
+    "interval": [
+     0.10535,
+     0.12646
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.16058,
+    "interval": [
+     0.14436,
+     0.17937
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.19937,
+    "interval": [
+     1.91385,
+     2.54486
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.25377,
+    "interval": [
+     0.17586,
+     0.34644
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.04958,
+    "interval": [
+     -0.06392,
+     -0.03819
+    ]
+   }
+  },
+  {
+   "reading": "HEAT",
+   "lead": 5,
+   "counts": {
+    "nServed": 57947,
+    "nNBE": 57947,
+    "nMEX": 57947,
+    "nNotServed": 0,
+    "r1Offered": 19228,
+    "r1Taken": 5824,
+    "r2Offered": 19228,
+    "r2Taken": 7827
+   },
+   "brierPast": {
+    "value": 0.16081,
+    "interval": [
+     0.14474,
+     0.17937
+    ]
+   },
+   "brierServed": {
+    "value": 0.12495,
+    "interval": [
+     0.11426,
+     0.135
+    ]
+   },
+   "brierNBE": {
+    "value": 0.12495,
+    "interval": [
+     0.11426,
+     0.135
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.16081,
+    "interval": [
+     0.14474,
+     0.17937
+    ]
+   },
+   "brierMEX": {
+    "value": 0.13335,
+    "interval": [
+     0.12162,
+     0.14462
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.16081,
+    "interval": [
+     0.14474,
+     0.17937
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.99592,
+    "interval": [
+     1.70832,
+     2.35655
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.39571,
+    "interval": [
+     0.31671,
+     0.48158
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.03586,
+    "interval": [
+     -0.04931,
+     -0.02574
+    ]
+   }
+  },
+  {
+   "reading": "HEAT",
+   "lead": 7,
+   "counts": {
+    "nServed": 57771,
+    "nNBE": 57771,
+    "nMEX": 0,
+    "nNotServed": 0,
+    "r1Offered": 19169,
+    "r1Taken": 5718,
+    "r2Offered": 19169,
+    "r2Taken": 7368
+   },
+   "brierPast": {
+    "value": 0.16103,
+    "interval": [
+     0.14522,
+     0.17946
+    ]
+   },
+   "brierServed": {
+    "value": 0.14086,
+    "interval": [
+     0.12914,
+     0.15129
+    ]
+   },
+   "brierNBE": {
+    "value": 0.14086,
+    "interval": [
+     0.12914,
+     0.15129
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.16103,
+    "interval": [
+     0.14522,
+     0.17946
+    ]
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": 1.72514,
+    "interval": [
+     1.44079,
+     2.10823
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.5803,
+    "interval": [
+     0.48711,
+     0.69627
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.02017,
+    "interval": [
+     -0.03293,
+     -0.0104
+    ]
+   }
+  },
+  {
+   "reading": "HEAT",
+   "lead": 10,
+   "counts": {
+    "nServed": 0,
+    "nNBE": 0,
+    "nMEX": 0,
+    "nNotServed": 57535,
+    "r1Offered": 0,
+    "r1Taken": 0,
+    "r2Offered": 0,
+    "r2Taken": 0
+   },
+   "brierPast": {
+    "value": null,
+    "interval": null
+   },
+   "brierServed": {
+    "value": null,
+    "interval": null
+   },
+   "brierNBE": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnNBERows": {
+    "value": null,
+    "interval": null
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio2": {
+    "value": null,
+    "interval": null
+   },
+   "servedMinusPast": {
+    "value": null,
+    "interval": null
+   }
+  },
+  {
+   "reading": "HEAT",
+   "lead": "ALL",
+   "counts": {
+    "nServed": 290438,
+    "nNBE": 290438,
+    "nMEX": 232667,
+    "nNotServed": 57535,
+    "r1Offered": 96372,
+    "r1Taken": 29543,
+    "r2Offered": 96372,
+    "r2Taken": 40714
+   },
+   "brierPast": {
+    "value": 0.1607,
+    "interval": [
+     0.14453,
+     0.17937
+    ]
+   },
+   "brierServed": {
+    "value": 0.11727,
+    "interval": [
+     0.10671,
+     0.12738
+    ]
+   },
+   "brierNBE": {
+    "value": 0.11727,
+    "interval": [
+     0.10671,
+     0.12738
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.1607,
+    "interval": [
+     0.14453,
+     0.17937
+    ]
+   },
+   "brierMEX": {
+    "value": 0.117,
+    "interval": [
+     0.10613,
+     0.12749
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.16062,
+    "interval": [
+     0.14445,
+     0.17937
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.09991,
+    "interval": [
+     1.81211,
+     2.46035
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.32425,
+    "interval": [
+     0.25734,
+     0.40893
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.04343,
+    "interval": [
+     -0.05745,
+     -0.0327
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": 1,
+   "counts": {
+    "nServed": 57974,
+    "nNBE": 57974,
+    "nMEX": 57974,
+    "nNotServed": 0,
+    "r1Offered": 19115,
+    "r1Taken": 2900,
+    "r2Offered": 19114,
+    "r2Taken": 11454
+   },
+   "brierPast": {
+    "value": 0.11433,
+    "interval": [
+     0.10187,
+     0.1268
+    ]
+   },
+   "brierServed": {
+    "value": 0.07728,
+    "interval": [
+     0.06986,
+     0.08543
+    ]
+   },
+   "brierNBE": {
+    "value": 0.07728,
+    "interval": [
+     0.06986,
+     0.08543
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11433,
+    "interval": [
+     0.10187,
+     0.1268
+    ]
+   },
+   "brierMEX": {
+    "value": 0.08034,
+    "interval": [
+     0.07219,
+     0.08898
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11433,
+    "interval": [
+     0.10187,
+     0.1268
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.76036,
+    "interval": [
+     1.25305,
+     2.20086
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.12229,
+    "interval": [
+     0.08059,
+     0.1748
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.03706,
+    "interval": [
+     -0.04627,
+     -0.02928
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": 2,
+   "counts": {
+    "nServed": 57914,
+    "nNBE": 57914,
+    "nMEX": 57914,
+    "nNotServed": 0,
+    "r1Offered": 19095,
+    "r1Taken": 2911,
+    "r2Offered": 19094,
+    "r2Taken": 11370
+   },
+   "brierPast": {
+    "value": 0.11436,
+    "interval": [
+     0.10188,
+     0.12694
+    ]
+   },
+   "brierServed": {
+    "value": 0.0786,
+    "interval": [
+     0.07109,
+     0.08679
+    ]
+   },
+   "brierNBE": {
+    "value": 0.0786,
+    "interval": [
+     0.07109,
+     0.08679
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11436,
+    "interval": [
+     0.10188,
+     0.12694
+    ]
+   },
+   "brierMEX": {
+    "value": 0.08164,
+    "interval": [
+     0.07332,
+     0.09051
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11436,
+    "interval": [
+     0.10188,
+     0.12694
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.72822,
+    "interval": [
+     1.23043,
+     2.1786
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.14707,
+    "interval": [
+     0.098,
+     0.20478
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.03576,
+    "interval": [
+     -0.04476,
+     -0.02806
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": 3,
+   "counts": {
+    "nServed": 57854,
+    "nNBE": 57854,
+    "nMEX": 57854,
+    "nNotServed": 0,
+    "r1Offered": 19075,
+    "r1Taken": 2902,
+    "r2Offered": 19074,
+    "r2Taken": 11251
+   },
+   "brierPast": {
+    "value": 0.11439,
+    "interval": [
+     0.10189,
+     0.12702
+    ]
+   },
+   "brierServed": {
+    "value": 0.08039,
+    "interval": [
+     0.07276,
+     0.0886
+    ]
+   },
+   "brierNBE": {
+    "value": 0.08039,
+    "interval": [
+     0.07276,
+     0.0886
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11439,
+    "interval": [
+     0.10189,
+     0.12702
+    ]
+   },
+   "brierMEX": {
+    "value": 0.08446,
+    "interval": [
+     0.07616,
+     0.09352
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11439,
+    "interval": [
+     0.10189,
+     0.12702
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.67747,
+    "interval": [
+     1.17982,
+     2.10933
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.15204,
+    "interval": [
+     0.10174,
+     0.21182
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.034,
+    "interval": [
+     -0.04307,
+     -0.02628
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": 5,
+   "counts": {
+    "nServed": 57615,
+    "nNBE": 57615,
+    "nMEX": 57615,
+    "nNotServed": 0,
+    "r1Offered": 18995,
+    "r1Taken": 2713,
+    "r2Offered": 18994,
+    "r2Taken": 11105
+   },
+   "brierPast": {
+    "value": 0.11436,
+    "interval": [
+     0.10186,
+     0.12708
+    ]
+   },
+   "brierServed": {
+    "value": 0.08831,
+    "interval": [
+     0.08034,
+     0.09672
+    ]
+   },
+   "brierNBE": {
+    "value": 0.08831,
+    "interval": [
+     0.08034,
+     0.09672
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11436,
+    "interval": [
+     0.10186,
+     0.12708
+    ]
+   },
+   "brierMEX": {
+    "value": 0.09398,
+    "interval": [
+     0.08438,
+     0.10381
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11436,
+    "interval": [
+     0.10186,
+     0.12708
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.52329,
+    "interval": [
+     1.01302,
+     1.97579
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.25881,
+    "interval": [
+     0.19036,
+     0.33582
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.02605,
+    "interval": [
+     -0.03393,
+     -0.01941
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": 7,
+   "counts": {
+    "nServed": 57435,
+    "nNBE": 54636,
+    "nMEX": 57435,
+    "nNotServed": 0,
+    "r1Offered": 18935,
+    "r1Taken": 2505,
+    "r2Offered": 18935,
+    "r2Taken": 11030
+   },
+   "brierPast": {
+    "value": 0.11413,
+    "interval": [
+     0.10186,
+     0.12642
+    ]
+   },
+   "brierServed": {
+    "value": 0.09826,
+    "interval": [
+     0.0892,
+     0.10731
+    ]
+   },
+   "brierNBE": {
+    "value": 0.09831,
+    "interval": [
+     0.08865,
+     0.10811
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11499,
+    "interval": [
+     0.10216,
+     0.12755
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10711,
+    "interval": [
+     0.09617,
+     0.11832
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11413,
+    "interval": [
+     0.10186,
+     0.12642
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.29931,
+    "interval": [
+     0.8438,
+     1.73509
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.36989,
+    "interval": [
+     0.28126,
+     0.46089
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.01586,
+    "interval": [
+     -0.02216,
+     -0.01064
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": 10,
+   "counts": {
+    "nServed": 57195,
+    "nNBE": 57195,
+    "nMEX": 0,
+    "nNotServed": 0,
+    "r1Offered": 18855,
+    "r1Taken": 2532,
+    "r2Offered": 18855,
+    "r2Taken": 10212
+   },
+   "brierPast": {
+    "value": 0.11378,
+    "interval": [
+     0.10186,
+     0.1255
+    ]
+   },
+   "brierServed": {
+    "value": 0.11079,
+    "interval": [
+     0.10077,
+     0.12074
+    ]
+   },
+   "brierNBE": {
+    "value": 0.11079,
+    "interval": [
+     0.10077,
+     0.12074
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11378,
+    "interval": [
+     0.10186,
+     0.1255
+    ]
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": 0.9683,
+    "interval": [
+     0.62467,
+     1.32856
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.51572,
+    "interval": [
+     0.37242,
+     0.65968
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.00299,
+    "interval": [
+     -0.00784,
+     0.00085
+    ]
+   }
+  },
+  {
+   "reading": "COLD",
+   "lead": "ALL",
+   "counts": {
+    "nServed": 345987,
+    "nNBE": 343188,
+    "nMEX": 288792,
+    "nNotServed": 0,
+    "r1Offered": 114070,
+    "r1Taken": 16463,
+    "r2Offered": 114066,
+    "r2Taken": 66422
+   },
+   "brierPast": {
+    "value": 0.11423,
+    "interval": [
+     0.10186,
+     0.12662
+    ]
+   },
+   "brierServed": {
+    "value": 0.08888,
+    "interval": [
+     0.08102,
+     0.09725
+    ]
+   },
+   "brierNBE": {
+    "value": 0.08881,
+    "interval": [
+     0.08074,
+     0.09725
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11436,
+    "interval": [
+     0.10187,
+     0.12682
+    ]
+   },
+   "brierMEX": {
+    "value": 0.08947,
+    "interval": [
+     0.08035,
+     0.09853
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11431,
+    "interval": [
+     0.10186,
+     0.1269
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.50676,
+    "interval": [
+     1.04143,
+     1.93898
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.26453,
+    "interval": [
+     0.19227,
+     0.34295
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.02535,
+    "interval": [
+     -0.03292,
+     -0.01897
+    ]
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": 1,
+   "counts": {
+    "nServed": 52066,
+    "nNBE": 52066,
+    "nMEX": 52066,
+    "nNotServed": 0,
+    "r1Offered": 18044,
+    "r1Taken": 1880,
+    "r2Offered": 18029,
+    "r2Taken": 3668
+   },
+   "brierPast": {
+    "value": 0.11982,
+    "interval": [
+     0.11332,
+     0.12685
+    ]
+   },
+   "brierServed": {
+    "value": 0.09637,
+    "interval": [
+     0.0891,
+     0.10336
+    ]
+   },
+   "brierNBE": {
+    "value": 0.09637,
+    "interval": [
+     0.0891,
+     0.10336
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11982,
+    "interval": [
+     0.11332,
+     0.12685
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10108,
+    "interval": [
+     0.09417,
+     0.1079
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11982,
+    "interval": [
+     0.11332,
+     0.12685
+    ]
+   },
+   "lossRatio1": {
+    "value": 3.11163,
+    "interval": [
+     2.95568,
+     3.29307
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.24513,
+    "interval": [
+     0.17073,
+     0.32619
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.02345,
+    "interval": [
+     -0.02646,
+     -0.02074
+    ]
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": 2,
+   "counts": {
+    "nServed": 52013,
+    "nNBE": 52013,
+    "nMEX": 52013,
+    "nNotServed": 0,
+    "r1Offered": 18024,
+    "r1Taken": 1831,
+    "r2Offered": 18012,
+    "r2Taken": 3542
+   },
+   "brierPast": {
+    "value": 0.11988,
+    "interval": [
+     0.11338,
+     0.12685
+    ]
+   },
+   "brierServed": {
+    "value": 0.09938,
+    "interval": [
+     0.09188,
+     0.10674
+    ]
+   },
+   "brierNBE": {
+    "value": 0.09938,
+    "interval": [
+     0.09188,
+     0.10674
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11988,
+    "interval": [
+     0.11338,
+     0.12685
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10432,
+    "interval": [
+     0.09681,
+     0.11166
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11988,
+    "interval": [
+     0.11338,
+     0.12685
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.94386,
+    "interval": [
+     2.74204,
+     3.14728
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.3427,
+    "interval": [
+     0.22857,
+     0.45417
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.0205,
+    "interval": [
+     -0.02359,
+     -0.01781
+    ]
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": 3,
+   "counts": {
+    "nServed": 51960,
+    "nNBE": 51960,
+    "nMEX": 51960,
+    "nNotServed": 0,
+    "r1Offered": 18004,
+    "r1Taken": 1781,
+    "r2Offered": 17988,
+    "r2Taken": 3230
+   },
+   "brierPast": {
+    "value": 0.11994,
+    "interval": [
+     0.11346,
+     0.12685
+    ]
+   },
+   "brierServed": {
+    "value": 0.10276,
+    "interval": [
+     0.09529,
+     0.11026
+    ]
+   },
+   "brierNBE": {
+    "value": 0.10276,
+    "interval": [
+     0.09529,
+     0.11026
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11994,
+    "interval": [
+     0.11346,
+     0.12685
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10844,
+    "interval": [
+     0.10134,
+     0.1155
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11994,
+    "interval": [
+     0.11346,
+     0.12685
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.67969,
+    "interval": [
+     2.46835,
+     2.89981
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.4549,
+    "interval": [
+     0.30783,
+     0.61115
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.01718,
+    "interval": [
+     -0.02007,
+     -0.01439
+    ]
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": 5,
+   "counts": {
+    "nServed": 51734,
+    "nNBE": 51734,
+    "nMEX": 0,
+    "nNotServed": 0,
+    "r1Offered": 17924,
+    "r1Taken": 1830,
+    "r2Offered": 17917,
+    "r2Taken": 2829
+   },
+   "brierPast": {
+    "value": 0.12008,
+    "interval": [
+     0.11359,
+     0.12685
+    ]
+   },
+   "brierServed": {
+    "value": 0.11064,
+    "interval": [
+     0.10307,
+     0.11827
+    ]
+   },
+   "brierNBE": {
+    "value": 0.11064,
+    "interval": [
+     0.10307,
+     0.11827
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.12008,
+    "interval": [
+     0.11359,
+     0.12685
+    ]
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": 2.0056,
+    "interval": [
+     1.76948,
+     2.26588
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.63423,
+    "interval": [
+     0.46116,
+     0.81954
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.00944,
+    "interval": [
+     -0.01222,
+     -0.00704
+    ]
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": 7,
+   "counts": {
+    "nServed": 51568,
+    "nNBE": 51568,
+    "nMEX": 0,
+    "nNotServed": 0,
+    "r1Offered": 17864,
+    "r1Taken": 1727,
+    "r2Offered": 17863,
+    "r2Taken": 2623
+   },
+   "brierPast": {
+    "value": 0.12012,
+    "interval": [
+     0.11359,
+     0.1269
+    ]
+   },
+   "brierServed": {
+    "value": 0.11675,
+    "interval": [
+     0.10978,
+     0.12387
+    ]
+   },
+   "brierNBE": {
+    "value": 0.11675,
+    "interval": [
+     0.10978,
+     0.12387
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.12012,
+    "interval": [
+     0.11359,
+     0.1269
+    ]
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": 1.47361,
+    "interval": [
+     1.28636,
+     1.68637
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.74159,
+    "interval": [
+     0.55258,
+     0.95264
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.00336,
+    "interval": [
+     -0.00557,
+     -0.00146
+    ]
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": 10,
+   "counts": {
+    "nServed": 0,
+    "nNBE": 0,
+    "nMEX": 0,
+    "nNotServed": 51349,
+    "r1Offered": 0,
+    "r1Taken": 0,
+    "r2Offered": 0,
+    "r2Taken": 0
+   },
+   "brierPast": {
+    "value": null,
+    "interval": null
+   },
+   "brierServed": {
+    "value": null,
+    "interval": null
+   },
+   "brierNBE": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnNBERows": {
+    "value": null,
+    "interval": null
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio2": {
+    "value": null,
+    "interval": null
+   },
+   "servedMinusPast": {
+    "value": null,
+    "interval": null
+   }
+  },
+  {
+   "reading": "RAIN",
+   "lead": "ALL",
+   "counts": {
+    "nServed": 259341,
+    "nNBE": 259341,
+    "nMEX": 156039,
+    "nNotServed": 51349,
+    "r1Offered": 89860,
+    "r1Taken": 9049,
+    "r2Offered": 89809,
+    "r2Taken": 15892
+   },
+   "brierPast": {
+    "value": 0.11997,
+    "interval": [
+     0.11346,
+     0.12685
+    ]
+   },
+   "brierServed": {
+    "value": 0.10515,
+    "interval": [
+     0.09781,
+     0.11233
+    ]
+   },
+   "brierNBE": {
+    "value": 0.10515,
+    "interval": [
+     0.09781,
+     0.11233
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11997,
+    "interval": [
+     0.11346,
+     0.12685
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10461,
+    "interval": [
+     0.09755,
+     0.11176
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11988,
+    "interval": [
+     0.11338,
+     0.12685
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.45406,
+    "interval": [
+     2.2792,
+     2.65176
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.46769,
+    "interval": [
+     0.33632,
+     0.6065
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.01481,
+    "interval": [
+     -0.0173,
+     -0.01257
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": 1,
+   "counts": {
+    "nServed": 168339,
+    "nNBE": 168339,
+    "nMEX": 168339,
+    "nNotServed": 0,
+    "r1Offered": 56504,
+    "r1Taken": 10814,
+    "r2Offered": 56488,
+    "r2Taken": 23763
+   },
+   "brierPast": {
+    "value": 0.13203,
+    "interval": [
+     0.12589,
+     0.1389
+    ]
+   },
+   "brierServed": {
+    "value": 0.09228,
+    "interval": [
+     0.08656,
+     0.0979
+    ]
+   },
+   "brierNBE": {
+    "value": 0.09228,
+    "interval": [
+     0.08656,
+     0.0979
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.13203,
+    "interval": [
+     0.12589,
+     0.1389
+    ]
+   },
+   "brierMEX": {
+    "value": 0.09591,
+    "interval": [
+     0.09039,
+     0.10124
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.13203,
+    "interval": [
+     0.12589,
+     0.1389
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.2919,
+    "interval": [
+     2.0506,
+     2.57548
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.16324,
+    "interval": [
+     0.1276,
+     0.20336
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.03975,
+    "interval": [
+     -0.04731,
+     -0.03322
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": 2,
+   "counts": {
+    "nServed": 168167,
+    "nNBE": 168167,
+    "nMEX": 168167,
+    "nNotServed": 0,
+    "r1Offered": 56444,
+    "r1Taken": 10779,
+    "r2Offered": 56431,
+    "r2Taken": 23392
+   },
+   "brierPast": {
+    "value": 0.13206,
+    "interval": [
+     0.12597,
+     0.1389
+    ]
+   },
+   "brierServed": {
+    "value": 0.0946,
+    "interval": [
+     0.0889,
+     0.10022
+    ]
+   },
+   "brierNBE": {
+    "value": 0.0946,
+    "interval": [
+     0.0889,
+     0.10022
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.13206,
+    "interval": [
+     0.12597,
+     0.1389
+    ]
+   },
+   "brierMEX": {
+    "value": 0.0991,
+    "interval": [
+     0.09344,
+     0.10451
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.13206,
+    "interval": [
+     0.12597,
+     0.1389
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.22922,
+    "interval": [
+     1.97949,
+     2.51479
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.20363,
+    "interval": [
+     0.16411,
+     0.24439
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.03747,
+    "interval": [
+     -0.04511,
+     -0.03103
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": 3,
+   "counts": {
+    "nServed": 167995,
+    "nNBE": 167995,
+    "nMEX": 167995,
+    "nNotServed": 0,
+    "r1Offered": 56384,
+    "r1Taken": 10613,
+    "r2Offered": 56367,
+    "r2Taken": 22879
+   },
+   "brierPast": {
+    "value": 0.1321,
+    "interval": [
+     0.12601,
+     0.13894
+    ]
+   },
+   "brierServed": {
+    "value": 0.09791,
+    "interval": [
+     0.09226,
+     0.10374
+    ]
+   },
+   "brierNBE": {
+    "value": 0.09791,
+    "interval": [
+     0.09226,
+     0.10374
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.1321,
+    "interval": [
+     0.12601,
+     0.13894
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10285,
+    "interval": [
+     0.09749,
+     0.10806
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.1321,
+    "interval": [
+     0.12601,
+     0.13894
+    ]
+   },
+   "lossRatio1": {
+    "value": 2.13403,
+    "interval": [
+     1.88996,
+     2.42579
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.23843,
+    "interval": [
+     0.18797,
+     0.2926
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.03419,
+    "interval": [
+     -0.04163,
+     -0.02807
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": 5,
+   "counts": {
+    "nServed": 167296,
+    "nNBE": 167296,
+    "nMEX": 115562,
+    "nNotServed": 0,
+    "r1Offered": 56147,
+    "r1Taken": 10367,
+    "r2Offered": 56139,
+    "r2Taken": 21761
+   },
+   "brierPast": {
+    "value": 0.13222,
+    "interval": [
+     0.12621,
+     0.13927
+    ]
+   },
+   "brierServed": {
+    "value": 0.10791,
+    "interval": [
+     0.10256,
+     0.11317
+    ]
+   },
+   "brierNBE": {
+    "value": 0.10791,
+    "interval": [
+     0.10256,
+     0.11317
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.13222,
+    "interval": [
+     0.12621,
+     0.13927
+    ]
+   },
+   "brierMEX": {
+    "value": 0.11372,
+    "interval": [
+     0.1072,
+     0.11973
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.13765,
+    "interval": [
+     0.12799,
+     0.1483
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.87264,
+    "interval": [
+     1.62115,
+     2.17767
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.3659,
+    "interval": [
+     0.31401,
+     0.42475
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.02431,
+    "interval": [
+     -0.03131,
+     -0.01863
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": 7,
+   "counts": {
+    "nServed": 166774,
+    "nNBE": 163975,
+    "nMEX": 57435,
+    "nNotServed": 0,
+    "r1Offered": 55968,
+    "r1Taken": 9950,
+    "r2Offered": 55967,
+    "r2Taken": 21021
+   },
+   "brierPast": {
+    "value": 0.13222,
+    "interval": [
+     0.12621,
+     0.1394
+    ]
+   },
+   "brierServed": {
+    "value": 0.11874,
+    "interval": [
+     0.11382,
+     0.12359
+    ]
+   },
+   "brierNBE": {
+    "value": 0.1191,
+    "interval": [
+     0.11403,
+     0.12407
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.13282,
+    "interval": [
+     0.12657,
+     0.13961
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10711,
+    "interval": [
+     0.09617,
+     0.11832
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.11413,
+    "interval": [
+     0.10186,
+     0.12642
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.57408,
+    "interval": [
+     1.33262,
+     1.88165
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.50124,
+    "interval": [
+     0.44474,
+     0.55884
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.01349,
+    "interval": [
+     -0.01971,
+     -0.00828
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": 10,
+   "counts": {
+    "nServed": 57195,
+    "nNBE": 57195,
+    "nMEX": 0,
+    "nNotServed": 108884,
+    "r1Offered": 18855,
+    "r1Taken": 2532,
+    "r2Offered": 18855,
+    "r2Taken": 10212
+   },
+   "brierPast": {
+    "value": 0.11378,
+    "interval": [
+     0.10186,
+     0.1255
+    ]
+   },
+   "brierServed": {
+    "value": 0.11079,
+    "interval": [
+     0.10077,
+     0.12074
+    ]
+   },
+   "brierNBE": {
+    "value": 0.11079,
+    "interval": [
+     0.10077,
+     0.12074
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.11378,
+    "interval": [
+     0.10186,
+     0.1255
+    ]
+   },
+   "brierMEX": {
+    "value": null,
+    "interval": null
+   },
+   "brierPastOnMEXRows": {
+    "value": null,
+    "interval": null
+   },
+   "lossRatio1": {
+    "value": 0.9683,
+    "interval": [
+     0.62467,
+     1.32856
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.51572,
+    "interval": [
+     0.37242,
+     0.65968
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.00299,
+    "interval": [
+     -0.00784,
+     0.00085
+    ]
+   }
+  },
+  {
+   "reading": "ALL",
+   "lead": "ALL",
+   "counts": {
+    "nServed": 895766,
+    "nNBE": 892967,
+    "nMEX": 677498,
+    "nNotServed": 108884,
+    "r1Offered": 300302,
+    "r1Taken": 55055,
+    "r2Offered": 300247,
+    "r2Taken": 123028
+   },
+   "brierPast": {
+    "value": 0.13096,
+    "interval": [
+     0.12494,
+     0.13775
+    ]
+   },
+   "brierServed": {
+    "value": 0.1028,
+    "interval": [
+     0.09776,
+     0.10811
+    ]
+   },
+   "brierNBE": {
+    "value": 0.10281,
+    "interval": [
+     0.09776,
+     0.10817
+    ]
+   },
+   "brierPastOnNBERows": {
+    "value": 0.13106,
+    "interval": [
+     0.12503,
+     0.1378
+    ]
+   },
+   "brierMEX": {
+    "value": 0.10241,
+    "interval": [
+     0.09714,
+     0.10748
+    ]
+   },
+   "brierPastOnMEXRows": {
+    "value": 0.1315,
+    "interval": [
+     0.12499,
+     0.13897
+    ]
+   },
+   "lossRatio1": {
+    "value": 1.97736,
+    "interval": [
+     1.73135,
+     2.26792
+    ]
+   },
+   "lossRatio2": {
+    "value": 0.31411,
+    "interval": [
+     0.26795,
+     0.36228
+    ]
+   },
+   "servedMinusPast": {
+    "value": -0.02816,
+    "interval": [
+     -0.03504,
+     -0.02237
+    ]
+   }
+  }
+ ]
+}

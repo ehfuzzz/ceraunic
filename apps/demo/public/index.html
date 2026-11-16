@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceraunic</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A simulated demo: see how weather hits a business, anywhere, and what an example hedge would have done over ten years.">
+<meta name="theme-color" content="#02286e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23023c96'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23ffb547'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="site.css">
+<link rel="preload" as="image" href="data/globe-land.webp">
+<link rel="preload" as="image" href="data/globe-tint.webp">
+<link rel="preload" as="image" href="data/globe-relief.webp">
+</head>
+<body>
+<div class="atlas" id="atlas">
+<header class="site-header">
+  <div class="site-bar">
+    <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+    <nav class="site-nav" aria-label="Pages">
+      <a class="nav-map" href="index.html" aria-current="page">Map</a>
+      <a href="desk.html">Trader desk</a>
+      <a href="settlement.html">Settlement check</a>
+    </nav>
+    <div class="finder">
+      <form class="finder-row" id="searchForm" role="search" autocomplete="off">
+        <label class="sr-only" for="search">Search for a town or city</label>
+        <input id="search" type="search" placeholder="Search for a town or city" autocomplete="off" spellcheck="false"
+          role="combobox" aria-expanded="false" aria-controls="searchResults" aria-autocomplete="list">
+        <button class="btn ghost" id="locate" type="button">Use my location</button>
+      </form>
+      <ul class="search-results" id="searchResults" role="listbox" aria-label="Places found" hidden></ul>
+      <p class="finder-msg" id="finderMsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+  <p class="simnote" role="note">Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+</header>
+  <div class="first-screen">
+  <div class="masthead">
+    <h1>See what weather costs your business, anywhere.</h1>
+  </div>
+
+  <div class="map-wrap" id="mapWrap">
+    <svg class="map-land" id="mapLand" aria-hidden="true" focusable="false"></svg>
+    <svg class="map-marks" id="mapMarks" role="group" aria-label="World map. Click on land to pick a place, or choose a marked city."></svg>
+    <p class="map-fallback" id="mapFallback" hidden></p>
+  </div>
+  <script>
+  // The sphere shows before the scripts below have loaded. Keep a click made on it, so it can open when the map is ready.
+  (function () {
+    var wrap = document.getElementById('mapWrap'), down = null, ring = null;
+    function onDown(e) { down = e.button > 0 ? null : { x: e.clientX, y: e.clientY }; }
+    function onCancel() { down = null; }
+    function onUp(e) {
+      if (!down) return;
+      var moved = Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6;
+      down = null;
+      if (moved) return;
+      var r = wrap.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      if (Math.hypot(x - r.width / 2, y - r.height / 2) > Math.min(r.width, r.height) * 0.47) return;
+      early.click = { x: x, y: y, w: r.width, h: r.height };
+      if (!ring) { ring = document.createElement('span'); ring.className = 'early-pin'; wrap.appendChild(ring); }
+      ring.style.left = x + 'px';
+      ring.style.top = y + 'px';
+    }
+    var early = window.ceraunicEarly = { click: null, stop: function () {
+      wrap.removeEventListener('pointerdown', onDown);
+      wrap.removeEventListener('pointerup', onUp);
+      wrap.removeEventListener('pointercancel', onCancel);
+      if (ring) ring.remove();
+    } };
+    wrap.addEventListener('pointerdown', onDown);
+    wrap.addEventListener('pointerup', onUp);
+    wrap.addEventListener('pointercancel', onCancel);
+  })();
+  </script>
+  <div class="map-foot">
+    <p class="map-hint" id="mapHint">Click anywhere, or choose a marked city.</p>
+    <details class="city-list">
+      <summary id="cityListTitle">Marked cities</summary>
+      <ul id="cityList" aria-labelledby="cityListTitle"></ul>
+    </details>
+  </div>
+  </div>
+
+<div class="harbour" aria-hidden="true"></div>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Ceraunic, the map"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#023c96"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#ffb547"/></svg><span>Ceraunic</span></a>
+      <p>Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+    </div>
+    <div class="foot-legal">
+      <p>Past weather in this demo comes from historical gridded data, not a live feed. Radar isn't used. Not insurance, not an offer.</p>
+    </div>
+    <div class="foot-links">
+      <p><a href="settlement.html">How well does this data match stations?</a></p>
+      <p>Map data from Natural Earth and NOAA.</p>
+    </div>
+  </div>
+</footer>
+</div>
+
+<aside class="sheet" id="sheet" aria-labelledby="placeName" tabindex="-1" hidden>
+  <div class="sheet-top">
+    <button class="link-btn" id="closeSheet" type="button">Back to map</button>
+    <p class="sheet-sim">Simulated. No real money, nothing here is live, quotes come from simulated market makers.</p>
+  </div>
+  <div class="sheet-body">
+    <header class="place">
+      <h2 id="placeName"></h2>
+      <p class="place-sub" id="placeSub"></p>
+      <div class="climate" id="climate" aria-live="polite"></div>
+    </header>
+
+    <form class="biz-form" id="bizForm" autocomplete="off">
+      <label for="business">What's your business?</label>
+      <input id="business" name="business" type="text" maxlength="200" placeholder="A rooftop bar, a wheat farm, a home insurer" required>
+      <p class="examples" id="examples"><span>For example:</span></p>
+      <label for="details">Anything else we should know? <span class="optional">Optional</span></label>
+      <input id="details" name="details" type="text" maxlength="240" placeholder="Size, season, what hurts">
+      <div class="biz-actions">
+        <button class="btn solid" id="bizSubmit" type="submit">Show example hedges</button>
+      </div>
+      <p class="biz-note">Our assistant works out the weather risk from your business and this place. You can change anything it assumes.</p>
+    </form>
+
+    <div class="answer" id="answer" aria-live="polite"></div>
+    <section class="positions" id="positions" hidden></section>
+
+    <footer class="sheet-foot">
+      <p>Past weather in this demo comes from historical gridded data, not a live feed. Radar isn't used. Not insurance, not an offer.</p>
+      <p><a href="settlement.html">How well does this data match stations?</a></p>
+    </footer>
+  </div>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js" integrity="sha384-VpKMdU+TlpggHFip46tJ/xkFUs8NFBwLqUMo3+3uiu411lU6eUQYsHVU+JFpA5ja" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.0/dist/d3-geo.min.js" integrity="sha384-4qk6ygXWBnqF5p3gQFIT+65O4jUmOq8k2EDKY5qRBhWzv+m5tc1EKUWP96o4FbA6" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67" crossorigin="anonymous"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

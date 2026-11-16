@@ -1,0 +1,4137 @@
+{
+ "meta": {
+  "addendum": "reports/eval-03/ADDENDUM-MARKUP.md",
+  "addendum_sha256": "a9e007b7095dde50101e37c9313e5c27f169484a114f98f580d9c9a82a6e5351",
+  "station_leg": "D0",
+  "residual_leg": "G1-P",
+  "markups": [
+   0.0,
+   0.1,
+   0.25,
+   0.5
+  ],
+  "fee": 0.0,
+  "train": [
+   "2024-01-01",
+   "2024-12-31"
+  ],
+  "test": [
+   "2025-01-01",
+   "2026-08-31"
+  ],
+  "draws": 2000,
+  "seed": 20260930,
+  "block_days": 14,
+  "block_weeks": 2,
+  "formula": "HE_after = 1 - var(E - (X - prem - fee)) / var(E)  (eval-01 HE_ladder, src/wi/eval/hedge.py)",
+  "label": "measured, backtest",
+  "written_utc": "2026-11-13T03:29:25Z",
+  "started_utc": "2026-11-13T03:29:20Z",
+  "command": "python3 .planning/pricing/rsswatch.py 800 .venv/bin/python scripts/eval03_markup.py"
+ },
+ "reproduce": {
+  "heat": {
+   "dhe": 0.061392,
+   "dhe_ci": [
+    0.044013,
+    0.074962
+   ],
+   "n_pairs": 37,
+   "stored_dhe": 0.061392,
+   "stored_dhe_ci": [
+    0.044013,
+    0.074962
+   ],
+   "stored_n_pairs": 37,
+   "match_3dp": true
+  },
+  "weekly_rain": {
+   "dhe": 0.229001,
+   "dhe_ci": [
+    0.119184,
+    0.31844
+   ],
+   "n_pairs": 26,
+   "stored_dhe": 0.229001,
+   "stored_dhe_ci": [
+    0.119184,
+    0.31844
+   ],
+   "stored_n_pairs": 26,
+   "match_3dp": true
+  }
+ },
+ "hazards": {
+  "heat": {
+   "variable": "temperature",
+   "unit": "day",
+   "test_units": 608,
+   "train_units": 366,
+   "flags": {
+    "resid_train_mean_le_0": [
+     "EWR:CDW (-0.0301)",
+     "EWR:JFK (-0.6585)",
+     "EWR:JRB (-0.3661)",
+     "EWR:LGA (-0.4809)",
+     "EWR:MMU (-0.0464)",
+     "EWR:NYC (-0.3934)",
+     "EWR:TEB (-0.1421)",
+     "MDW:06C (-0.2404)",
+     "MDW:DPA (-0.2322)",
+     "MDW:GYY (-0.4481)",
+     "MDW:IGQ (-0.1093)",
+     "MDW:LOT (-0.0055)",
+     "MDW:ORD (-0.2158)",
+     "MDW:PWK (-0.3716)",
+     "MIA:FLL (-0.5738)",
+     "MIA:FXE (-0.0084)",
+     "MIA:HST (-0.4485)",
+     "MIA:OPF (-0.0279)",
+     "NYC:FRG (-0.3689)",
+     "NYC:HPN (-0.3306)",
+     "NYC:JFK (-0.2978)",
+     "NYC:LGA (-0.0847)",
+     "TTN:CKZ (-0.2978)"
+    ],
+    "no_train_station": [],
+    "no_train_resid": []
+   },
+   "train_units_per_pair": {
+    "EWR:CDW": [
+     366,
+     366
+    ],
+    "EWR:JFK": [
+     366,
+     366
+    ],
+    "EWR:JRB": [
+     366,
+     366
+    ],
+    "EWR:LGA": [
+     366,
+     366
+    ],
+    "EWR:MMU": [
+     366,
+     366
+    ],
+    "EWR:NYC": [
+     366,
+     366
+    ],
+    "EWR:SMQ": [
+     366,
+     366
+    ],
+    "EWR:TEB": [
+     366,
+     366
+    ],
+    "MDW:06C": [
+     366,
+     366
+    ],
+    "MDW:DPA": [
+     366,
+     366
+    ],
+    "MDW:GYY": [
+     366,
+     366
+    ],
+    "MDW:IGQ": [
+     366,
+     366
+    ],
+    "MDW:JOT": [
+     366,
+     366
+    ],
+    "MDW:LOT": [
+     366,
+     366
+    ],
+    "MDW:ORD": [
+     366,
+     366
+    ],
+    "MDW:PWK": [
+     366,
+     366
+    ],
+    "MIA:FLL": [
+     358,
+     359
+    ],
+    "MIA:FXE": [
+     358,
+     359
+    ],
+    "MIA:HST": [
+     358,
+     359
+    ],
+    "MIA:HWO": [
+     358,
+     359
+    ],
+    "MIA:OPF": [
+     358,
+     359
+    ],
+    "NYC:CDW": [
+     366,
+     366
+    ],
+    "NYC:EWR": [
+     366,
+     366
+    ],
+    "NYC:FRG": [
+     366,
+     366
+    ],
+    "NYC:HPN": [
+     366,
+     366
+    ],
+    "NYC:JFK": [
+     366,
+     366
+    ],
+    "NYC:JRB": [
+     366,
+     366
+    ],
+    "NYC:LGA": [
+     366,
+     366
+    ],
+    "NYC:MMU": [
+     366,
+     366
+    ],
+    "NYC:TEB": [
+     366,
+     366
+    ],
+    "TTN:CKZ": [
+     366,
+     366
+    ],
+    "TTN:DYL": [
+     366,
+     366
+    ],
+    "TTN:LOM": [
+     366,
+     366
+    ],
+    "TTN:PNE": [
+     366,
+     366
+    ],
+    "TTN:SMQ": [
+     366,
+     366
+    ],
+    "TTN:VAY": [
+     366,
+     366
+    ],
+    "TTN:WRI": [
+     366,
+     366
+    ]
+   },
+   "resid_train_mean_raw": {
+    "EWR:CDW": -0.030055,
+    "EWR:JFK": -0.65847,
+    "EWR:JRB": -0.36612,
+    "EWR:LGA": -0.480874,
+    "EWR:MMU": -0.046448,
+    "EWR:NYC": -0.393443,
+    "EWR:SMQ": 0.204918,
+    "EWR:TEB": -0.142077,
+    "MDW:06C": -0.240437,
+    "MDW:DPA": -0.23224,
+    "MDW:GYY": -0.448087,
+    "MDW:IGQ": -0.10929,
+    "MDW:JOT": 0.13388,
+    "MDW:LOT": -0.005464,
+    "MDW:ORD": -0.215847,
+    "MDW:PWK": -0.371585,
+    "MIA:FLL": -0.573816,
+    "MIA:FXE": -0.008357,
+    "MIA:HST": -0.448468,
+    "MIA:HWO": 0.275766,
+    "MIA:OPF": -0.027855,
+    "NYC:CDW": 0.34153,
+    "NYC:EWR": 0.423497,
+    "NYC:FRG": -0.368852,
+    "NYC:HPN": -0.330601,
+    "NYC:JFK": -0.297814,
+    "NYC:JRB": 0.103825,
+    "NYC:LGA": -0.084699,
+    "NYC:MMU": 0.352459,
+    "NYC:TEB": 0.229508,
+    "TTN:CKZ": -0.297814,
+    "TTN:DYL": 0.027322,
+    "TTN:LOM": 0.144809,
+    "TTN:PNE": 0.240437,
+    "TTN:SMQ": 0.065574,
+    "TTN:VAY": 0.308743,
+    "TTN:WRI": 0.308743
+   },
+   "cells": {
+    "before_cost": {
+     "pooled_median_he_a": 0.80704,
+     "pooled_median_he_b": 0.87493,
+     "pooled_median_gain": 0.061392,
+     "gain_ci": [
+      0.044013,
+      0.074962
+     ],
+     "share_pairs_gain_pos": 1.0,
+     "n_pairs": 37,
+     "pass": false,
+     "descriptive": {
+      "median_net_cost_per_period_a": -2.283276,
+      "median_net_cost_per_period_b": -2.252101,
+      "median_premium_station": 0.0,
+      "median_premium_resid": 0.0,
+      "median_resid_share_of_premium": null
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.80704,
+       "he_b": 0.863737,
+       "gain": 0.056697,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 588,
+       "net_cost_a": -2.294218,
+       "net_cost_b": -2.287415
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.479213,
+       "he_b": 0.828282,
+       "gain": 0.34907,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.272575,
+       "net_cost_b": -1.816054
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.765937,
+       "he_b": 0.833116,
+       "gain": 0.067179,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 558,
+       "net_cost_a": -2.283154,
+       "net_cost_b": -2.145161
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.799752,
+       "he_b": 0.89175,
+       "gain": 0.091997,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.272575,
+       "net_cost_b": -2.061873
+      },
+      {
+       "pair": "EWR:MMU",
+       "he_a": 0.755103,
+       "he_b": 0.819571,
+       "gain": 0.064468,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.272575,
+       "net_cost_b": -2.316054
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.715232,
+       "he_b": 0.818338,
+       "gain": 0.103106,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.272575,
+       "net_cost_b": -2.086957
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.794956,
+       "he_b": 0.904223,
+       "gain": 0.109267,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 580,
+       "net_cost_a": -2.312069,
+       "net_cost_b": -2.387931
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.857313,
+       "he_b": 0.885812,
+       "gain": 0.028498,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 593,
+       "net_cost_a": -2.291737,
+       "net_cost_b": -2.286678
+      },
+      {
+       "pair": "MDW:06C",
+       "he_a": 0.868031,
+       "he_b": 0.926887,
+       "gain": 0.058856,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -2.392092,
+       "net_cost_b": -2.23229
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.841021,
+       "he_b": 0.924537,
+       "gain": 0.083516,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 595,
+       "net_cost_a": -2.403361,
+       "net_cost_b": -2.252101
+      },
+      {
+       "pair": "MDW:GYY",
+       "he_a": 0.841609,
+       "he_b": 0.853652,
+       "gain": 0.012043,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -2.392092,
+       "net_cost_b": -2.095552
+      },
+      {
+       "pair": "MDW:IGQ",
+       "he_a": 0.806809,
+       "he_b": 0.833001,
+       "gain": 0.026192,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 587,
+       "net_cost_a": -2.39523,
+       "net_cost_b": -2.282794
+      },
+      {
+       "pair": "MDW:JOT",
+       "he_a": 0.745921,
+       "he_b": 0.872232,
+       "gain": 0.126311,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 535,
+       "net_cost_a": -2.456075,
+       "net_cost_b": -2.807477
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.83493,
+       "he_b": 0.907447,
+       "gain": 0.072517,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -2.392092,
+       "net_cost_b": -2.484349
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.927076,
+       "he_b": 0.944035,
+       "gain": 0.01696,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -2.392092,
+       "net_cost_b": -2.212521
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.888799,
+       "he_b": 0.939888,
+       "gain": 0.051089,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 606,
+       "net_cost_a": -2.39604,
+       "net_cost_b": -2.056106
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.721799,
+       "he_b": 0.784618,
+       "gain": 0.062819,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 577,
+       "net_cost_a": -1.542461,
+       "net_cost_b": -1.053726
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": 0.616349,
+       "he_b": 0.673414,
+       "gain": 0.057066,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 531,
+       "net_cost_a": -1.527307,
+       "net_cost_b": -1.517891
+      },
+      {
+       "pair": "MIA:HST",
+       "he_a": 0.669149,
+       "he_b": 0.783622,
+       "gain": 0.114473,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 567,
+       "net_cost_a": -1.552028,
+       "net_cost_b": -0.922399
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.527083,
+       "he_b": 0.628069,
+       "gain": 0.100986,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 533,
+       "net_cost_a": -1.508443,
+       "net_cost_b": -1.906191
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.767812,
+       "he_b": 0.77683,
+       "gain": 0.009018,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 574,
+       "net_cost_a": -1.527875,
+       "net_cost_b": -1.58885
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.845084,
+       "he_b": 0.87493,
+       "gain": 0.029846,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 588,
+       "net_cost_a": -2.278912,
+       "net_cost_b": -2.472789
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.761271,
+       "he_b": 0.844609,
+       "gain": 0.083338,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.255853,
+       "net_cost_b": -2.48495
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.74415,
+       "he_b": 0.875106,
+       "gain": 0.130956,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 589,
+       "net_cost_a": -2.281834,
+       "net_cost_b": -1.962649
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.850703,
+       "he_b": 0.89055,
+       "gain": 0.039848,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 579,
+       "net_cost_a": -2.291883,
+       "net_cost_b": -1.929188
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.651149,
+       "he_b": 0.837022,
+       "gain": 0.185873,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.255853,
+       "net_cost_b": -1.988294
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": 0.710571,
+       "he_b": 0.790889,
+       "gain": 0.080318,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 558,
+       "net_cost_a": -2.292115,
+       "net_cost_b": -2.37276
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.868345,
+       "he_b": 0.899849,
+       "gain": 0.031504,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.255853,
+       "net_cost_b": -2.229097
+      },
+      {
+       "pair": "NYC:MMU",
+       "he_a": 0.863724,
+       "he_b": 0.887158,
+       "gain": 0.023435,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -2.255853,
+       "net_cost_b": -2.518395
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.783323,
+       "he_b": 0.852377,
+       "gain": 0.069054,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 593,
+       "net_cost_a": -2.269815,
+       "net_cost_b": -2.475548
+      },
+      {
+       "pair": "TTN:CKZ",
+       "he_a": 0.867186,
+       "he_b": 0.933016,
+       "gain": 0.06583,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 599,
+       "net_cost_a": -2.290484,
+       "net_cost_b": -1.991653
+      },
+      {
+       "pair": "TTN:DYL",
+       "he_a": 0.8724,
+       "he_b": 0.885098,
+       "gain": 0.012698,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 581,
+       "net_cost_a": -2.318417,
+       "net_cost_b": -2.287435
+      },
+      {
+       "pair": "TTN:LOM",
+       "he_a": 0.924677,
+       "he_b": 0.937689,
+       "gain": 0.013012,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 594,
+       "net_cost_a": -2.279461,
+       "net_cost_b": -2.462963
+      },
+      {
+       "pair": "TTN:PNE",
+       "he_a": 0.861131,
+       "he_b": 0.889777,
+       "gain": 0.028645,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 586,
+       "net_cost_a": -2.283276,
+       "net_cost_b": -2.564846
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.866434,
+       "he_b": 0.922008,
+       "gain": 0.055574,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 581,
+       "net_cost_a": -2.302926,
+       "net_cost_b": -2.36833
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.875536,
+       "he_b": 0.936928,
+       "gain": 0.061392,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 553,
+       "net_cost_a": -2.314647,
+       "net_cost_b": -2.64557
+      },
+      {
+       "pair": "TTN:WRI",
+       "he_a": 0.827225,
+       "he_b": 0.873135,
+       "gain": 0.04591,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 586,
+       "net_cost_a": -2.305461,
+       "net_cost_b": -2.581911
+      }
+     ],
+     "matches_eval03_3dp": true
+    },
+    "m=0.00": {
+     "pooled_median_he_a": 0.80704,
+     "pooled_median_he_b": 0.87493,
+     "pooled_median_gain": 0.061392,
+     "gain_ci": [
+      0.044013,
+      0.074962
+     ],
+     "share_pairs_gain_pos": 1.0,
+     "n_pairs": 37,
+     "pass": false,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.003597,
+      "median_net_cost_per_period_b": 0.083485,
+      "median_premium_station": 2.295082,
+      "median_premium_resid": 0.0,
+      "median_resid_share_of_premium": 0.0
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.80704,
+       "he_b": 0.863737,
+       "gain": 0.056697,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 588,
+       "net_cost_a": 0.003597,
+       "net_cost_b": 0.010399
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.479213,
+       "he_b": 0.828282,
+       "gain": 0.34907,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.025239,
+       "net_cost_b": 0.481761
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.765937,
+       "he_b": 0.833116,
+       "gain": 0.067179,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 558,
+       "net_cost_a": 0.01466,
+       "net_cost_b": 0.152653
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.799752,
+       "he_b": 0.89175,
+       "gain": 0.091997,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.025239,
+       "net_cost_b": 0.235941
+      },
+      {
+       "pair": "EWR:MMU",
+       "he_a": 0.755103,
+       "he_b": 0.819571,
+       "gain": 0.064468,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.025239,
+       "net_cost_b": -0.018239
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.715232,
+       "he_b": 0.818338,
+       "gain": 0.103106,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.025239,
+       "net_cost_b": 0.210858
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.794956,
+       "he_b": 0.904223,
+       "gain": 0.109267,
+       "prem_station": 2.297814,
+       "prem_resid": 0.204918,
+       "n_test": 580,
+       "net_cost_a": -0.014255,
+       "net_cost_b": 0.114801
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.857313,
+       "he_b": 0.885812,
+       "gain": 0.028498,
+       "prem_station": 2.297814,
+       "prem_resid": 0.0,
+       "n_test": 593,
+       "net_cost_a": 0.006077,
+       "net_cost_b": 0.011136
+      },
+      {
+       "pair": "MDW:06C",
+       "he_a": 0.868031,
+       "he_b": 0.926887,
+       "gain": 0.058856,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -0.09701,
+       "net_cost_b": 0.062792
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.841021,
+       "he_b": 0.924537,
+       "gain": 0.083516,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 595,
+       "net_cost_a": -0.108279,
+       "net_cost_b": 0.042981
+      },
+      {
+       "pair": "MDW:GYY",
+       "he_a": 0.841609,
+       "he_b": 0.853652,
+       "gain": 0.012043,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -0.09701,
+       "net_cost_b": 0.19953
+      },
+      {
+       "pair": "MDW:IGQ",
+       "he_a": 0.806809,
+       "he_b": 0.833001,
+       "gain": 0.026192,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 587,
+       "net_cost_a": -0.100148,
+       "net_cost_b": 0.012288
+      },
+      {
+       "pair": "MDW:JOT",
+       "he_a": 0.745921,
+       "he_b": 0.872232,
+       "gain": 0.126311,
+       "prem_station": 2.295082,
+       "prem_resid": 0.13388,
+       "n_test": 535,
+       "net_cost_a": -0.160993,
+       "net_cost_b": -0.378515
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.83493,
+       "he_b": 0.907447,
+       "gain": 0.072517,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -0.09701,
+       "net_cost_b": -0.189267
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.927076,
+       "he_b": 0.944035,
+       "gain": 0.01696,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": -0.09701,
+       "net_cost_b": 0.082561
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.888799,
+       "he_b": 0.939888,
+       "gain": 0.051089,
+       "prem_station": 2.295082,
+       "prem_resid": 0.0,
+       "n_test": 606,
+       "net_cost_a": -0.100958,
+       "net_cost_b": 0.238976
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.721799,
+       "he_b": 0.784618,
+       "gain": 0.062819,
+       "prem_station": 1.575419,
+       "prem_resid": 0.0,
+       "n_test": 577,
+       "net_cost_a": 0.032958,
+       "net_cost_b": 0.521693
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": 0.616349,
+       "he_b": 0.673414,
+       "gain": 0.057066,
+       "prem_station": 1.575419,
+       "prem_resid": 0.0,
+       "n_test": 531,
+       "net_cost_a": 0.048112,
+       "net_cost_b": 0.057528
+      },
+      {
+       "pair": "MIA:HST",
+       "he_a": 0.669149,
+       "he_b": 0.783622,
+       "gain": 0.114473,
+       "prem_station": 1.575419,
+       "prem_resid": 0.0,
+       "n_test": 567,
+       "net_cost_a": 0.023391,
+       "net_cost_b": 0.65302
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.527083,
+       "he_b": 0.628069,
+       "gain": 0.100986,
+       "prem_station": 1.575419,
+       "prem_resid": 0.275766,
+       "n_test": 533,
+       "net_cost_a": 0.066976,
+       "net_cost_b": -0.055006
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.767812,
+       "he_b": 0.77683,
+       "gain": 0.009018,
+       "prem_station": 1.575419,
+       "prem_resid": 0.0,
+       "n_test": 574,
+       "net_cost_a": 0.047544,
+       "net_cost_b": -0.013431
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.845084,
+       "he_b": 0.87493,
+       "gain": 0.029846,
+       "prem_station": 2.23224,
+       "prem_resid": 0.34153,
+       "n_test": 588,
+       "net_cost_a": -0.046671,
+       "net_cost_b": 0.100981
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.761271,
+       "he_b": 0.844609,
+       "gain": 0.083338,
+       "prem_station": 2.23224,
+       "prem_resid": 0.423497,
+       "n_test": 598,
+       "net_cost_a": -0.023612,
+       "net_cost_b": 0.170788
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.74415,
+       "he_b": 0.875106,
+       "gain": 0.130956,
+       "prem_station": 2.23224,
+       "prem_resid": 0.0,
+       "n_test": 589,
+       "net_cost_a": -0.049593,
+       "net_cost_b": 0.269592
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.850703,
+       "he_b": 0.89055,
+       "gain": 0.039848,
+       "prem_station": 2.23224,
+       "prem_resid": 0.0,
+       "n_test": 579,
+       "net_cost_a": -0.059642,
+       "net_cost_b": 0.303052
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.651149,
+       "he_b": 0.837022,
+       "gain": 0.185873,
+       "prem_station": 2.23224,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -0.023612,
+       "net_cost_b": 0.243946
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": 0.710571,
+       "he_b": 0.790889,
+       "gain": 0.080318,
+       "prem_station": 2.23224,
+       "prem_resid": 0.103825,
+       "n_test": 558,
+       "net_cost_a": -0.059874,
+       "net_cost_b": -0.036694
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.868345,
+       "he_b": 0.899849,
+       "gain": 0.031504,
+       "prem_station": 2.23224,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": -0.023612,
+       "net_cost_b": 0.003143
+      },
+      {
+       "pair": "NYC:MMU",
+       "he_a": 0.863724,
+       "he_b": 0.887158,
+       "gain": 0.023435,
+       "prem_station": 2.23224,
+       "prem_resid": 0.352459,
+       "n_test": 598,
+       "net_cost_a": -0.023612,
+       "net_cost_b": 0.066305
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.783323,
+       "he_b": 0.852377,
+       "gain": 0.069054,
+       "prem_station": 2.23224,
+       "prem_resid": 0.229508,
+       "n_test": 593,
+       "net_cost_a": -0.037574,
+       "net_cost_b": -0.013799
+      },
+      {
+       "pair": "TTN:CKZ",
+       "he_a": 0.867186,
+       "he_b": 0.933016,
+       "gain": 0.06583,
+       "prem_station": 2.401639,
+       "prem_resid": 0.0,
+       "n_test": 599,
+       "net_cost_a": 0.111155,
+       "net_cost_b": 0.409987
+      },
+      {
+       "pair": "TTN:DYL",
+       "he_a": 0.8724,
+       "he_b": 0.885098,
+       "gain": 0.012698,
+       "prem_station": 2.401639,
+       "prem_resid": 0.027322,
+       "n_test": 581,
+       "net_cost_a": 0.083223,
+       "net_cost_b": 0.141526
+      },
+      {
+       "pair": "TTN:LOM",
+       "he_a": 0.924677,
+       "he_b": 0.937689,
+       "gain": 0.013012,
+       "prem_station": 2.401639,
+       "prem_resid": 0.144809,
+       "n_test": 594,
+       "net_cost_a": 0.122178,
+       "net_cost_b": 0.083485
+      },
+      {
+       "pair": "TTN:PNE",
+       "he_a": 0.861131,
+       "he_b": 0.889777,
+       "gain": 0.028645,
+       "prem_station": 2.401639,
+       "prem_resid": 0.240437,
+       "n_test": 586,
+       "net_cost_a": 0.118363,
+       "net_cost_b": 0.07723
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.866434,
+       "he_b": 0.922008,
+       "gain": 0.055574,
+       "prem_station": 2.401639,
+       "prem_resid": 0.065574,
+       "n_test": 581,
+       "net_cost_a": 0.098713,
+       "net_cost_b": 0.098883
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.875536,
+       "he_b": 0.936928,
+       "gain": 0.061392,
+       "prem_station": 2.401639,
+       "prem_resid": 0.308743,
+       "n_test": 553,
+       "net_cost_a": 0.086992,
+       "net_cost_b": 0.064813
+      },
+      {
+       "pair": "TTN:WRI",
+       "he_a": 0.827225,
+       "he_b": 0.873135,
+       "gain": 0.04591,
+       "prem_station": 2.401639,
+       "prem_resid": 0.308743,
+       "n_test": 586,
+       "net_cost_a": 0.096179,
+       "net_cost_b": 0.128471
+      }
+     ]
+    },
+    "m=0.10": {
+     "pooled_median_he_a": 0.80704,
+     "pooled_median_he_b": 0.87493,
+     "pooled_median_gain": 0.061392,
+     "gain_ci": [
+      0.044013,
+      0.074962
+     ],
+     "share_pairs_gain_pos": 1.0,
+     "n_pairs": 37,
+     "pass": false,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.199612,
+      "median_net_cost_per_period_b": 0.341438,
+      "median_premium_station": 2.52459,
+      "median_premium_resid": 0.0,
+      "median_resid_share_of_premium": 0.0
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.80704,
+       "he_b": 0.863737,
+       "gain": 0.056697,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 588,
+       "net_cost_a": 0.233378,
+       "net_cost_b": 0.240181
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.479213,
+       "he_b": 0.828282,
+       "gain": 0.34907,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.25502,
+       "net_cost_b": 0.711542
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.765937,
+       "he_b": 0.833116,
+       "gain": 0.067179,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 558,
+       "net_cost_a": 0.244442,
+       "net_cost_b": 0.382434
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.799752,
+       "he_b": 0.89175,
+       "gain": 0.091997,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.25502,
+       "net_cost_b": 0.465723
+      },
+      {
+       "pair": "EWR:MMU",
+       "he_a": 0.755103,
+       "he_b": 0.819571,
+       "gain": 0.064468,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.25502,
+       "net_cost_b": 0.211542
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.715232,
+       "he_b": 0.818338,
+       "gain": 0.103106,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.25502,
+       "net_cost_b": 0.440639
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.794956,
+       "he_b": 0.904223,
+       "gain": 0.109267,
+       "prem_station": 2.527596,
+       "prem_resid": 0.22541,
+       "n_test": 580,
+       "net_cost_a": 0.215527,
+       "net_cost_b": 0.365074
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.857313,
+       "he_b": 0.885812,
+       "gain": 0.028498,
+       "prem_station": 2.527596,
+       "prem_resid": 0.0,
+       "n_test": 593,
+       "net_cost_a": 0.235859,
+       "net_cost_b": 0.240918
+      },
+      {
+       "pair": "MDW:06C",
+       "he_a": 0.868031,
+       "he_b": 0.926887,
+       "gain": 0.058856,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.132498,
+       "net_cost_b": 0.2923
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.841021,
+       "he_b": 0.924537,
+       "gain": 0.083516,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 595,
+       "net_cost_a": 0.121229,
+       "net_cost_b": 0.272489
+      },
+      {
+       "pair": "MDW:GYY",
+       "he_a": 0.841609,
+       "he_b": 0.853652,
+       "gain": 0.012043,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.132498,
+       "net_cost_b": 0.429038
+      },
+      {
+       "pair": "MDW:IGQ",
+       "he_a": 0.806809,
+       "he_b": 0.833001,
+       "gain": 0.026192,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 587,
+       "net_cost_a": 0.12936,
+       "net_cost_b": 0.241796
+      },
+      {
+       "pair": "MDW:JOT",
+       "he_a": 0.745921,
+       "he_b": 0.872232,
+       "gain": 0.126311,
+       "prem_station": 2.52459,
+       "prem_resid": 0.147268,
+       "n_test": 535,
+       "net_cost_a": 0.068515,
+       "net_cost_b": -0.135619
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.83493,
+       "he_b": 0.907447,
+       "gain": 0.072517,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.132498,
+       "net_cost_b": 0.040241
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.927076,
+       "he_b": 0.944035,
+       "gain": 0.01696,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.132498,
+       "net_cost_b": 0.31207
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.888799,
+       "he_b": 0.939888,
+       "gain": 0.051089,
+       "prem_station": 2.52459,
+       "prem_resid": 0.0,
+       "n_test": 606,
+       "net_cost_a": 0.128551,
+       "net_cost_b": 0.468485
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.721799,
+       "he_b": 0.784618,
+       "gain": 0.062819,
+       "prem_station": 1.732961,
+       "prem_resid": 0.0,
+       "n_test": 577,
+       "net_cost_a": 0.1905,
+       "net_cost_b": 0.679235
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": 0.616349,
+       "he_b": 0.673414,
+       "gain": 0.057066,
+       "prem_station": 1.732961,
+       "prem_resid": 0.0,
+       "n_test": 531,
+       "net_cost_a": 0.205654,
+       "net_cost_b": 0.21507
+      },
+      {
+       "pair": "MIA:HST",
+       "he_a": 0.669149,
+       "he_b": 0.783622,
+       "gain": 0.114473,
+       "prem_station": 1.732961,
+       "prem_resid": 0.0,
+       "n_test": 567,
+       "net_cost_a": 0.180933,
+       "net_cost_b": 0.810562
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.527083,
+       "he_b": 0.628069,
+       "gain": 0.100986,
+       "prem_station": 1.732961,
+       "prem_resid": 0.303343,
+       "n_test": 533,
+       "net_cost_a": 0.224518,
+       "net_cost_b": 0.130112
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.767812,
+       "he_b": 0.77683,
+       "gain": 0.009018,
+       "prem_station": 1.732961,
+       "prem_resid": 0.0,
+       "n_test": 574,
+       "net_cost_a": 0.205086,
+       "net_cost_b": 0.144111
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.845084,
+       "he_b": 0.87493,
+       "gain": 0.029846,
+       "prem_station": 2.455464,
+       "prem_resid": 0.375683,
+       "n_test": 588,
+       "net_cost_a": 0.176553,
+       "net_cost_b": 0.358358
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.761271,
+       "he_b": 0.844609,
+       "gain": 0.083338,
+       "prem_station": 2.455464,
+       "prem_resid": 0.465847,
+       "n_test": 598,
+       "net_cost_a": 0.199612,
+       "net_cost_b": 0.436362
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.74415,
+       "he_b": 0.875106,
+       "gain": 0.130956,
+       "prem_station": 2.455464,
+       "prem_resid": 0.0,
+       "n_test": 589,
+       "net_cost_a": 0.173631,
+       "net_cost_b": 0.492816
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.850703,
+       "he_b": 0.89055,
+       "gain": 0.039848,
+       "prem_station": 2.455464,
+       "prem_resid": 0.0,
+       "n_test": 579,
+       "net_cost_a": 0.163582,
+       "net_cost_b": 0.526276
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.651149,
+       "he_b": 0.837022,
+       "gain": 0.185873,
+       "prem_station": 2.455464,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.199612,
+       "net_cost_b": 0.46717
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": 0.710571,
+       "he_b": 0.790889,
+       "gain": 0.080318,
+       "prem_station": 2.455464,
+       "prem_resid": 0.114208,
+       "n_test": 558,
+       "net_cost_a": 0.16335,
+       "net_cost_b": 0.196912
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.868345,
+       "he_b": 0.899849,
+       "gain": 0.031504,
+       "prem_station": 2.455464,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.199612,
+       "net_cost_b": 0.226367
+      },
+      {
+       "pair": "NYC:MMU",
+       "he_a": 0.863724,
+       "he_b": 0.887158,
+       "gain": 0.023435,
+       "prem_station": 2.455464,
+       "prem_resid": 0.387705,
+       "n_test": 598,
+       "net_cost_a": 0.199612,
+       "net_cost_b": 0.324775
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.783323,
+       "he_b": 0.852377,
+       "gain": 0.069054,
+       "prem_station": 2.455464,
+       "prem_resid": 0.252459,
+       "n_test": 593,
+       "net_cost_a": 0.18565,
+       "net_cost_b": 0.232375
+      },
+      {
+       "pair": "TTN:CKZ",
+       "he_a": 0.867186,
+       "he_b": 0.933016,
+       "gain": 0.06583,
+       "prem_station": 2.641803,
+       "prem_resid": 0.0,
+       "n_test": 599,
+       "net_cost_a": 0.351319,
+       "net_cost_b": 0.650151
+      },
+      {
+       "pair": "TTN:DYL",
+       "he_a": 0.8724,
+       "he_b": 0.885098,
+       "gain": 0.012698,
+       "prem_station": 2.641803,
+       "prem_resid": 0.030055,
+       "n_test": 581,
+       "net_cost_a": 0.323387,
+       "net_cost_b": 0.384422
+      },
+      {
+       "pair": "TTN:LOM",
+       "he_a": 0.924677,
+       "he_b": 0.937689,
+       "gain": 0.013012,
+       "prem_station": 2.641803,
+       "prem_resid": 0.15929,
+       "n_test": 594,
+       "net_cost_a": 0.362342,
+       "net_cost_b": 0.33813
+      },
+      {
+       "pair": "TTN:PNE",
+       "he_a": 0.861131,
+       "he_b": 0.889777,
+       "gain": 0.028645,
+       "prem_station": 2.641803,
+       "prem_resid": 0.264481,
+       "n_test": 586,
+       "net_cost_a": 0.358527,
+       "net_cost_b": 0.341438
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.866434,
+       "he_b": 0.922008,
+       "gain": 0.055574,
+       "prem_station": 2.641803,
+       "prem_resid": 0.072131,
+       "n_test": 581,
+       "net_cost_a": 0.338877,
+       "net_cost_b": 0.345604
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.875536,
+       "he_b": 0.936928,
+       "gain": 0.061392,
+       "prem_station": 2.641803,
+       "prem_resid": 0.339617,
+       "n_test": 553,
+       "net_cost_a": 0.327156,
+       "net_cost_b": 0.335851
+      },
+      {
+       "pair": "TTN:WRI",
+       "he_a": 0.827225,
+       "he_b": 0.873135,
+       "gain": 0.04591,
+       "prem_station": 2.641803,
+       "prem_resid": 0.339617,
+       "n_test": 586,
+       "net_cost_a": 0.336343,
+       "net_cost_b": 0.39951
+      }
+     ]
+    },
+    "m=0.25": {
+     "pooled_median_he_a": 0.80704,
+     "pooled_median_he_b": 0.87493,
+     "pooled_median_gain": 0.061392,
+     "gain_ci": [
+      0.044013,
+      0.074962
+     ],
+     "share_pairs_gain_pos": 1.0,
+     "n_pairs": 37,
+     "pass": false,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.534448,
+      "median_net_cost_per_period_b": 0.727106,
+      "median_premium_station": 2.868852,
+      "median_premium_resid": 0.0,
+      "median_resid_share_of_premium": 0.0
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.80704,
+       "he_b": 0.863737,
+       "gain": 0.056697,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 588,
+       "net_cost_a": 0.57805,
+       "net_cost_b": 0.584853
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.479213,
+       "he_b": 0.828282,
+       "gain": 0.34907,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.599693,
+       "net_cost_b": 1.056214
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.765937,
+       "he_b": 0.833116,
+       "gain": 0.067179,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 558,
+       "net_cost_a": 0.589114,
+       "net_cost_b": 0.727106
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.799752,
+       "he_b": 0.89175,
+       "gain": 0.091997,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.599693,
+       "net_cost_b": 0.810395
+      },
+      {
+       "pair": "EWR:MMU",
+       "he_a": 0.755103,
+       "he_b": 0.819571,
+       "gain": 0.064468,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.599693,
+       "net_cost_b": 0.556214
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.715232,
+       "he_b": 0.818338,
+       "gain": 0.103106,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.599693,
+       "net_cost_b": 0.785311
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.794956,
+       "he_b": 0.904223,
+       "gain": 0.109267,
+       "prem_station": 2.872268,
+       "prem_resid": 0.256148,
+       "n_test": 580,
+       "net_cost_a": 0.560199,
+       "net_cost_b": 0.740484
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.857313,
+       "he_b": 0.885812,
+       "gain": 0.028498,
+       "prem_station": 2.872268,
+       "prem_resid": 0.0,
+       "n_test": 593,
+       "net_cost_a": 0.580531,
+       "net_cost_b": 0.58559
+      },
+      {
+       "pair": "MDW:06C",
+       "he_a": 0.868031,
+       "he_b": 0.926887,
+       "gain": 0.058856,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.47676,
+       "net_cost_b": 0.636563
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.841021,
+       "he_b": 0.924537,
+       "gain": 0.083516,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 595,
+       "net_cost_a": 0.465491,
+       "net_cost_b": 0.616752
+      },
+      {
+       "pair": "MDW:GYY",
+       "he_a": 0.841609,
+       "he_b": 0.853652,
+       "gain": 0.012043,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.47676,
+       "net_cost_b": 0.773301
+      },
+      {
+       "pair": "MDW:IGQ",
+       "he_a": 0.806809,
+       "he_b": 0.833001,
+       "gain": 0.026192,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 587,
+       "net_cost_a": 0.473622,
+       "net_cost_b": 0.586059
+      },
+      {
+       "pair": "MDW:JOT",
+       "he_a": 0.745921,
+       "he_b": 0.872232,
+       "gain": 0.126311,
+       "prem_station": 2.868852,
+       "prem_resid": 0.16735,
+       "n_test": 535,
+       "net_cost_a": 0.412778,
+       "net_cost_b": 0.228726
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.83493,
+       "he_b": 0.907447,
+       "gain": 0.072517,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.47676,
+       "net_cost_b": 0.384503
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.927076,
+       "he_b": 0.944035,
+       "gain": 0.01696,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 0.47676,
+       "net_cost_b": 0.656332
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.888799,
+       "he_b": 0.939888,
+       "gain": 0.051089,
+       "prem_station": 2.868852,
+       "prem_resid": 0.0,
+       "n_test": 606,
+       "net_cost_a": 0.472813,
+       "net_cost_b": 0.812747
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.721799,
+       "he_b": 0.784618,
+       "gain": 0.062819,
+       "prem_station": 1.969274,
+       "prem_resid": 0.0,
+       "n_test": 577,
+       "net_cost_a": 0.426813,
+       "net_cost_b": 0.915548
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": 0.616349,
+       "he_b": 0.673414,
+       "gain": 0.057066,
+       "prem_station": 1.969274,
+       "prem_resid": 0.0,
+       "n_test": 531,
+       "net_cost_a": 0.441967,
+       "net_cost_b": 0.451383
+      },
+      {
+       "pair": "MIA:HST",
+       "he_a": 0.669149,
+       "he_b": 0.783622,
+       "gain": 0.114473,
+       "prem_station": 1.969274,
+       "prem_resid": 0.0,
+       "n_test": 567,
+       "net_cost_a": 0.417246,
+       "net_cost_b": 1.046875
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.527083,
+       "he_b": 0.628069,
+       "gain": 0.100986,
+       "prem_station": 1.969274,
+       "prem_resid": 0.344708,
+       "n_test": 533,
+       "net_cost_a": 0.460831,
+       "net_cost_b": 0.40779
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.767812,
+       "he_b": 0.77683,
+       "gain": 0.009018,
+       "prem_station": 1.969274,
+       "prem_resid": 0.0,
+       "n_test": 574,
+       "net_cost_a": 0.441399,
+       "net_cost_b": 0.380424
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.845084,
+       "he_b": 0.87493,
+       "gain": 0.029846,
+       "prem_station": 2.790301,
+       "prem_resid": 0.426913,
+       "n_test": 588,
+       "net_cost_a": 0.511389,
+       "net_cost_b": 0.744424
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.761271,
+       "he_b": 0.844609,
+       "gain": 0.083338,
+       "prem_station": 2.790301,
+       "prem_resid": 0.529372,
+       "n_test": 598,
+       "net_cost_a": 0.534448,
+       "net_cost_b": 0.834722
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.74415,
+       "he_b": 0.875106,
+       "gain": 0.130956,
+       "prem_station": 2.790301,
+       "prem_resid": 0.0,
+       "n_test": 589,
+       "net_cost_a": 0.508467,
+       "net_cost_b": 0.827652
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.850703,
+       "he_b": 0.89055,
+       "gain": 0.039848,
+       "prem_station": 2.790301,
+       "prem_resid": 0.0,
+       "n_test": 579,
+       "net_cost_a": 0.498418,
+       "net_cost_b": 0.861112
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.651149,
+       "he_b": 0.837022,
+       "gain": 0.185873,
+       "prem_station": 2.790301,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.534448,
+       "net_cost_b": 0.802006
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": 0.710571,
+       "he_b": 0.790889,
+       "gain": 0.080318,
+       "prem_station": 2.790301,
+       "prem_resid": 0.129781,
+       "n_test": 558,
+       "net_cost_a": 0.498186,
+       "net_cost_b": 0.547322
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.868345,
+       "he_b": 0.899849,
+       "gain": 0.031504,
+       "prem_station": 2.790301,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 0.534448,
+       "net_cost_b": 0.561204
+      },
+      {
+       "pair": "NYC:MMU",
+       "he_a": 0.863724,
+       "he_b": 0.887158,
+       "gain": 0.023435,
+       "prem_station": 2.790301,
+       "prem_resid": 0.440574,
+       "n_test": 598,
+       "net_cost_a": 0.534448,
+       "net_cost_b": 0.71248
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.783323,
+       "he_b": 0.852377,
+       "gain": 0.069054,
+       "prem_station": 2.790301,
+       "prem_resid": 0.286885,
+       "n_test": 593,
+       "net_cost_a": 0.520486,
+       "net_cost_b": 0.601638
+      },
+      {
+       "pair": "TTN:CKZ",
+       "he_a": 0.867186,
+       "he_b": 0.933016,
+       "gain": 0.06583,
+       "prem_station": 3.002049,
+       "prem_resid": 0.0,
+       "n_test": 599,
+       "net_cost_a": 0.711565,
+       "net_cost_b": 1.010396
+      },
+      {
+       "pair": "TTN:DYL",
+       "he_a": 0.8724,
+       "he_b": 0.885098,
+       "gain": 0.012698,
+       "prem_station": 3.002049,
+       "prem_resid": 0.034153,
+       "n_test": 581,
+       "net_cost_a": 0.683633,
+       "net_cost_b": 0.748767
+      },
+      {
+       "pair": "TTN:LOM",
+       "he_a": 0.924677,
+       "he_b": 0.937689,
+       "gain": 0.013012,
+       "prem_station": 3.002049,
+       "prem_resid": 0.181011,
+       "n_test": 594,
+       "net_cost_a": 0.722588,
+       "net_cost_b": 0.720097
+      },
+      {
+       "pair": "TTN:PNE",
+       "he_a": 0.861131,
+       "he_b": 0.889777,
+       "gain": 0.028645,
+       "prem_station": 3.002049,
+       "prem_resid": 0.300546,
+       "n_test": 586,
+       "net_cost_a": 0.718773,
+       "net_cost_b": 0.737749
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.866434,
+       "he_b": 0.922008,
+       "gain": 0.055574,
+       "prem_station": 3.002049,
+       "prem_resid": 0.081967,
+       "n_test": 581,
+       "net_cost_a": 0.699123,
+       "net_cost_b": 0.715686
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.875536,
+       "he_b": 0.936928,
+       "gain": 0.061392,
+       "prem_station": 3.002049,
+       "prem_resid": 0.385929,
+       "n_test": 553,
+       "net_cost_a": 0.687402,
+       "net_cost_b": 0.742409
+      },
+      {
+       "pair": "TTN:WRI",
+       "he_a": 0.827225,
+       "he_b": 0.873135,
+       "gain": 0.04591,
+       "prem_station": 3.002049,
+       "prem_resid": 0.385929,
+       "n_test": 586,
+       "net_cost_a": 0.696588,
+       "net_cost_b": 0.806067
+      }
+     ]
+    },
+    "m=0.50": {
+     "pooled_median_he_a": 0.80704,
+     "pooled_median_he_b": 0.87493,
+     "pooled_median_gain": 0.061392,
+     "gain_ci": [
+      0.044013,
+      0.074962
+     ],
+     "share_pairs_gain_pos": 1.0,
+     "n_pairs": 37,
+     "pass": false,
+     "descriptive": {
+      "median_net_cost_per_period_a": 1.092508,
+      "median_net_cost_per_period_b": 1.347071,
+      "median_premium_station": 3.442623,
+      "median_premium_resid": 0.0,
+      "median_resid_share_of_premium": 0.0
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.80704,
+       "he_b": 0.863737,
+       "gain": 0.056697,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 588,
+       "net_cost_a": 1.152504,
+       "net_cost_b": 1.159306
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.479213,
+       "he_b": 0.828282,
+       "gain": 0.34907,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 1.174146,
+       "net_cost_b": 1.630668
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.765937,
+       "he_b": 0.833116,
+       "gain": 0.067179,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 558,
+       "net_cost_a": 1.163567,
+       "net_cost_b": 1.30156
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.799752,
+       "he_b": 0.89175,
+       "gain": 0.091997,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 1.174146,
+       "net_cost_b": 1.384848
+      },
+      {
+       "pair": "EWR:MMU",
+       "he_a": 0.755103,
+       "he_b": 0.819571,
+       "gain": 0.064468,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 1.174146,
+       "net_cost_b": 1.130668
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.715232,
+       "he_b": 0.818338,
+       "gain": 0.103106,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 1.174146,
+       "net_cost_b": 1.359765
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.794956,
+       "he_b": 0.904223,
+       "gain": 0.109267,
+       "prem_station": 3.446721,
+       "prem_resid": 0.307377,
+       "n_test": 580,
+       "net_cost_a": 1.134652,
+       "net_cost_b": 1.366167
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.857313,
+       "he_b": 0.885812,
+       "gain": 0.028498,
+       "prem_station": 3.446721,
+       "prem_resid": 0.0,
+       "n_test": 593,
+       "net_cost_a": 1.154984,
+       "net_cost_b": 1.160043
+      },
+      {
+       "pair": "MDW:06C",
+       "he_a": 0.868031,
+       "he_b": 0.926887,
+       "gain": 0.058856,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 1.050531,
+       "net_cost_b": 1.210333
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.841021,
+       "he_b": 0.924537,
+       "gain": 0.083516,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 595,
+       "net_cost_a": 1.039262,
+       "net_cost_b": 1.190522
+      },
+      {
+       "pair": "MDW:GYY",
+       "he_a": 0.841609,
+       "he_b": 0.853652,
+       "gain": 0.012043,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 1.050531,
+       "net_cost_b": 1.347071
+      },
+      {
+       "pair": "MDW:IGQ",
+       "he_a": 0.806809,
+       "he_b": 0.833001,
+       "gain": 0.026192,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 587,
+       "net_cost_a": 1.047393,
+       "net_cost_b": 1.159829
+      },
+      {
+       "pair": "MDW:JOT",
+       "he_a": 0.745921,
+       "he_b": 0.872232,
+       "gain": 0.126311,
+       "prem_station": 3.442623,
+       "prem_resid": 0.20082,
+       "n_test": 535,
+       "net_cost_a": 0.986548,
+       "net_cost_b": 0.835966
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.83493,
+       "he_b": 0.907447,
+       "gain": 0.072517,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 1.050531,
+       "net_cost_b": 0.958274
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.927076,
+       "he_b": 0.944035,
+       "gain": 0.01696,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 607,
+       "net_cost_a": 1.050531,
+       "net_cost_b": 1.230102
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.888799,
+       "he_b": 0.939888,
+       "gain": 0.051089,
+       "prem_station": 3.442623,
+       "prem_resid": 0.0,
+       "n_test": 606,
+       "net_cost_a": 1.046583,
+       "net_cost_b": 1.386517
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.721799,
+       "he_b": 0.784618,
+       "gain": 0.062819,
+       "prem_station": 2.363128,
+       "prem_resid": 0.0,
+       "n_test": 577,
+       "net_cost_a": 0.820667,
+       "net_cost_b": 1.309402
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": 0.616349,
+       "he_b": 0.673414,
+       "gain": 0.057066,
+       "prem_station": 2.363128,
+       "prem_resid": 0.0,
+       "n_test": 531,
+       "net_cost_a": 0.835822,
+       "net_cost_b": 0.845238
+      },
+      {
+       "pair": "MIA:HST",
+       "he_a": 0.669149,
+       "he_b": 0.783622,
+       "gain": 0.114473,
+       "prem_station": 2.363128,
+       "prem_resid": 0.0,
+       "n_test": 567,
+       "net_cost_a": 0.8111,
+       "net_cost_b": 1.44073
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.527083,
+       "he_b": 0.628069,
+       "gain": 0.100986,
+       "prem_station": 2.363128,
+       "prem_resid": 0.413649,
+       "n_test": 533,
+       "net_cost_a": 0.854686,
+       "net_cost_b": 0.870586
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.767812,
+       "he_b": 0.77683,
+       "gain": 0.009018,
+       "prem_station": 2.363128,
+       "prem_resid": 0.0,
+       "n_test": 574,
+       "net_cost_a": 0.835254,
+       "net_cost_b": 0.774278
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.845084,
+       "he_b": 0.87493,
+       "gain": 0.029846,
+       "prem_station": 3.348361,
+       "prem_resid": 0.512295,
+       "n_test": 588,
+       "net_cost_a": 1.069449,
+       "net_cost_b": 1.387867
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.761271,
+       "he_b": 0.844609,
+       "gain": 0.083338,
+       "prem_station": 3.348361,
+       "prem_resid": 0.635246,
+       "n_test": 598,
+       "net_cost_a": 1.092508,
+       "net_cost_b": 1.498657
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.74415,
+       "he_b": 0.875106,
+       "gain": 0.130956,
+       "prem_station": 3.348361,
+       "prem_resid": 0.0,
+       "n_test": 589,
+       "net_cost_a": 1.066527,
+       "net_cost_b": 1.385712
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.850703,
+       "he_b": 0.89055,
+       "gain": 0.039848,
+       "prem_station": 3.348361,
+       "prem_resid": 0.0,
+       "n_test": 579,
+       "net_cost_a": 1.056478,
+       "net_cost_b": 1.419172
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.651149,
+       "he_b": 0.837022,
+       "gain": 0.185873,
+       "prem_station": 3.348361,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 1.092508,
+       "net_cost_b": 1.360066
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": 0.710571,
+       "he_b": 0.790889,
+       "gain": 0.080318,
+       "prem_station": 3.348361,
+       "prem_resid": 0.155738,
+       "n_test": 558,
+       "net_cost_a": 1.056246,
+       "net_cost_b": 1.131339
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.868345,
+       "he_b": 0.899849,
+       "gain": 0.031504,
+       "prem_station": 3.348361,
+       "prem_resid": 0.0,
+       "n_test": 598,
+       "net_cost_a": 1.092508,
+       "net_cost_b": 1.119264
+      },
+      {
+       "pair": "NYC:MMU",
+       "he_a": 0.863724,
+       "he_b": 0.887158,
+       "gain": 0.023435,
+       "prem_station": 3.348361,
+       "prem_resid": 0.528689,
+       "n_test": 598,
+       "net_cost_a": 1.092508,
+       "net_cost_b": 1.358655
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.783323,
+       "he_b": 0.852377,
+       "gain": 0.069054,
+       "prem_station": 3.348361,
+       "prem_resid": 0.344262,
+       "n_test": 593,
+       "net_cost_a": 1.078546,
+       "net_cost_b": 1.217075
+      },
+      {
+       "pair": "TTN:CKZ",
+       "he_a": 0.867186,
+       "he_b": 0.933016,
+       "gain": 0.06583,
+       "prem_station": 3.602459,
+       "prem_resid": 0.0,
+       "n_test": 599,
+       "net_cost_a": 1.311975,
+       "net_cost_b": 1.610806
+      },
+      {
+       "pair": "TTN:DYL",
+       "he_a": 0.8724,
+       "he_b": 0.885098,
+       "gain": 0.012698,
+       "prem_station": 3.602459,
+       "prem_resid": 0.040984,
+       "n_test": 581,
+       "net_cost_a": 1.284042,
+       "net_cost_b": 1.356007
+      },
+      {
+       "pair": "TTN:LOM",
+       "he_a": 0.924677,
+       "he_b": 0.937689,
+       "gain": 0.013012,
+       "prem_station": 3.602459,
+       "prem_resid": 0.217213,
+       "n_test": 594,
+       "net_cost_a": 1.322998,
+       "net_cost_b": 1.356709
+      },
+      {
+       "pair": "TTN:PNE",
+       "he_a": 0.861131,
+       "he_b": 0.889777,
+       "gain": 0.028645,
+       "prem_station": 3.602459,
+       "prem_resid": 0.360656,
+       "n_test": 586,
+       "net_cost_a": 1.319183,
+       "net_cost_b": 1.398268
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.866434,
+       "he_b": 0.922008,
+       "gain": 0.055574,
+       "prem_station": 3.602459,
+       "prem_resid": 0.098361,
+       "n_test": 581,
+       "net_cost_a": 1.299533,
+       "net_cost_b": 1.332489
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.875536,
+       "he_b": 0.936928,
+       "gain": 0.061392,
+       "prem_station": 3.602459,
+       "prem_resid": 0.463115,
+       "n_test": 553,
+       "net_cost_a": 1.287812,
+       "net_cost_b": 1.420004
+      },
+      {
+       "pair": "TTN:WRI",
+       "he_a": 0.827225,
+       "he_b": 0.873135,
+       "gain": 0.04591,
+       "prem_station": 3.602459,
+       "prem_resid": 0.463115,
+       "n_test": 586,
+       "net_cost_a": 1.296998,
+       "net_cost_b": 1.483663
+      }
+     ]
+    }
+   }
+  },
+  "weekly_rain": {
+   "variable": "rain",
+   "unit": "week",
+   "test_units": 86,
+   "train_units": 52,
+   "flags": {
+    "resid_train_mean_le_0": [
+     "EWR:JFK (-0.0012)",
+     "EWR:JRB (-0.0337)",
+     "EWR:NYC (-0.0056)",
+     "MDW:DPA (-0.0494)",
+     "MDW:LOT (-0.0127)",
+     "MDW:ORD (-0.1113)",
+     "MDW:PWK (-0.0400)",
+     "MIA:OPF (-0.0579)",
+     "NYC:FRG (-0.0388)",
+     "NYC:JRB (-0.0281)"
+    ],
+    "no_train_station": [],
+    "no_train_resid": []
+   },
+   "train_units_per_pair": {
+    "EWR:CDW": [
+     52,
+     52
+    ],
+    "EWR:JFK": [
+     52,
+     52
+    ],
+    "EWR:JRB": [
+     52,
+     52
+    ],
+    "EWR:LGA": [
+     52,
+     52
+    ],
+    "EWR:NYC": [
+     52,
+     52
+    ],
+    "EWR:SMQ": [
+     52,
+     52
+    ],
+    "EWR:TEB": [
+     52,
+     52
+    ],
+    "MDW:DPA": [
+     52,
+     52
+    ],
+    "MDW:LOT": [
+     52,
+     52
+    ],
+    "MDW:ORD": [
+     52,
+     52
+    ],
+    "MDW:PWK": [
+     52,
+     52
+    ],
+    "MIA:FLL": [
+     52,
+     52
+    ],
+    "MIA:FXE": [
+     52,
+     52
+    ],
+    "MIA:HWO": [
+     52,
+     52
+    ],
+    "MIA:OPF": [
+     52,
+     52
+    ],
+    "MIA:TMB": [
+     52,
+     52
+    ],
+    "NYC:CDW": [
+     52,
+     52
+    ],
+    "NYC:EWR": [
+     52,
+     52
+    ],
+    "NYC:FRG": [
+     52,
+     52
+    ],
+    "NYC:HPN": [
+     52,
+     52
+    ],
+    "NYC:JFK": [
+     52,
+     52
+    ],
+    "NYC:JRB": [
+     52,
+     52
+    ],
+    "NYC:LGA": [
+     52,
+     52
+    ],
+    "NYC:TEB": [
+     52,
+     52
+    ],
+    "TTN:SMQ": [
+     52,
+     52
+    ],
+    "TTN:VAY": [
+     52,
+     52
+    ]
+   },
+   "resid_train_mean_raw": {
+    "EWR:CDW": 0.0225,
+    "EWR:JFK": -0.001154,
+    "EWR:JRB": -0.033654,
+    "EWR:LGA": 0.019808,
+    "EWR:NYC": -0.005577,
+    "EWR:SMQ": 0.000769,
+    "EWR:TEB": 0.03,
+    "MDW:DPA": -0.049423,
+    "MDW:LOT": -0.012692,
+    "MDW:ORD": -0.111346,
+    "MDW:PWK": -0.04,
+    "MIA:FLL": 0.073846,
+    "MIA:FXE": 0.092692,
+    "MIA:HWO": 0.024808,
+    "MIA:OPF": -0.057885,
+    "MIA:TMB": 0.011154,
+    "NYC:CDW": 0.028077,
+    "NYC:EWR": 0.005577,
+    "NYC:FRG": -0.038846,
+    "NYC:HPN": 0.096731,
+    "NYC:JFK": 0.004423,
+    "NYC:JRB": -0.028077,
+    "NYC:LGA": 0.025385,
+    "NYC:TEB": 0.035577,
+    "TTN:SMQ": 0.114808,
+    "TTN:VAY": 0.03
+   },
+   "cells": {
+    "before_cost": {
+     "pooled_median_he_a": 0.490845,
+     "pooled_median_he_b": 0.807825,
+     "pooled_median_gain": 0.229001,
+     "gain_ci": [
+      0.119184,
+      0.31844
+     ],
+     "share_pairs_gain_pos": 0.961538,
+     "n_pairs": 26,
+     "pass": true,
+     "descriptive": {
+      "median_net_cost_per_period_a": -0.763627,
+      "median_net_cost_per_period_b": -0.757308,
+      "median_premium_station": 0.0,
+      "median_premium_resid": 0.0,
+      "median_resid_share_of_premium": null
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.476841,
+       "he_b": 0.76225,
+       "gain": 0.28541,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": -0.733929,
+       "net_cost_b": -0.704286
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.630183,
+       "he_b": 0.891195,
+       "gain": 0.261012,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.750349,
+       "net_cost_b": -0.737791
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.122175,
+       "he_b": 0.21751,
+       "gain": 0.095334,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.750349,
+       "net_cost_b": -0.658605
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.716857,
+       "he_b": 0.924218,
+       "gain": 0.20736,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.750349,
+       "net_cost_b": -0.719535
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.778178,
+       "he_b": 0.893307,
+       "gain": 0.115129,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.750349,
+       "net_cost_b": -0.715
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.052537,
+       "he_b": 0.7491,
+       "gain": 0.696563,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 83,
+       "net_cost_a": -0.768313,
+       "net_cost_b": -0.747952
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.694288,
+       "he_b": 0.835794,
+       "gain": 0.141506,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 85,
+       "net_cost_a": -0.758941,
+       "net_cost_b": -0.708353
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.717904,
+       "he_b": 0.935457,
+       "gain": 0.217554,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": -0.711786,
+       "net_cost_b": -0.6275
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.786931,
+       "he_b": 0.918113,
+       "gain": 0.131182,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.699419,
+       "net_cost_b": -0.619767
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.665396,
+       "he_b": 0.932483,
+       "gain": 0.267086,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.699419,
+       "net_cost_b": -0.597209
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.302627,
+       "he_b": 0.918863,
+       "gain": 0.616236,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.699419,
+       "net_cost_b": -0.542674
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.336835,
+       "he_b": 0.675152,
+       "gain": 0.338317,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": -0.827262,
+       "net_cost_b": -0.890357
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": -0.834523,
+       "he_b": -0.594075,
+       "gain": 0.240448,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 82,
+       "net_cost_a": -0.85878,
+       "net_cost_b": -0.875
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.131482,
+       "he_b": 0.127759,
+       "gain": -0.003722,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 69,
+       "net_cost_a": -0.73942,
+       "net_cost_b": -0.775217
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.247788,
+       "he_b": 0.598298,
+       "gain": 0.350511,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": -0.777976,
+       "net_cost_b": -0.799881
+      },
+      {
+       "pair": "MIA:TMB",
+       "he_a": 0.118867,
+       "he_b": 0.167471,
+       "gain": 0.048604,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 82,
+       "net_cost_a": -0.80122,
+       "net_cost_b": -0.917073
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.657675,
+       "he_b": 0.898567,
+       "gain": 0.240893,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": -0.7825,
+       "net_cost_b": -0.796905
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.776172,
+       "he_b": 0.892342,
+       "gain": 0.116171,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.803953,
+       "net_cost_b": -0.839302
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.122494,
+       "he_b": 0.684527,
+       "gain": 0.562034,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 81,
+       "net_cost_a": -0.846173,
+       "net_cost_b": -0.751605
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.418426,
+       "he_b": 0.779855,
+       "gain": 0.361429,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 73,
+       "net_cost_a": -0.796986,
+       "net_cost_b": -0.885342
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.677282,
+       "he_b": 0.864324,
+       "gain": 0.187042,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.803953,
+       "net_cost_b": -0.826744
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": -0.178149,
+       "he_b": 0.187059,
+       "gain": 0.365208,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.803953,
+       "net_cost_b": -0.747558
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.884736,
+       "he_b": 0.932591,
+       "gain": 0.047855,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.803953,
+       "net_cost_b": -0.808488
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.78556,
+       "he_b": 0.94973,
+       "gain": 0.164171,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 85,
+       "net_cost_a": -0.813176,
+       "net_cost_b": -0.798
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.428478,
+       "he_b": 0.695804,
+       "gain": 0.267325,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 83,
+       "net_cost_a": -0.732048,
+       "net_cost_b": -0.763012
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.50485,
+       "he_b": 0.69084,
+       "gain": 0.185991,
+       "prem_station": 0.0,
+       "prem_resid": 0.0,
+       "n_test": 75,
+       "net_cost_a": -0.6952,
+       "net_cost_b": -0.831067
+      }
+     ],
+     "matches_eval03_3dp": true
+    },
+    "m=0.00": {
+     "pooled_median_he_a": 0.490845,
+     "pooled_median_he_b": 0.807825,
+     "pooled_median_gain": 0.229001,
+     "gain_ci": [
+      0.119184,
+      0.31844
+     ],
+     "share_pairs_gain_pos": 0.961538,
+     "n_pairs": 26,
+     "pass": true,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.039872,
+      "median_net_cost_per_period_b": 0.087357,
+      "median_premium_station": 0.821635,
+      "median_premium_resid": 0.008365,
+      "median_resid_share_of_premium": 0.008518
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.476841,
+       "he_b": 0.76225,
+       "gain": 0.28541,
+       "prem_station": 0.785,
+       "prem_resid": 0.0225,
+       "n_test": 84,
+       "net_cost_a": 0.051071,
+       "net_cost_b": 0.103214
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.630183,
+       "he_b": 0.891195,
+       "gain": 0.261012,
+       "prem_station": 0.785,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.034651,
+       "net_cost_b": 0.047209
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.122175,
+       "he_b": 0.21751,
+       "gain": 0.095334,
+       "prem_station": 0.785,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.034651,
+       "net_cost_b": 0.126395
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.716857,
+       "he_b": 0.924218,
+       "gain": 0.20736,
+       "prem_station": 0.785,
+       "prem_resid": 0.019808,
+       "n_test": 86,
+       "net_cost_a": 0.034651,
+       "net_cost_b": 0.085273
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.778178,
+       "he_b": 0.893307,
+       "gain": 0.115129,
+       "prem_station": 0.785,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.034651,
+       "net_cost_b": 0.07
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.052537,
+       "he_b": 0.7491,
+       "gain": 0.696563,
+       "prem_station": 0.785,
+       "prem_resid": 0.000769,
+       "n_test": 83,
+       "net_cost_a": 0.016687,
+       "net_cost_b": 0.037817
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.694288,
+       "he_b": 0.835794,
+       "gain": 0.141506,
+       "prem_station": 0.785,
+       "prem_resid": 0.03,
+       "n_test": 85,
+       "net_cost_a": 0.026059,
+       "net_cost_b": 0.106647
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.717904,
+       "he_b": 0.935457,
+       "gain": 0.217554,
+       "prem_station": 0.670192,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": -0.041593,
+       "net_cost_b": 0.042692
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.786931,
+       "he_b": 0.918113,
+       "gain": 0.131182,
+       "prem_station": 0.670192,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.029226,
+       "net_cost_b": 0.050425
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.665396,
+       "he_b": 0.932483,
+       "gain": 0.267086,
+       "prem_station": 0.670192,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.029226,
+       "net_cost_b": 0.072983
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.302627,
+       "he_b": 0.918863,
+       "gain": 0.616236,
+       "prem_station": 0.670192,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": -0.029226,
+       "net_cost_b": 0.127518
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.336835,
+       "he_b": 0.675152,
+       "gain": 0.338317,
+       "prem_station": 1.043077,
+       "prem_resid": 0.073846,
+       "n_test": 84,
+       "net_cost_a": 0.215815,
+       "net_cost_b": 0.226566
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": -0.834523,
+       "he_b": -0.594075,
+       "gain": 0.240448,
+       "prem_station": 1.043077,
+       "prem_resid": 0.092692,
+       "n_test": 82,
+       "net_cost_a": 0.184296,
+       "net_cost_b": 0.260769
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.131482,
+       "he_b": 0.127759,
+       "gain": -0.003722,
+       "prem_station": 1.043077,
+       "prem_resid": 0.024808,
+       "n_test": 69,
+       "net_cost_a": 0.303657,
+       "net_cost_b": 0.292667
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.247788,
+       "he_b": 0.598298,
+       "gain": 0.350511,
+       "prem_station": 1.043077,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.265101,
+       "net_cost_b": 0.243196
+      },
+      {
+       "pair": "MIA:TMB",
+       "he_a": 0.118867,
+       "he_b": 0.167471,
+       "gain": 0.048604,
+       "prem_station": 1.043077,
+       "prem_resid": 0.011154,
+       "n_test": 82,
+       "net_cost_a": 0.241857,
+       "net_cost_b": 0.137158
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.657675,
+       "he_b": 0.898567,
+       "gain": 0.240893,
+       "prem_station": 0.858269,
+       "prem_resid": 0.028077,
+       "n_test": 84,
+       "net_cost_a": 0.075769,
+       "net_cost_b": 0.089441
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.776172,
+       "he_b": 0.892342,
+       "gain": 0.116171,
+       "prem_station": 0.858269,
+       "prem_resid": 0.005577,
+       "n_test": 86,
+       "net_cost_a": 0.054316,
+       "net_cost_b": 0.024544
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.122494,
+       "he_b": 0.684527,
+       "gain": 0.562034,
+       "prem_station": 0.858269,
+       "prem_resid": 0.0,
+       "n_test": 81,
+       "net_cost_a": 0.012096,
+       "net_cost_b": 0.106664
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.418426,
+       "he_b": 0.779855,
+       "gain": 0.361429,
+       "prem_station": 0.858269,
+       "prem_resid": 0.096731,
+       "n_test": 73,
+       "net_cost_a": 0.061283,
+       "net_cost_b": 0.069658
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.677282,
+       "he_b": 0.864324,
+       "gain": 0.187042,
+       "prem_station": 0.858269,
+       "prem_resid": 0.004423,
+       "n_test": 86,
+       "net_cost_a": 0.054316,
+       "net_cost_b": 0.035948
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": -0.178149,
+       "he_b": 0.187059,
+       "gain": 0.365208,
+       "prem_station": 0.858269,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.054316,
+       "net_cost_b": 0.110711
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.884736,
+       "he_b": 0.932591,
+       "gain": 0.047855,
+       "prem_station": 0.858269,
+       "prem_resid": 0.025385,
+       "n_test": 86,
+       "net_cost_a": 0.054316,
+       "net_cost_b": 0.075165
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.78556,
+       "he_b": 0.94973,
+       "gain": 0.164171,
+       "prem_station": 0.858269,
+       "prem_resid": 0.035577,
+       "n_test": 85,
+       "net_cost_a": 0.045093,
+       "net_cost_b": 0.095846
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.428478,
+       "he_b": 0.695804,
+       "gain": 0.267325,
+       "prem_station": 0.717115,
+       "prem_resid": 0.114808,
+       "n_test": 83,
+       "net_cost_a": -0.014933,
+       "net_cost_b": 0.068911
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.50485,
+       "he_b": 0.69084,
+       "gain": 0.185991,
+       "prem_station": 0.717115,
+       "prem_resid": 0.03,
+       "n_test": 75,
+       "net_cost_a": 0.021915,
+       "net_cost_b": -0.083951
+      }
+     ]
+    },
+    "m=0.10": {
+     "pooled_median_he_a": 0.490845,
+     "pooled_median_he_b": 0.807825,
+     "pooled_median_gain": 0.229001,
+     "gain_ci": [
+      0.119184,
+      0.31844
+     ],
+     "share_pairs_gain_pos": 0.961538,
+     "n_pairs": 26,
+     "pass": true,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.121361,
+      "median_net_cost_per_period_b": 0.171915,
+      "median_premium_station": 0.903798,
+      "median_premium_resid": 0.009202,
+      "median_resid_share_of_premium": 0.008518
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.476841,
+       "he_b": 0.76225,
+       "gain": 0.28541,
+       "prem_station": 0.8635,
+       "prem_resid": 0.02475,
+       "n_test": 84,
+       "net_cost_a": 0.129571,
+       "net_cost_b": 0.183964
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.630183,
+       "he_b": 0.891195,
+       "gain": 0.261012,
+       "prem_station": 0.8635,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.113151,
+       "net_cost_b": 0.125709
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.122175,
+       "he_b": 0.21751,
+       "gain": 0.095334,
+       "prem_station": 0.8635,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.113151,
+       "net_cost_b": 0.204895
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.716857,
+       "he_b": 0.924218,
+       "gain": 0.20736,
+       "prem_station": 0.8635,
+       "prem_resid": 0.021788,
+       "n_test": 86,
+       "net_cost_a": 0.113151,
+       "net_cost_b": 0.165754
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.778178,
+       "he_b": 0.893307,
+       "gain": 0.115129,
+       "prem_station": 0.8635,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.113151,
+       "net_cost_b": 0.1485
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.052537,
+       "he_b": 0.7491,
+       "gain": 0.696563,
+       "prem_station": 0.8635,
+       "prem_resid": 0.000846,
+       "n_test": 83,
+       "net_cost_a": 0.095187,
+       "net_cost_b": 0.116394
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.694288,
+       "he_b": 0.835794,
+       "gain": 0.141506,
+       "prem_station": 0.8635,
+       "prem_resid": 0.033,
+       "n_test": 85,
+       "net_cost_a": 0.104559,
+       "net_cost_b": 0.188147
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.717904,
+       "he_b": 0.935457,
+       "gain": 0.217554,
+       "prem_station": 0.737212,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.025426,
+       "net_cost_b": 0.109712
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.786931,
+       "he_b": 0.918113,
+       "gain": 0.131182,
+       "prem_station": 0.737212,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.037793,
+       "net_cost_b": 0.117444
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.665396,
+       "he_b": 0.932483,
+       "gain": 0.267086,
+       "prem_station": 0.737212,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.037793,
+       "net_cost_b": 0.140002
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.302627,
+       "he_b": 0.918863,
+       "gain": 0.616236,
+       "prem_station": 0.737212,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.037793,
+       "net_cost_b": 0.194537
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.336835,
+       "he_b": 0.675152,
+       "gain": 0.338317,
+       "prem_station": 1.147385,
+       "prem_resid": 0.081231,
+       "n_test": 84,
+       "net_cost_a": 0.320123,
+       "net_cost_b": 0.338258
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": -0.834523,
+       "he_b": -0.594075,
+       "gain": 0.240448,
+       "prem_station": 1.147385,
+       "prem_resid": 0.101962,
+       "n_test": 82,
+       "net_cost_a": 0.288604,
+       "net_cost_b": 0.374346
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.131482,
+       "he_b": 0.127759,
+       "gain": -0.003722,
+       "prem_station": 1.147385,
+       "prem_resid": 0.027288,
+       "n_test": 69,
+       "net_cost_a": 0.407964,
+       "net_cost_b": 0.399456
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.247788,
+       "he_b": 0.598298,
+       "gain": 0.350511,
+       "prem_station": 1.147385,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.369408,
+       "net_cost_b": 0.347504
+      },
+      {
+       "pair": "MIA:TMB",
+       "he_a": 0.118867,
+       "he_b": 0.167471,
+       "gain": 0.048604,
+       "prem_station": 1.147385,
+       "prem_resid": 0.012269,
+       "n_test": 82,
+       "net_cost_a": 0.346165,
+       "net_cost_b": 0.242581
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.657675,
+       "he_b": 0.898567,
+       "gain": 0.240893,
+       "prem_station": 0.944096,
+       "prem_resid": 0.030885,
+       "n_test": 84,
+       "net_cost_a": 0.161596,
+       "net_cost_b": 0.178076
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.776172,
+       "he_b": 0.892342,
+       "gain": 0.116171,
+       "prem_station": 0.944096,
+       "prem_resid": 0.006135,
+       "n_test": 86,
+       "net_cost_a": 0.140143,
+       "net_cost_b": 0.110928
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.122494,
+       "he_b": 0.684527,
+       "gain": 0.562034,
+       "prem_station": 0.944096,
+       "prem_resid": 0.0,
+       "n_test": 81,
+       "net_cost_a": 0.097923,
+       "net_cost_b": 0.192491
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.418426,
+       "he_b": 0.779855,
+       "gain": 0.361429,
+       "prem_station": 0.944096,
+       "prem_resid": 0.106404,
+       "n_test": 73,
+       "net_cost_a": 0.14711,
+       "net_cost_b": 0.165158
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.677282,
+       "he_b": 0.864324,
+       "gain": 0.187042,
+       "prem_station": 0.944096,
+       "prem_resid": 0.004865,
+       "n_test": 86,
+       "net_cost_a": 0.140143,
+       "net_cost_b": 0.122217
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": -0.178149,
+       "he_b": 0.187059,
+       "gain": 0.365208,
+       "prem_station": 0.944096,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.140143,
+       "net_cost_b": 0.196538
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.884736,
+       "he_b": 0.932591,
+       "gain": 0.047855,
+       "prem_station": 0.944096,
+       "prem_resid": 0.027923,
+       "n_test": 86,
+       "net_cost_a": 0.140143,
+       "net_cost_b": 0.163531
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.78556,
+       "he_b": 0.94973,
+       "gain": 0.164171,
+       "prem_station": 0.944096,
+       "prem_resid": 0.039135,
+       "n_test": 85,
+       "net_cost_a": 0.13092,
+       "net_cost_b": 0.185231
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.428478,
+       "he_b": 0.695804,
+       "gain": 0.267325,
+       "prem_station": 0.788827,
+       "prem_resid": 0.126288,
+       "n_test": 83,
+       "net_cost_a": 0.056779,
+       "net_cost_b": 0.152103
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.50485,
+       "he_b": 0.69084,
+       "gain": 0.185991,
+       "prem_station": 0.788827,
+       "prem_resid": 0.033,
+       "n_test": 75,
+       "net_cost_a": 0.093627,
+       "net_cost_b": -0.00924
+      }
+     ]
+    },
+    "m=0.25": {
+     "pooled_median_he_a": 0.490845,
+     "pooled_median_he_b": 0.807825,
+     "pooled_median_gain": 0.229001,
+     "gain_ci": [
+      0.119184,
+      0.31844
+     ],
+     "share_pairs_gain_pos": 0.961538,
+     "n_pairs": 26,
+     "pass": true,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.239111,
+      "median_net_cost_per_period_b": 0.300584,
+      "median_premium_station": 1.027043,
+      "median_premium_resid": 0.010457,
+      "median_resid_share_of_premium": 0.008518
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.476841,
+       "he_b": 0.76225,
+       "gain": 0.28541,
+       "prem_station": 0.98125,
+       "prem_resid": 0.028125,
+       "n_test": 84,
+       "net_cost_a": 0.247321,
+       "net_cost_b": 0.305089
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.630183,
+       "he_b": 0.891195,
+       "gain": 0.261012,
+       "prem_station": 0.98125,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.230901,
+       "net_cost_b": 0.243459
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.122175,
+       "he_b": 0.21751,
+       "gain": 0.095334,
+       "prem_station": 0.98125,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.230901,
+       "net_cost_b": 0.322645
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.716857,
+       "he_b": 0.924218,
+       "gain": 0.20736,
+       "prem_station": 0.98125,
+       "prem_resid": 0.02476,
+       "n_test": 86,
+       "net_cost_a": 0.230901,
+       "net_cost_b": 0.286475
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.778178,
+       "he_b": 0.893307,
+       "gain": 0.115129,
+       "prem_station": 0.98125,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.230901,
+       "net_cost_b": 0.26625
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.052537,
+       "he_b": 0.7491,
+       "gain": 0.696563,
+       "prem_station": 0.98125,
+       "prem_resid": 0.000962,
+       "n_test": 83,
+       "net_cost_a": 0.212937,
+       "net_cost_b": 0.23426
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.694288,
+       "he_b": 0.835794,
+       "gain": 0.141506,
+       "prem_station": 0.98125,
+       "prem_resid": 0.0375,
+       "n_test": 85,
+       "net_cost_a": 0.222309,
+       "net_cost_b": 0.310397
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.717904,
+       "he_b": 0.935457,
+       "gain": 0.217554,
+       "prem_station": 0.83774,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.125955,
+       "net_cost_b": 0.21024
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.786931,
+       "he_b": 0.918113,
+       "gain": 0.131182,
+       "prem_station": 0.83774,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.138322,
+       "net_cost_b": 0.217973
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.665396,
+       "he_b": 0.932483,
+       "gain": 0.267086,
+       "prem_station": 0.83774,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.138322,
+       "net_cost_b": 0.240531
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.302627,
+       "he_b": 0.918863,
+       "gain": 0.616236,
+       "prem_station": 0.83774,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.138322,
+       "net_cost_b": 0.295066
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.336835,
+       "he_b": 0.675152,
+       "gain": 0.338317,
+       "prem_station": 1.303846,
+       "prem_resid": 0.092308,
+       "n_test": 84,
+       "net_cost_a": 0.476584,
+       "net_cost_b": 0.505797
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": -0.834523,
+       "he_b": -0.594075,
+       "gain": 0.240448,
+       "prem_station": 1.303846,
+       "prem_resid": 0.115865,
+       "n_test": 82,
+       "net_cost_a": 0.445066,
+       "net_cost_b": 0.544712
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.131482,
+       "he_b": 0.127759,
+       "gain": -0.003722,
+       "prem_station": 1.303846,
+       "prem_resid": 0.03101,
+       "n_test": 69,
+       "net_cost_a": 0.564426,
+       "net_cost_b": 0.559638
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.247788,
+       "he_b": 0.598298,
+       "gain": 0.350511,
+       "prem_station": 1.303846,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.52587,
+       "net_cost_b": 0.503965
+      },
+      {
+       "pair": "MIA:TMB",
+       "he_a": 0.118867,
+       "he_b": 0.167471,
+       "gain": 0.048604,
+       "prem_station": 1.303846,
+       "prem_resid": 0.013942,
+       "n_test": 82,
+       "net_cost_a": 0.502627,
+       "net_cost_b": 0.400715
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.657675,
+       "he_b": 0.898567,
+       "gain": 0.240893,
+       "prem_station": 1.072837,
+       "prem_resid": 0.035096,
+       "n_test": 84,
+       "net_cost_a": 0.290337,
+       "net_cost_b": 0.311028
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.776172,
+       "he_b": 0.892342,
+       "gain": 0.116171,
+       "prem_station": 1.072837,
+       "prem_resid": 0.006971,
+       "n_test": 86,
+       "net_cost_a": 0.268883,
+       "net_cost_b": 0.240505
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.122494,
+       "he_b": 0.684527,
+       "gain": 0.562034,
+       "prem_station": 1.072837,
+       "prem_resid": 0.0,
+       "n_test": 81,
+       "net_cost_a": 0.226664,
+       "net_cost_b": 0.321232
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.418426,
+       "he_b": 0.779855,
+       "gain": 0.361429,
+       "prem_station": 1.072837,
+       "prem_resid": 0.120913,
+       "n_test": 73,
+       "net_cost_a": 0.27585,
+       "net_cost_b": 0.308408
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.677282,
+       "he_b": 0.864324,
+       "gain": 0.187042,
+       "prem_station": 1.072837,
+       "prem_resid": 0.005529,
+       "n_test": 86,
+       "net_cost_a": 0.268883,
+       "net_cost_b": 0.251621
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": -0.178149,
+       "he_b": 0.187059,
+       "gain": 0.365208,
+       "prem_station": 1.072837,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.268883,
+       "net_cost_b": 0.325278
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.884736,
+       "he_b": 0.932591,
+       "gain": 0.047855,
+       "prem_station": 1.072837,
+       "prem_resid": 0.031731,
+       "n_test": 86,
+       "net_cost_a": 0.268883,
+       "net_cost_b": 0.296079
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.78556,
+       "he_b": 0.94973,
+       "gain": 0.164171,
+       "prem_station": 1.072837,
+       "prem_resid": 0.044471,
+       "n_test": 85,
+       "net_cost_a": 0.25966,
+       "net_cost_b": 0.319308
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.428478,
+       "he_b": 0.695804,
+       "gain": 0.267325,
+       "prem_station": 0.896394,
+       "prem_resid": 0.14351,
+       "n_test": 83,
+       "net_cost_a": 0.164346,
+       "net_cost_b": 0.276892
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.50485,
+       "he_b": 0.69084,
+       "gain": 0.185991,
+       "prem_station": 0.896394,
+       "prem_resid": 0.0375,
+       "n_test": 75,
+       "net_cost_a": 0.201194,
+       "net_cost_b": 0.102828
+      }
+     ]
+    },
+    "m=0.50": {
+     "pooled_median_he_a": 0.490845,
+     "pooled_median_he_b": 0.807825,
+     "pooled_median_gain": 0.229001,
+     "gain_ci": [
+      0.119184,
+      0.31844
+     ],
+     "share_pairs_gain_pos": 0.961538,
+     "n_pairs": 26,
+     "pass": true,
+     "descriptive": {
+      "median_net_cost_per_period_a": 0.442401,
+      "median_net_cost_per_period_b": 0.510556,
+      "median_premium_station": 1.232452,
+      "median_premium_resid": 0.012548,
+      "median_resid_share_of_premium": 0.008518
+     },
+     "max_abs_he_diff_vs_before_cost": 0.0,
+     "pairs": [
+      {
+       "pair": "EWR:CDW",
+       "he_a": 0.476841,
+       "he_b": 0.76225,
+       "gain": 0.28541,
+       "prem_station": 1.1775,
+       "prem_resid": 0.03375,
+       "n_test": 84,
+       "net_cost_a": 0.443571,
+       "net_cost_b": 0.506964
+      },
+      {
+       "pair": "EWR:JFK",
+       "he_a": 0.630183,
+       "he_b": 0.891195,
+       "gain": 0.261012,
+       "prem_station": 1.1775,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.427151,
+       "net_cost_b": 0.439709
+      },
+      {
+       "pair": "EWR:JRB",
+       "he_a": 0.122175,
+       "he_b": 0.21751,
+       "gain": 0.095334,
+       "prem_station": 1.1775,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.427151,
+       "net_cost_b": 0.518895
+      },
+      {
+       "pair": "EWR:LGA",
+       "he_a": 0.716857,
+       "he_b": 0.924218,
+       "gain": 0.20736,
+       "prem_station": 1.1775,
+       "prem_resid": 0.029712,
+       "n_test": 86,
+       "net_cost_a": 0.427151,
+       "net_cost_b": 0.487677
+      },
+      {
+       "pair": "EWR:NYC",
+       "he_a": 0.778178,
+       "he_b": 0.893307,
+       "gain": 0.115129,
+       "prem_station": 1.1775,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.427151,
+       "net_cost_b": 0.4625
+      },
+      {
+       "pair": "EWR:SMQ",
+       "he_a": 0.052537,
+       "he_b": 0.7491,
+       "gain": 0.696563,
+       "prem_station": 1.1775,
+       "prem_resid": 0.001154,
+       "n_test": 83,
+       "net_cost_a": 0.409187,
+       "net_cost_b": 0.430702
+      },
+      {
+       "pair": "EWR:TEB",
+       "he_a": 0.694288,
+       "he_b": 0.835794,
+       "gain": 0.141506,
+       "prem_station": 1.1775,
+       "prem_resid": 0.045,
+       "n_test": 85,
+       "net_cost_a": 0.418559,
+       "net_cost_b": 0.514147
+      },
+      {
+       "pair": "MDW:DPA",
+       "he_a": 0.717904,
+       "he_b": 0.935457,
+       "gain": 0.217554,
+       "prem_station": 1.005288,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.293503,
+       "net_cost_b": 0.377788
+      },
+      {
+       "pair": "MDW:LOT",
+       "he_a": 0.786931,
+       "he_b": 0.918113,
+       "gain": 0.131182,
+       "prem_station": 1.005288,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.30587,
+       "net_cost_b": 0.385521
+      },
+      {
+       "pair": "MDW:ORD",
+       "he_a": 0.665396,
+       "he_b": 0.932483,
+       "gain": 0.267086,
+       "prem_station": 1.005288,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.30587,
+       "net_cost_b": 0.408079
+      },
+      {
+       "pair": "MDW:PWK",
+       "he_a": 0.302627,
+       "he_b": 0.918863,
+       "gain": 0.616236,
+       "prem_station": 1.005288,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.30587,
+       "net_cost_b": 0.462614
+      },
+      {
+       "pair": "MIA:FLL",
+       "he_a": 0.336835,
+       "he_b": 0.675152,
+       "gain": 0.338317,
+       "prem_station": 1.564615,
+       "prem_resid": 0.110769,
+       "n_test": 84,
+       "net_cost_a": 0.737353,
+       "net_cost_b": 0.785027
+      },
+      {
+       "pair": "MIA:FXE",
+       "he_a": -0.834523,
+       "he_b": -0.594075,
+       "gain": 0.240448,
+       "prem_station": 1.564615,
+       "prem_resid": 0.139038,
+       "n_test": 82,
+       "net_cost_a": 0.705835,
+       "net_cost_b": 0.828654
+      },
+      {
+       "pair": "MIA:HWO",
+       "he_a": 0.131482,
+       "he_b": 0.127759,
+       "gain": -0.003722,
+       "prem_station": 1.564615,
+       "prem_resid": 0.037212,
+       "n_test": 69,
+       "net_cost_a": 0.825195,
+       "net_cost_b": 0.82661
+      },
+      {
+       "pair": "MIA:OPF",
+       "he_a": 0.247788,
+       "he_b": 0.598298,
+       "gain": 0.350511,
+       "prem_station": 1.564615,
+       "prem_resid": 0.0,
+       "n_test": 84,
+       "net_cost_a": 0.786639,
+       "net_cost_b": 0.764734
+      },
+      {
+       "pair": "MIA:TMB",
+       "he_a": 0.118867,
+       "he_b": 0.167471,
+       "gain": 0.048604,
+       "prem_station": 1.564615,
+       "prem_resid": 0.016731,
+       "n_test": 82,
+       "net_cost_a": 0.763396,
+       "net_cost_b": 0.664273
+      },
+      {
+       "pair": "NYC:CDW",
+       "he_a": 0.657675,
+       "he_b": 0.898567,
+       "gain": 0.240893,
+       "prem_station": 1.287404,
+       "prem_resid": 0.042115,
+       "n_test": 84,
+       "net_cost_a": 0.504904,
+       "net_cost_b": 0.532614
+      },
+      {
+       "pair": "NYC:EWR",
+       "he_a": 0.776172,
+       "he_b": 0.892342,
+       "gain": 0.116171,
+       "prem_station": 1.287404,
+       "prem_resid": 0.008365,
+       "n_test": 86,
+       "net_cost_a": 0.48345,
+       "net_cost_b": 0.456467
+      },
+      {
+       "pair": "NYC:FRG",
+       "he_a": 0.122494,
+       "he_b": 0.684527,
+       "gain": 0.562034,
+       "prem_station": 1.287404,
+       "prem_resid": 0.0,
+       "n_test": 81,
+       "net_cost_a": 0.441231,
+       "net_cost_b": 0.535799
+      },
+      {
+       "pair": "NYC:HPN",
+       "he_a": 0.418426,
+       "he_b": 0.779855,
+       "gain": 0.361429,
+       "prem_station": 1.287404,
+       "prem_resid": 0.145096,
+       "n_test": 73,
+       "net_cost_a": 0.490418,
+       "net_cost_b": 0.547158
+      },
+      {
+       "pair": "NYC:JFK",
+       "he_a": 0.677282,
+       "he_b": 0.864324,
+       "gain": 0.187042,
+       "prem_station": 1.287404,
+       "prem_resid": 0.006635,
+       "n_test": 86,
+       "net_cost_a": 0.48345,
+       "net_cost_b": 0.467294
+      },
+      {
+       "pair": "NYC:JRB",
+       "he_a": -0.178149,
+       "he_b": 0.187059,
+       "gain": 0.365208,
+       "prem_station": 1.287404,
+       "prem_resid": 0.0,
+       "n_test": 86,
+       "net_cost_a": 0.48345,
+       "net_cost_b": 0.539846
+      },
+      {
+       "pair": "NYC:LGA",
+       "he_a": 0.884736,
+       "he_b": 0.932591,
+       "gain": 0.047855,
+       "prem_station": 1.287404,
+       "prem_resid": 0.038077,
+       "n_test": 86,
+       "net_cost_a": 0.48345,
+       "net_cost_b": 0.516992
+      },
+      {
+       "pair": "NYC:TEB",
+       "he_a": 0.78556,
+       "he_b": 0.94973,
+       "gain": 0.164171,
+       "prem_station": 1.287404,
+       "prem_resid": 0.053365,
+       "n_test": 85,
+       "net_cost_a": 0.474227,
+       "net_cost_b": 0.542769
+      },
+      {
+       "pair": "TTN:SMQ",
+       "he_a": 0.428478,
+       "he_b": 0.695804,
+       "gain": 0.267325,
+       "prem_station": 1.075673,
+       "prem_resid": 0.172212,
+       "n_test": 83,
+       "net_cost_a": 0.343625,
+       "net_cost_b": 0.484873
+      },
+      {
+       "pair": "TTN:VAY",
+       "he_a": 0.50485,
+       "he_b": 0.69084,
+       "gain": 0.185991,
+       "prem_station": 1.075673,
+       "prem_resid": 0.045,
+       "n_test": 75,
+       "net_cost_a": 0.380473,
+       "net_cost_b": 0.289606
+      }
+     ]
+    }
+   }
+  }
+ }
+}

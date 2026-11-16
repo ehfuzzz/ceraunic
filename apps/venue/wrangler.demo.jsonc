@@ -1,0 +1,21 @@
+// Cloudflare static assets for the public venue demo (replay on past weather).
+// Deployed with the owner's go on 2026-11-11 and updated 2026-11-12: https://ceraunic-venue-demo.ehfaz-zoha.workers.dev
+//
+// - New project name, `ceraunic-venue-demo`: it cannot replace any existing Worker, Pages project or address.
+// - No `routes`, no `route`, no custom domain: the only address it can get is the free
+//   https://ceraunic-venue-demo.<account subdomain>.workers.dev one, which is new.
+// - No `main`: assets only, no server code. The folder is built by `node tools/build-static.mjs`.
+//
+// Redeploy (needs the owner's go each time it changes what the public sees):
+//   cd apps/venue && node tools/build-static.mjs && npx wrangler deploy --config wrangler.demo.jsonc
+{
+  "name": "ceraunic-venue-demo",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist-demo",
+    "not_found_handling": "none",
+    "html_handling": "auto-trailing-slash"
+  }
+}

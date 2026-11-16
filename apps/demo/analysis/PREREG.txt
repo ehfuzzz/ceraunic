@@ -1,0 +1,11 @@
+Written before any number was produced (project rule). Simulated prices only, nothing live.
+Lines: per city/hazard/month, set from years of the opposite parity to the test year (even vs odd). Target p 10% or 25%.
+Keep a line only if priced p is 2%-60%.
+Prices: priceAt, which leaves out the window's own year. Forward check: price from 2015-2019, test 2020-2025.
+Sale: best ask from quoteRFQ at $10k size. Fee goes to the venue, not the maker.
+Book: about 40 open contracts of equal $1 payout, sold 7/14/30/60 days before the window, weekly flow.
+Pass bar for a leverage tier on a 5-city book, base case AND moderate forecast stress, with the ramp used:
+  14-day wipe under 1%, 90-day wipe under 5%, vault shortfall mean under $0.10 and 95th percentile under $0.50 per $100 worst case.
+  Worst single-city book is reported, and needs a concentration cap if it fails.
+Instalment pass bar: option value after add-on or deposit under 5% of premium, moderate stress.
+Forecast stress is an assumption, not measured: R2 0.15 at 15 days out and 0.40 at 7 days out (moderate), 0.30 and 0.70 (severe).

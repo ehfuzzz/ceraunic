@@ -49,4 +49,6 @@ Then the legal route. A weather payout with no proof of loss is a swap under US 
 - The residual contract design and the geography numbers are **pending Phase 3**.
 - No customers, nothing on testnet or mainnet, the legal route unresolved, and "cheaper than a bespoke contract" never measured (EVAL §11).
 
+**What we own.** The paper, the evaluation set and the basis-risk tables are the standard anyone pricing this kind of cover has to beat. The pricing engine on top of them can be swapped out.
+
 **What the money buys.** We're raising a pre-seed of roughly $500k to $1.5M (M14 §7). The first dollars go to what could kill this: counsel's written answer on the swap-or-insurance fork and the open auction, and a pilot with real sales from 10 to 40 weather-exposed shops, with the test written down before we see a number. After that: re-running the price and depth numbers on our own recorded order books, audits, testnet, and mainnet only once the counsel gates in M15 §7 are met. If the legal answer or the pilot comes back badly, we'll know within a year.

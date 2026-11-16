@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/ehfuzzz/Desktop/weather-insurance/.planning/pricing/run_book_sn.py", line 14, in <module>
+    arm = sys.argv[1]; assert arm in ("SN", "SN21") and (arm == "SN21") == (core.SH == 21)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+PEAK-RSS-MB 4 limit 1400 rc 1

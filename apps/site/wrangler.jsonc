@@ -1,0 +1,11 @@
+{
+  "name": "ceraunic",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "kv_namespaces": [{ "binding": "REQUESTS", "id": "local-preview-replace-before-deploy" }],
+  "routes": [
+    { "pattern": "ceraunic.com/*", "zone_name": "ceraunic.com" },
+    { "pattern": "www.ceraunic.com", "custom_domain": true }
+  ]
+}

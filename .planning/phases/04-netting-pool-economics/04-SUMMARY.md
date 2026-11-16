@@ -1,6 +1,6 @@
 # Phase 4 summary: netting and pool economics (EVAL-04 / EVAL-05)
 
-Run 2026-09-30 13:31Z-13:49Z worker. PREREG frozen at 13:26:00Z, before any number (priors sha256 7c5de5b1...). Reproduce with `uv run python scripts/eval04.py --all` (about 30 s, deterministic).
+Run 2026-09-30 13:31Z-13:49Z by an opus55-high worker. PREREG frozen at 13:26:00Z, before any number (priors sha256 7c5de5b1...). Reproduce with `uv run python scripts/eval04.py --all` (about 30 s, deterministic).
 
 ## Verdicts
 | ID | Result | Verdict |

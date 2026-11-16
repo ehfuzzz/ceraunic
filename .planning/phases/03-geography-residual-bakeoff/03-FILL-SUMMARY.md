@@ -1,4 +1,4 @@
-# Phase 3 fill pass (worker, 2026-09-30)
+# Phase 3 fill pass (opus55-medium worker, 2026-09-30)
 
 *Note 2026-10-02: this is the record of the 2026-09-30 pass. The "19 of 26" and "+0.094" figures below were right then; the PRISM re-pull changed them (26 of 26, +0.229, G1-P vs R-A +0.112). See `03-REPULL-SUMMARY.md`.*
 

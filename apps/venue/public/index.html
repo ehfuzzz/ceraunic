@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-theme="ceraunic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- venue-mode: "auto" asks the page's own server; the static demo build writes "static" and runs the engine in the page. -->
+<meta name="venue-mode" content="auto">
+<title>Ceraunic testnet</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="tips.css">
+<script type="module" src="boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to the page</a>
+<header class="topbar" id="topbar">
+  <p class="simline" id="simline" role="note"><span id="simline-text"></span><span class="simline-date" id="simline-date" hidden></span><button type="button" class="linkbtn" id="guide-open" hidden>Guide</button></p>
+  <div class="bar">
+    <a class="brand" href="#/markets" aria-label="Ceraunic, markets">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 2 5 13.5h6L9.5 22 19 9.5h-6.2z"/></svg>
+      <span>Ceraunic</span>
+      <span class="net-mark" id="net-mark">testnet</span>
+    </a>
+    <div class="tools">
+      <form class="acct" id="acct-form" hidden>
+        <label for="acct">Account</label>
+        <input id="acct" list="acct-presets" autocomplete="off" spellcheck="false" size="9">
+        <datalist id="acct-presets"><option value="alice"><option value="bob"><option value="investor-1"><option value="company"></datalist>
+      </form>
+      <button type="button" class="addr num" id="addr" hidden></button>
+      <span class="wallet num" id="wallet" title="Balance">–</span>
+      <button type="button" class="btn" id="faucet">Get test tokens</button>
+      <button type="button" class="btn" id="more-btn" popovertarget="more-menu" aria-haspopup="true">More <span aria-hidden="true">▾</span></button>
+    </div>
+  </div>
+</header>
+<div class="bar-note" id="bar-note">
+  <p class="msg" id="bar-msg" role="status" aria-live="polite"></p>
+  <button type="button" class="linkbtn" id="bar-msg-close" aria-label="Dismiss this message">Dismiss</button>
+</div>
+<div class="more-menu" id="more-menu" popover aria-label="More">
+  <nav class="menu-links" aria-label="More">
+    <a href="#/positions" data-route="positions">Positions</a>
+    <a href="#/vault" data-route="vault">Vault</a>
+    <p class="menu-k">Advanced</p>
+    <a href="#/maker" data-route="maker" id="menu-maker">Maker desk</a>
+    <a href="#/activity" data-route="activity">Activity</a>
+    <a href="#/stats" data-route="stats">Stats</a>
+  </nav>
+  <div class="menu-row"><span class="menu-k">Look</span>
+    <div class="seg seg-sm" role="group" aria-label="Look" id="look">
+      <button type="button" data-look="ceraunic" aria-pressed="true">Ceraunic</button>
+      <button type="button" data-look="dark" aria-pressed="false">Dark</button>
+    </div>
+  </div>
+  <section class="menu-replay" id="menu-replay" aria-label="Replay clock" hidden>
+    <p class="menu-k">Replay clock</p>
+    <p class="menu-date">Simulated date <b class="num" id="simdate">–</b></p>
+    <div class="menu-row">
+      <label class="sr-only" for="step">Move by</label>
+      <select id="step">
+        <option value="1">1 day</option>
+        <option value="7">1 week</option>
+        <option value="30">1 month</option>
+        <option value="91">1 season</option>
+      </select>
+      <button type="button" class="btn sm" id="advance">Move time forward</button>
+    </div>
+    <button type="button" class="btn sm" id="reset">Reset</button>
+    <p class="hint demo-line" id="demo-line" hidden>Demo build: prices come from past daily weather only. Forecast and hourly features are switched off here.</p>
+  </section>
+</div>
+<main id="view" tabindex="-1"><p class="state state-loading" id="boot-note">Loading…</p></main>
+<footer class="foot" id="foot" hidden>
+  <p>Testnet. Test tokens have no value. Balances carry over when the testnet is upgraded.</p>
+  <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSd3WaOoixpU4ExlAcHeBkQqiKN33MvoRGfBcFtEBit-tt9rwQ/viewform" target="_blank" rel="noopener">Tell us what you think</a> (a short form, 2 minutes).</p>
+  <p>Weather data: NASA Langley Research Center POWER project, funded through the NASA Earth Science Division.</p>
+</footer>
+<p class="load-note" id="load-note" role="status" aria-live="polite" hidden></p>
+<dialog id="settle-dialog" aria-labelledby="settle-title">
+  <form method="dialog">
+    <h2 id="settle-title">The clock moved</h2>
+    <div id="settle-body"></div>
+    <button class="btn primary" value="ok" autofocus>OK</button>
+  </form>
+</dialog>
+</body>
+</html>

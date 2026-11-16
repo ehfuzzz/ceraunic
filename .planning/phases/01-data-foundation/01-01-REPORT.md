@@ -21,7 +21,7 @@ Status: complete. One small deviation and one missing dataset (below). No OBJECT
 | data/raw/nclimgrid/ncdd-2026{07,08,09}-version.txt | 224 / 224 / 222 | see manifest |
 | data/cache/ins2/cells.npz | 203,088 | 15c994c5bd0fde4250239705909a4186 |
 
-The nc md5s match the ones recorded in ins2 DATA.md. Found only in `~/hl-mm-wt/ins2/var/ins2/` (not in corpus-fix or hl-mm); that worktree is the sole holder.
+The nc md5s match the ones recorded in ins2 DATA.md. Found only in `/Users/ehfuzzz/Desktop/hl-mm-wt/ins2/var/ins2/` (not in corpus-fix or hl-mm); that worktree is the sole holder.
 
 ## Missing
 - Kalshi ins1 candle cache (`candles.json`, ~40 MB; `pull_candles.py` writes it to its cwd). Not on disk anywhere under hl-mm or hl-mm-wt/* (searched by filename and by content grep for KXHIGHNY). `data/raw/kalshi/candles-ins1/` holds only a .gitkeep. The derived per-city-day values survive in `rows.json`; plan 01-02 re-pulls candles.
@@ -36,7 +36,7 @@ The nc md5s match the ones recorded in ins2 DATA.md. Found only in `~/hl-mm-wt/i
 
 ## Verify
 ```
-cd ~/weather-insurance
+cd /Users/ehfuzzz/Desktop/weather-insurance
 uv sync && uv run python -c "import wi, netCDF4, xarray"     # prints nothing
 uv run python --version                                       # 3.14.0
 make data; make report; make test                             # test: "no tests ran", exit 0

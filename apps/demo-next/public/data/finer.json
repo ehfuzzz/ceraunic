@@ -1,0 +1,1342 @@
+[
+{
+"source": "Reanalysis, city point (first report)",
+"city": "newyork",
+"metric": "hit_rate",
+"value": 0.361,
+"lo": 0.206,
+"hi": 0.552,
+"n": 36,
+"note": "any hour that day"
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 0.591,
+"lo": 0.367,
+"hi": 0.812,
+"n": 22,
+"note": "days with 18+ gauge hours"
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "newyork",
+"metric": "peak_ratio_day_best",
+"value": 0.266,
+"lo": 0.148,
+"hi": 0.41,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.029,
+"lo": 0.001,
+"hi": 0.117,
+"n": 20,
+"note": ""
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "newyork",
+"metric": "hit_rate_same_hour",
+"value": 0.472,
+"lo": 0.267,
+"hi": 0.619,
+"n": 36,
+"note": "all burst days; floor, other hours of the day not read; 17 raw hits"
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "newyork",
+"metric": "hit_rate_within_1h",
+"value": 0.528,
+"lo": 0.3,
+"hi": 0.692,
+"n": 36,
+"note": "all burst days; floor; 19 raw hits"
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 1.0,
+"lo": 0.034,
+"hi": 1.0,
+"n": 36,
+"note": "estimate from 30 sampled non-burst hours, 0 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.671,
+"lo": 0.436,
+"hi": 0.791,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "newyork",
+"metric": "peak_ratio_within_1h",
+"value": 0.71,
+"lo": 0.584,
+"hi": 0.791,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "newyork",
+"metric": "hit_rate_same_hour",
+"value": 0.75,
+"lo": 0.516,
+"hi": 0.912,
+"n": 36,
+"note": "all burst days; floor, other hours of the day not read; 27 raw hits"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "newyork",
+"metric": "hit_rate_within_1h",
+"value": 0.778,
+"lo": 0.556,
+"hi": 0.929,
+"n": 36,
+"note": "all burst days; floor; 28 raw hits"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 1.0,
+"lo": 0.05,
+"hi": 1.0,
+"n": 36,
+"note": "estimate from 30 sampled non-burst hours, 0 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.937,
+"lo": 0.839,
+"hi": 1.167,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "newyork",
+"metric": "peak_ratio_within_1h",
+"value": 1.094,
+"lo": 0.907,
+"hi": 1.219,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "newyork",
+"metric": "hit_rate_same_hour",
+"value": 0.639,
+"lo": 0.515,
+"hi": 0.75,
+"n": 36,
+"note": "all burst days; floor, other hours of the day not read; 23 raw hits"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "newyork",
+"metric": "hit_rate_within_1h",
+"value": 0.722,
+"lo": 0.593,
+"hi": 0.844,
+"n": 36,
+"note": "all burst days; floor; 26 raw hits"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 1.0,
+"lo": 0.046,
+"hi": 1.0,
+"n": 36,
+"note": "estimate from 30 sampled non-burst hours, 0 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.737,
+"lo": 0.637,
+"hi": 0.777,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "newyork",
+"metric": "peak_ratio_within_1h",
+"value": 0.741,
+"lo": 0.644,
+"hi": 0.777,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "newyork",
+"metric": "hit_rate_same_hour",
+"value": 0.889,
+"lo": 0.763,
+"hi": 0.975,
+"n": 36,
+"note": "all burst days; floor, other hours of the day not read; 32 raw hits"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "newyork",
+"metric": "hit_rate_within_1h",
+"value": 0.944,
+"lo": 0.857,
+"hi": 1.0,
+"n": 36,
+"note": "all burst days; floor; 34 raw hits"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 0.764,
+"lo": 0.058,
+"hi": 1.0,
+"n": 36,
+"note": "estimate from 30 sampled non-burst hours, 2 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.936,
+"lo": 0.786,
+"hi": 1.051,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "newyork",
+"metric": "peak_ratio_within_1h",
+"value": 1.005,
+"lo": 0.895,
+"hi": 1.089,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "newyork",
+"metric": "hit_rate",
+"value": 0.444,
+"lo": 0.273,
+"hi": 0.643,
+"n": 36,
+"note": "any hour that day; full period"
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 0.375,
+"lo": 0.216,
+"hi": 0.512,
+"n": 40,
+"note": "days with 18+ gauge hours; full period"
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "newyork",
+"metric": "peak_ratio_day_best",
+"value": 0.327,
+"lo": 0.132,
+"hi": 0.947,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.04,
+"lo": 0.0,
+"hi": 0.15,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "newyork",
+"metric": "hit_rate",
+"value": 0.688,
+"lo": 0.458,
+"hi": 1.0,
+"n": 16,
+"note": "any hour that day; 2023 only; centre + 4 points at 3 km"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 0.556,
+"lo": 0.333,
+"hi": 0.715,
+"n": 18,
+"note": "days with 18+ gauge hours; 2023 only"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "newyork",
+"metric": "peak_ratio_day_best",
+"value": 0.862,
+"lo": 0.351,
+"hi": 1.213,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.093,
+"lo": 0.038,
+"hi": 0.369,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "newyork",
+"metric": "hit_rate",
+"value": 0.75,
+"lo": 0.562,
+"hi": 1.0,
+"n": 16,
+"note": "any hour that day; 2023 only; centre + 4 points at 3 km"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 0.355,
+"lo": 0.143,
+"hi": 0.533,
+"n": 31,
+"note": "days with 18+ gauge hours; 2023 only"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "newyork",
+"metric": "peak_ratio_day_best",
+"value": 1.223,
+"lo": 0.809,
+"hi": 2.384,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.2,
+"lo": 0.08,
+"hi": 0.753,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "newyork",
+"metric": "hit_rate",
+"value": 0.25,
+"lo": 0.121,
+"hi": 0.433,
+"n": 36,
+"note": "any hour that day; full period"
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "newyork",
+"metric": "p_gauge_given_source",
+"value": 0.409,
+"lo": 0.2,
+"hi": 0.65,
+"n": 22,
+"note": "days with 18+ gauge hours; full period"
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "newyork",
+"metric": "peak_ratio_day_best",
+"value": 0.288,
+"lo": 0.174,
+"hi": 0.375,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "newyork",
+"metric": "peak_ratio_same_hour",
+"value": 0.044,
+"lo": 0.005,
+"hi": 0.214,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "miami",
+"metric": "hit_rate",
+"value": 0.109,
+"lo": 0.049,
+"hi": 0.173,
+"n": 101,
+"note": "any hour that day"
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.344,
+"lo": 0.176,
+"hi": 0.536,
+"n": 32,
+"note": "days with 18+ gauge hours"
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "miami",
+"metric": "peak_ratio_day_best",
+"value": 0.139,
+"lo": 0.092,
+"hi": 0.163,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, city point (first report)",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.006,
+"lo": 0.003,
+"hi": 0.022,
+"n": 20,
+"note": ""
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "miami",
+"metric": "hit_rate_same_hour",
+"value": 0.616,
+"lo": 0.429,
+"hi": 0.82,
+"n": 35,
+"note": "sampled days, weighted; floor, other hours of the day not read; 27 raw hits"
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.771,
+"lo": 0.076,
+"hi": 1.0,
+"n": 35,
+"note": "estimate from 26 sampled non-burst hours, 3 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS radar-only, nearest",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.535,
+"lo": 0.413,
+"hi": 0.631,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "miami",
+"metric": "hit_rate_same_hour",
+"value": 0.947,
+"lo": 0.83,
+"hi": 1.0,
+"n": 35,
+"note": "sampled days, weighted; floor, other hours of the day not read; 34 raw hits"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.192,
+"lo": 0.079,
+"hi": 0.869,
+"n": 35,
+"note": "estimate from 26 sampled non-burst hours, 9 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS radar-only, 5km max",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 1.013,
+"lo": 0.861,
+"hi": 1.226,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "miami",
+"metric": "hit_rate_same_hour",
+"value": 0.84,
+"lo": 0.622,
+"hi": 1.0,
+"n": 35,
+"note": "sampled days, weighted; floor, other hours of the day not read; 32 raw hits"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.932,
+"lo": 0.102,
+"hi": 1.0,
+"n": 35,
+"note": "estimate from 26 sampled non-burst hours, 1 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS multi-sensor Pass2, nearest",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.857,
+"lo": 0.753,
+"hi": 0.926,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "miami",
+"metric": "hit_rate_same_hour",
+"value": 0.893,
+"lo": 0.661,
+"hi": 1.0,
+"n": 35,
+"note": "sampled days, weighted; floor, other hours of the day not read; 33 raw hits"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.534,
+"lo": 0.098,
+"hi": 0.928,
+"n": 35,
+"note": "estimate from 26 sampled non-burst hours, 6 at or above 10 mm; lo = one-sided exact bound, hours where gauge and reanalysis were dry excluded; hi from bootstrap; dry-hour stratum only 4 hours read"
+},
+{
+"source": "MRMS multi-sensor Pass2, 5km max",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.991,
+"lo": 0.87,
+"hi": 1.102,
+"n": 20,
+"note": "top-20 gauge bursts"
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "miami",
+"metric": "hit_rate",
+"value": 0.446,
+"lo": 0.344,
+"hi": 0.548,
+"n": 101,
+"note": "any hour that day; full period"
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.352,
+"lo": 0.271,
+"hi": 0.434,
+"n": 128,
+"note": "days with 18+ gauge hours; full period"
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "miami",
+"metric": "peak_ratio_day_best",
+"value": 0.412,
+"lo": 0.228,
+"hi": 1.453,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, nearest",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.009,
+"lo": 0.0,
+"hi": 0.198,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "miami",
+"metric": "hit_rate",
+"value": 0.486,
+"lo": 0.278,
+"hi": 0.704,
+"n": 37,
+"note": "any hour that day; 2023 only; centre + 4 points at 3 km"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.429,
+"lo": 0.3,
+"hi": 0.571,
+"n": 42,
+"note": "days with 18+ gauge hours; 2023 only"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "miami",
+"metric": "peak_ratio_day_best",
+"value": 0.389,
+"lo": 0.263,
+"hi": 1.629,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, nearest",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.0,
+"lo": 0.0,
+"hi": 0.037,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "miami",
+"metric": "hit_rate",
+"value": 0.757,
+"lo": 0.581,
+"hi": 0.909,
+"n": 37,
+"note": "any hour that day; 2023 only; centre + 4 points at 3 km"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.315,
+"lo": 0.252,
+"hi": 0.407,
+"n": 89,
+"note": "days with 18+ gauge hours; 2023 only"
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "miami",
+"metric": "peak_ratio_day_best",
+"value": 1.597,
+"lo": 0.706,
+"hi": 2.023,
+"n": 20,
+"note": ""
+},
+{
+"source": "HRRR short-range forecast, 2023 only, 5km max",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.012,
+"lo": 0.0,
+"hi": 0.367,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "miami",
+"metric": "hit_rate",
+"value": 0.228,
+"lo": 0.153,
+"hi": 0.298,
+"n": 101,
+"note": "any hour that day; full period"
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "miami",
+"metric": "p_gauge_given_source",
+"value": 0.479,
+"lo": 0.342,
+"hi": 0.619,
+"n": 48,
+"note": "days with 18+ gauge hours; full period"
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "miami",
+"metric": "peak_ratio_day_best",
+"value": 0.205,
+"lo": 0.144,
+"hi": 0.283,
+"n": 20,
+"note": ""
+},
+{
+"source": "Reanalysis, gauge point",
+"city": "miami",
+"metric": "peak_ratio_same_hour",
+"value": 0.006,
+"lo": 0.003,
+"hi": 0.023,
+"n": 20,
+"note": ""
+},
+{
+"source": "icon_d2",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.289,
+"lo": 0.158,
+"hi": 0.432,
+"n": 784,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-24; station day = model day + 0; 45 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.25,
+"lo": 0.135,
+"hi": 0.375,
+"n": 784,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-24; station day = model day + 0; 45 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.091,
+"lo": null,
+"hi": null,
+"n": 784,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-24; station day = model day + 0; 45 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.289,
+"lo": 0.146,
+"hi": 0.439,
+"n": 784,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-24; station day = model day + 0; 45 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.265,
+"lo": 0.137,
+"hi": 0.386,
+"n": 784,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-24; station day = model day + 0; 45 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.087,
+"lo": null,
+"hi": null,
+"n": 784,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-24; station day = model day + 0; 45 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.489,
+"lo": 0.372,
+"hi": 0.6,
+"n": 783,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-23; station day = model day + 1; 45 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.431,
+"lo": 0.306,
+"hi": 0.565,
+"n": 783,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-23; station day = model day + 1; 45 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.066,
+"lo": null,
+"hi": null,
+"n": 783,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-23; station day = model day + 1; 45 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.489,
+"lo": 0.4,
+"hi": 0.581,
+"n": 783,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-23; station day = model day + 1; 45 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.458,
+"lo": 0.345,
+"hi": 0.588,
+"n": 783,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-23; station day = model day + 1; 45 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.063,
+"lo": null,
+"hi": null,
+"n": 783,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-11-14 to 2025-08-23; station day = model day + 1; 45 station wet days"
+},
+{
+"source": "ukmo_uk_deterministic_2km",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.393,
+"lo": 0.268,
+"hi": 0.508,
+"n": 1041,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-24; station day = model day + 0; 56 station wet days"
+},
+{
+"source": "ukmo_uk_deterministic_2km",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.31,
+"lo": 0.214,
+"hi": 0.406,
+"n": 1041,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-24; station day = model day + 0; 56 station wet days"
+},
+{
+"source": "ukmo_uk_deterministic_2km",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.08,
+"lo": null,
+"hi": null,
+"n": 1041,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-24; station day = model day + 0; 56 station wet days"
+},
+{
+"source": "Reanalysis on same days (ukmo_uk_deterministic_2km)",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.268,
+"lo": 0.143,
+"hi": 0.406,
+"n": 1041,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-24; station day = model day + 0; 56 station wet days"
+},
+{
+"source": "Reanalysis on same days (ukmo_uk_deterministic_2km)",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.254,
+"lo": 0.138,
+"hi": 0.37,
+"n": 1041,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-24; station day = model day + 0; 56 station wet days"
+},
+{
+"source": "Reanalysis on same days (ukmo_uk_deterministic_2km)",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.082,
+"lo": null,
+"hi": null,
+"n": 1041,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-24; station day = model day + 0; 56 station wet days"
+},
+{
+"source": "ukmo_uk_deterministic_2km",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.564,
+"lo": 0.458,
+"hi": 0.667,
+"n": 1040,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-23; station day = model day + 1; 55 station wet days"
+},
+{
+"source": "ukmo_uk_deterministic_2km",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.443,
+"lo": 0.349,
+"hi": 0.544,
+"n": 1040,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-23; station day = model day + 1; 55 station wet days"
+},
+{
+"source": "ukmo_uk_deterministic_2km",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.061,
+"lo": null,
+"hi": null,
+"n": 1040,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-23; station day = model day + 1; 55 station wet days"
+},
+{
+"source": "Reanalysis on same days (ukmo_uk_deterministic_2km)",
+"city": "london",
+"metric": "daily_p_model_given_station",
+"value": 0.455,
+"lo": 0.357,
+"hi": 0.537,
+"n": 1040,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-23; station day = model day + 1; 55 station wet days"
+},
+{
+"source": "Reanalysis on same days (ukmo_uk_deterministic_2km)",
+"city": "london",
+"metric": "daily_p_station_given_model",
+"value": 0.431,
+"lo": 0.314,
+"hi": 0.556,
+"n": 1040,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-23; station day = model day + 1; 55 station wet days"
+},
+{
+"source": "Reanalysis on same days (ukmo_uk_deterministic_2km)",
+"city": "london",
+"metric": "daily_mismatch",
+"value": 0.061,
+"lo": null,
+"hi": null,
+"n": 1040,
+"note": "DAILY check, not a burst check; station UKM00003772; 2022-03-02 to 2025-08-23; station day = model day + 1; 55 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.292,
+"lo": 0.152,
+"hi": 0.452,
+"n": 764,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-31; station day = model day + 0; 48 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.241,
+"lo": 0.143,
+"hi": 0.333,
+"n": 764,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-31; station day = model day + 0; 48 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.102,
+"lo": null,
+"hi": null,
+"n": 764,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-31; station day = model day + 0; 48 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.188,
+"lo": 0.098,
+"hi": 0.286,
+"n": 764,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-31; station day = model day + 0; 48 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.161,
+"lo": 0.082,
+"hi": 0.246,
+"n": 764,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-31; station day = model day + 0; 48 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.113,
+"lo": null,
+"hi": null,
+"n": 764,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-31; station day = model day + 0; 48 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.583,
+"lo": 0.426,
+"hi": 0.725,
+"n": 763,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-30; station day = model day + 1; 48 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.459,
+"lo": 0.31,
+"hi": 0.607,
+"n": 763,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-30; station day = model day + 1; 48 station wet days"
+},
+{
+"source": "icon_d2",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.069,
+"lo": null,
+"hi": null,
+"n": 763,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-30; station day = model day + 1; 48 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.5,
+"lo": 0.365,
+"hi": 0.618,
+"n": 763,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-30; station day = model day + 1; 48 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.429,
+"lo": 0.319,
+"hi": 0.524,
+"n": 763,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-30; station day = model day + 1; 48 station wet days"
+},
+{
+"source": "Reanalysis on same days (icon_d2)",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.073,
+"lo": null,
+"hi": null,
+"n": 763,
+"note": "DAILY check, not a burst check; station FRM00007156; 2022-11-14 to 2024-12-30; station day = model day + 1; 48 station wet days"
+},
+{
+"source": "meteofrance_arome_france_hd",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.25,
+"lo": 0.111,
+"hi": 0.444,
+"n": 339,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-31; station day = model day + 0; 24 station wet days"
+},
+{
+"source": "meteofrance_arome_france_hd",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.3,
+"lo": 0.143,
+"hi": 0.529,
+"n": 339,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-31; station day = model day + 0; 24 station wet days"
+},
+{
+"source": "meteofrance_arome_france_hd",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.094,
+"lo": null,
+"hi": null,
+"n": 339,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-31; station day = model day + 0; 24 station wet days"
+},
+{
+"source": "Reanalysis on same days (meteofrance_arome_france_hd)",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.25,
+"lo": 0.118,
+"hi": 0.438,
+"n": 339,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-31; station day = model day + 0; 24 station wet days"
+},
+{
+"source": "Reanalysis on same days (meteofrance_arome_france_hd)",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.2,
+"lo": 0.088,
+"hi": 0.346,
+"n": 339,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-31; station day = model day + 0; 24 station wet days"
+},
+{
+"source": "Reanalysis on same days (meteofrance_arome_france_hd)",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.124,
+"lo": null,
+"hi": null,
+"n": 339,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-31; station day = model day + 0; 24 station wet days"
+},
+{
+"source": "meteofrance_arome_france_hd",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.5,
+"lo": 0.278,
+"hi": 0.688,
+"n": 338,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-30; station day = model day + 1; 24 station wet days"
+},
+{
+"source": "meteofrance_arome_france_hd",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.6,
+"lo": 0.346,
+"hi": 0.8,
+"n": 338,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-30; station day = model day + 1; 24 station wet days"
+},
+{
+"source": "meteofrance_arome_france_hd",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.059,
+"lo": null,
+"hi": null,
+"n": 338,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-30; station day = model day + 1; 24 station wet days"
+},
+{
+"source": "Reanalysis on same days (meteofrance_arome_france_hd)",
+"city": "paris",
+"metric": "daily_p_model_given_station",
+"value": 0.542,
+"lo": 0.35,
+"hi": 0.737,
+"n": 338,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-30; station day = model day + 1; 24 station wet days"
+},
+{
+"source": "Reanalysis on same days (meteofrance_arome_france_hd)",
+"city": "paris",
+"metric": "daily_p_station_given_model",
+"value": 0.433,
+"lo": 0.292,
+"hi": 0.545,
+"n": 338,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-30; station day = model day + 1; 24 station wet days"
+},
+{
+"source": "Reanalysis on same days (meteofrance_arome_france_hd)",
+"city": "paris",
+"metric": "daily_mismatch",
+"value": 0.083,
+"lo": null,
+"hi": null,
+"n": 338,
+"note": "DAILY check, not a burst check; station FRM00007156; 2023-12-30 to 2024-12-30; station day = model day + 1; 24 station wet days"
+},
+{
+"source": "jma_msm",
+"city": "tokyo",
+"metric": "daily_p_model_given_station",
+"value": 0.697,
+"lo": 0.641,
+"hi": 0.75,
+"n": 2782,
+"note": "DAILY check, not a burst check; station JA000047670; 2017-01-02 to 2025-10-30; station day = model day + 0; 314 station wet days"
+},
+{
+"source": "jma_msm",
+"city": "tokyo",
+"metric": "daily_p_station_given_model",
+"value": 0.72,
+"lo": 0.667,
+"hi": 0.771,
+"n": 2782,
+"note": "DAILY check, not a burst check; station JA000047670; 2017-01-02 to 2025-10-30; station day = model day + 0; 314 station wet days"
+},
+{
+"source": "jma_msm",
+"city": "tokyo",
+"metric": "daily_mismatch",
+"value": 0.065,
+"lo": null,
+"hi": null,
+"n": 2782,
+"note": "DAILY check, not a burst check; station JA000047670; 2017-01-02 to 2025-10-30; station day = model day + 0; 314 station wet days"
+},
+{
+"source": "Reanalysis on same days (jma_msm)",
+"city": "tokyo",
+"metric": "daily_p_model_given_station",
+"value": 0.745,
+"lo": 0.691,
+"hi": 0.794,
+"n": 2782,
+"note": "DAILY check, not a burst check; station JA000047670; 2017-01-02 to 2025-10-30; station day = model day + 0; 314 station wet days"
+},
+{
+"source": "Reanalysis on same days (jma_msm)",
+"city": "tokyo",
+"metric": "daily_p_station_given_model",
+"value": 0.696,
+"lo": 0.647,
+"hi": 0.745,
+"n": 2782,
+"note": "DAILY check, not a burst check; station JA000047670; 2017-01-02 to 2025-10-30; station day = model day + 0; 314 station wet days"
+},
+{
+"source": "Reanalysis on same days (jma_msm)",
+"city": "tokyo",
+"metric": "daily_mismatch",
+"value": 0.065,
+"lo": null,
+"hi": null,
+"n": 2782,
+"note": "DAILY check, not a burst check; station JA000047670; 2017-01-02 to 2025-10-30; station day = model day + 0; 314 station wet days"
+},
+{
+"source": "ncep_hrrr_conus",
+"city": "toronto",
+"metric": "daily_p_model_given_station",
+"value": 0.557,
+"lo": 0.484,
+"hi": 0.631,
+"n": 2821,
+"note": "DAILY check, not a burst check; station CAN06158355; 2018-01-01 to 2025-10-30; station day = model day + 0; 194 station wet days"
+},
+{
+"source": "ncep_hrrr_conus",
+"city": "toronto",
+"metric": "daily_p_station_given_model",
+"value": 0.621,
+"lo": 0.534,
+"hi": 0.704,
+"n": 2821,
+"note": "DAILY check, not a burst check; station CAN06158355; 2018-01-01 to 2025-10-30; station day = model day + 0; 194 station wet days"
+},
+{
+"source": "ncep_hrrr_conus",
+"city": "toronto",
+"metric": "daily_mismatch",
+"value": 0.054,
+"lo": null,
+"hi": null,
+"n": 2821,
+"note": "DAILY check, not a burst check; station CAN06158355; 2018-01-01 to 2025-10-30; station day = model day + 0; 194 station wet days"
+},
+{
+"source": "Reanalysis on same days (ncep_hrrr_conus)",
+"city": "toronto",
+"metric": "daily_p_model_given_station",
+"value": 0.763,
+"lo": 0.696,
+"hi": 0.824,
+"n": 2821,
+"note": "DAILY check, not a burst check; station CAN06158355; 2018-01-01 to 2025-10-30; station day = model day + 0; 194 station wet days"
+},
+{
+"source": "Reanalysis on same days (ncep_hrrr_conus)",
+"city": "toronto",
+"metric": "daily_p_station_given_model",
+"value": 0.643,
+"lo": 0.577,
+"hi": 0.712,
+"n": 2821,
+"note": "DAILY check, not a burst check; station CAN06158355; 2018-01-01 to 2025-10-30; station day = model day + 0; 194 station wet days"
+},
+{
+"source": "Reanalysis on same days (ncep_hrrr_conus)",
+"city": "toronto",
+"metric": "daily_mismatch",
+"value": 0.045,
+"lo": null,
+"hi": null,
+"n": 2821,
+"note": "DAILY check, not a burst check; station CAN06158355; 2018-01-01 to 2025-10-30; station day = model day + 0; 194 station wet days"
+},
+{
+"source": "MRMS gauge influence index",
+"city": "newyork",
+"metric": "gauge_influence_at_gauge_cell",
+"value": 1.0,
+"lo": 0.273,
+"hi": 1.0,
+"n": 7,
+"note": "median, range in lo/hi; 7 burst hours; shows a gauge influenced the cell, not which gauge"
+},
+{
+"source": "MRMS gauge influence index",
+"city": "miami",
+"metric": "gauge_influence_at_gauge_cell",
+"value": 1.0,
+"lo": 1.0,
+"hi": 1.0,
+"n": 2,
+"note": "2 burst hours; shows a gauge influenced the cell, not which gauge"
+}
+]

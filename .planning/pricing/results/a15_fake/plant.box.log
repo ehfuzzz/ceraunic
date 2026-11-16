@@ -1,0 +1,8 @@
+[plant_stale] -c import a15_lib, runpy; runpy.run_path('a14_feat.py', run_name='__main__') rc 0 | A14-FEAT-DONE
+[plant_stale] a15_check.py pre rc 4 | CHECK-FAIL clock: a run later than A15's rule allows FKA A14 role n12 113022
+  ok   planted leak (stale M4 role n12 may read a run 12 h after the sale): the clock check stops it | rc 4 ["CHECK-FAIL clock: a run later than A15's rule allows FKA A14 role n12 113022"]
+[plant_b6] -c import a15_lib, runpy; runpy.run_path('a14_feat.py', run_name='__main__') rc 0 | A14-FEAT-DONE
+[plant_b6] a15_check.py pre rc 4 | CHECK-FAIL clock: a run later than A15's rule allows FKA A14 role nb 112056
+  ok   planted leak (B6 role nb may read a run 12 h after the sale): the clock check stops it | rc 4 ["CHECK-FAIL clock: a run later than A15's rule allows FKA A14 role nb 112056"]
+A15-FAKE-OK
+PEAK-RSS-MB 203 limit 1400 rc 0

@@ -4,10 +4,11 @@
 
 Four milestones inside a 2-day window, one after it. v0.1 turns the hl-mm ins1/ins2 findings into the full evidence set from real Kalshi bid/ask, station and gridded weather, and stand-in sales data (pre-registered rules, then numbers). v0.2 builds the protocol: the Python reference engine (contract spec, pricing/risk, margin, batch auction, pool tranches, oracle, hedging, RFQ) and the Solidity contracts for HyperEVM with a one-command deploy the owner runs. v0.3 ships the portal and hosted demo in `sim` mode (onboarding, elasticity, coverage, trading, dashboards, POS-connect). v0.4 is the pitch: token/pool memo, legal-options memo, two decks. v0.5 is the owner-hand tail: testnet deploy, Square sandbox flip, recorder-fed re-evaluation, pilot prep.
 
-Mode is YOLO with heavy parallelization: phases inside a wave run concurrently on detached workers; the seat (lead) plans, reviews and commits.
+Mode is YOLO with heavy parallelization: phases inside a wave run concurrently on detached workers; the seat (Fable 5.1) plans, reviews and commits.
 
 ## Domain Expertise
 
+None (no `~/.claude/skills/expertise/` on this machine). Owner rules live in AGENTS.md and .planning/OWNER-RULINGS.md; the owner writing-style guide (memory `owner-writing-style`) governs anything in his voice.
 
 ## Milestones
 
@@ -135,7 +136,7 @@ Plans:
 Plans:
 - [ ] 06-01: Report skeleton + pre-registration vs results ledger
 - [ ] 06-02: Figures and tables assembled; caveats and deviations
-- [ ] 06-03: Fresh-eyes review (reviewer) against the brief's Evaluation section; fixes; `make report`
+- [ ] 06-03: Fresh-eyes review (Opus 5.5 medium) against the brief's Evaluation section; fixes; `make report`
 
 ### Phase 7: Protocol spec + reference engine
 **Goal**: PROT-01: a written protocol spec (instruments, payout functions, settlement and revision policy, auction rules, pool tranches, margin, fees, hedge-leg paths) and the Python engine that implements it end to end on historical data: pricing/risk, margin, uniform-price batch auction, pool accounting (junior token / senior stablecoin), oracle adapter, Kalshi paper-hedging engine, RFQ for bespoke residuals. Fixture-driven end-to-end run produces a verifiable artifact.

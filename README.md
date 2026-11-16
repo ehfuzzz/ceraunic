@@ -1,33 +1,49 @@
-# Ceraunic
+# Ceraunic (repo: weather-insurance)
 
-Weather cover for small businesses. A café or shop buys cover against heat days or rainy days. The book is hedged on exchange-listed weather contracts (Kalshi daily station ladders), and the leftover local risk sits in an on-chain junior/senior pool (HyperEVM testnet prototype).
+A Hyperliquid-style exchange for weather risk, so businesses can hedge it. **RFQ first, not a central limit order book.** A business asks for a price on a weather contract (place, weather type, dates, size), makers answer with firm prices, the buyer accepts the best one, and an official weather reading decides who is paid.
 
-Research preview. Site: [ceraunic.com](https://ceraunic.com). Demo (simulated data): [wi-portal.vercel.app](https://wi-portal.vercel.app).
+**CLP** is the community liquidity pool, like HLP on Hyperliquid. It stands behind the house's quotes so the venue has prices from day one. Outside makers can quote too. RFQ users never hold a balance at the venue; the vault is the only place deposits exist.
 
-**Start here:** [`docs/STATUS.md`](docs/STATUS.md) has what is built, the results, and what is still open.
+Everything here is **prototype and testnet only**. No mainnet, no real money, no real customers. Test dollars.
 
-## Layout
+## Where we are going
 
-| path | what |
+1. Turn the current backend (a simulated-clock venue prototype) into a **live testnet** that real users can try.
+2. Get users on it.
+3. Use the traction to raise a pre-seed round.
+
+The hosting plan is in `apps/venue/HOSTING.md` (what is prepared, what is missing). That file is the best starting point for the testnet work.
+
+## Repo map
+
+| Path | What it is |
 |---|---|
-| `src/wi/` | Python reference engine, data pullers, evaluations, API |
-| `contracts/` | Foundry contracts (pool, auction, oracle, token) and tests |
-| `apps/portal/` | Next.js portal (business, trader and pool views) |
-| `scripts/` | data pulls, evaluations, report and deck builders |
-| `reports/` | evaluation outputs (`eval-01`…`eval-05`), report, memos, demo screenshots |
-| `paper/` | working paper: LaTeX source, PDF, `NUMBERS.md` (source of every number) |
-| `data/manifests/` | where every raw file came from |
-| `data/cache/` | small derived caches (eval03/04, elasticity, vintages); raw data is not in the repo |
-| `.planning/` | project plan, roadmap, owner rulings, per-phase plans and summaries, handoff log |
-| `.planning/research/` | CME vs Kalshi weather research (latest work, 2026-10-24) |
-| `site/` | ceraunic.com landing page (Cloudflare Worker static assets) |
+| `apps/venue/` | The RFQ venue prototype: engine, pricing, makers, CLP vault, settlement, API, screens. Node 22, no build step. **Start here.** Docs: `API.md`, `DEMO.md`, `HOSTING.md` |
+| `apps/site/` | The ceraunic.com landing page and request form (Cloudflare Worker + static files) |
+| `apps/demo*`, `apps/portal/` | Earlier demos and the Next.js portal for the first product idea |
+| `contracts/` | Solidity (Foundry) for HyperEVM testnet: policies, batch auction, pool vault, oracle adapter. See `contracts/README.md` and `RUNBOOK.md` |
+| `docs/RFQ-SPEC.md` | The current spec (draft 5). Read this first to understand the product. `SPEC.md` is the older protocol spec |
+| `src/`, `scripts/`, `tests/` | Python research and evaluation code (pricing, hedge tests, data pulls) |
+| `paper/`, `reports/` | Research paper and evaluation reports |
+| `.planning/` | Plans, decisions, status notes. `PROJECT.md`, `STATE.md` and `OWNER-RULINGS.md` explain what was decided and why |
 
-## Setup
+## Run the venue locally
 
 ```bash
-uv sync                      # Python engine + evaluations
-pnpm install                 # portal
-cd contracts && forge test   # contracts (needs Foundry; run `forge install` first)
+cd apps/venue
+node server.js --port 8790     # open http://localhost:8790, press Reset first
+node --test                    # tests
 ```
 
-Raw data (about 1 GB: Kalshi, PRISM, GHCN-D, IEM, nClimGrid, CME) is not committed. The pull scripts in `scripts/` and the manifests in `data/manifests/` rebuild it. PRISM allows only 2 downloads per file per Pacific day; never re-request a file the same day.
+`apps/venue/DEMO.md` walks through a five-minute demo. The live-data mode is `node server.js --mode live`. Public mode, limits and the deploy kit are described in `HOSTING.md`.
+
+Contracts: see `contracts/README.md` (needs Foundry; `make` targets, anvil for local).
+
+## Ground rules
+
+- **Never commit secrets.** `.env`, `.dev.vars`, private keys and API tokens are gitignored. If you need a key or token, ask Ehfaz; do not put one in a commit, an issue or a chat.
+- **Testnet only.** The deployer key and mainnet are owner-only. Ship a deploy script and stop; Ehfaz runs it.
+- **Free data only.** NOAA, PRISM, IEM and Kalshi keyless endpoints. Open-Meteo is non-commercial, so it is fine for research but not for the product.
+- **Work on a branch and open a pull request** into `main`. Do not push straight to `main`.
+- **Tests:** only write tests that catch a real failure (money errors, look-ahead in data, wrong settlement). No tests that restate the code. See `AGENTS.md`.
+- `AGENTS.md` and `.planning/` also hold notes written for AI coding agents; humans can skim them for context.

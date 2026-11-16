@@ -1,6 +1,6 @@
 # Phase 6 summary: evaluation report (EVAL-07)
 
-Worker: worker, 2026-09-30 14:16-14:30Z (machine clock). Nothing committed or staged; no git commands run.
+Worker: opus55-high, 2026-09-30 14:16-14:30Z (machine clock). Nothing committed or staged; no git commands run.
 
 ## What shipped
 - `reports/EVALUATION.md` (short version, §1-11, Appendix A figures, B key map, C rebuild + input md5s) and `reports/EVALUATION.html` (self-contained, figures embedded). pandoc is not installed, so there is no PDF; the builder uses pandoc automatically once it is.

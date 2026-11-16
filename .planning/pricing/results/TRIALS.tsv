@@ -1,0 +1,25 @@
+what	count
+estimators ranked on dev	18
+spread grid dev, q2_spread	321
+spread held-out candidates	7
+S4 grid dev, q2_s4	160
+S4b grid dev with informed rule, q2_s4b	168
+S4b held-out rows	7
+per-day grid Book H dev	5
+informed-buyer maker x buyer table	35
+arm Dp diagnostic	1
+arm P21, D21, S21 reruns of the shift	3
+capital books x flows (11 books x 3 flows + 9 half-spreads + 2 patch flows)	154
+arm SN + SN21 re-score on NCEI copy, A7 (2 arms, no choice made from them)	2
+A7 2025-2026 alone read, demo and patch (old and new copy)	4
+SN capital books x flows, same as S (11 books x 3 flows, 2 patch flows x 11 books)	55
+arm E + E21 runs (no choice made from them)	2
+A8 reads: E vs P 44, E vs SN 32, source x history 44, demo/other split 20, patch by hazard 52	192
+A10 maker-tier stress rows, provisional (tier x flow x maker x population)	732
+A11 defended maker: spread and threshold grid choices, curve points and tier rows, provisional	3968
+A12 contract design: pack, lead and cap rows, arm 4 grid points (540), provisional	11194
+A13 part 1 (block X, buyers B0-B2) forecast pick-off: scored row groups (maker x buyer x block x lead x hazard x window x station set x target x side) and skill rows, simulated	14532
+A13 part 2 (block S and buyer B3) forecast pick-off: scored row groups (maker x buyer x block x lead x hazard x window x station set x target x side) and skill rows, simulated	7275
+total	38835
+A14 Blend-fed quote (M3, M3e) against B0, B2, B3, B4, BE: scored row groups (maker x buyer x lead x hazard x window x station set x target x side), simulated (A14b rows)	19992
+A15 both-forecast quote (M4, M4h, fresh and stale) against BE, B0, B2, B3, B4, B5, B6, B7: scored row groups (maker x buyer x lead x hazard x window x station set x target x side), simulated (A14b rule 1 rows)	22344

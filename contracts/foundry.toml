@@ -27,6 +27,14 @@ depth = 100
 fail_on_revert = false
 show_metrics = false
 
+# Deep stateful fuzz: FOUNDRY_PROFILE=invariant forge test --mc Invariants -j 2
+# (tw-alpha 2026-10-29). Same build settings as default; only the campaign size changes.
+[profile.invariant.invariant]
+runs = 1000
+depth = 300
+fail_on_revert = false
+show_metrics = true
+
 [rpc_endpoints]
 anvil = "http://127.0.0.1:8547"
 hyperevm_testnet = "${HYPEREVM_TESTNET_RPC}"

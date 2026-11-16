@@ -1,0 +1,50 @@
+[
+ {
+  "period": "all",
+  "station": "NYC",
+  "rel_ok": true,
+  "max_dev": 0.03502749178341491,
+  "worst_bin": 4,
+  "worst_dev": 0.03502749178341491
+ },
+ {
+  "period": "all",
+  "station": "MDW",
+  "rel_ok": true,
+  "max_dev": 0.04660331295171438,
+  "worst_bin": 5,
+  "worst_dev": 0.04660331295171438
+ },
+ {
+  "period": "all",
+  "station": "MIA",
+  "rel_ok": false,
+  "max_dev": 0.07135143851636239,
+  "worst_bin": 5,
+  "worst_dev": 0.07135143851636239
+ },
+ {
+  "period": "2025+",
+  "station": "NYC",
+  "rel_ok": true,
+  "max_dev": 0.04909412975186478,
+  "worst_bin": 4,
+  "worst_dev": 0.04909412975186478
+ },
+ {
+  "period": "2025+",
+  "station": "MDW",
+  "rel_ok": false,
+  "max_dev": 0.06429101313858476,
+  "worst_bin": 4,
+  "worst_dev": 0.06429101313858476
+ },
+ {
+  "period": "2025+",
+  "station": "MIA",
+  "rel_ok": false,
+  "max_dev": 0.0797441091968717,
+  "worst_bin": 5,
+  "worst_dev": 0.0797441091968717
+ }
+]

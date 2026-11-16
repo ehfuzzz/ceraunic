@@ -1,0 +1,4717 @@
+{
+ "simulation_only": true,
+ "not_tested": "the European model (ECMWF), member-level ensembles (any model), paid forecast services, the 07Z and 19Z National Blend runs, and the 06Z and 18Z short-range (MAV) runs",
+ "checks": [
+  "CLOCK-OK A15 run columns checked 16219639 (Blend run + 2 h + staleness, MEX run + 6 h + staleness, B6 runs at or before the sale, MAV run + 6 h); B5/B7 saved runs equal the newest run at or before the sale on 3671359 rows",
+  "join heat 1d scored 592053 | MEX saved 592053 joined 592053 covered 422895 | MAV saved 1565217 joined 253737 covered 169158",
+  "join heat 3d scored 196980 | MEX saved 196980 joined 196980 covered 140700 | MAV saved 521586 joined 84420 covered 56280",
+  "join heat 7d scored 84000 | MEX saved 84000 joined 84000 covered 60000 | MAV no file",
+  "join cold 1d scored 592053 | MEX saved 592053 joined 592053 covered 422895 | MAV saved 1565217 joined 253737 covered 253677",
+  "join cold 3d scored 196980 | MEX saved 196980 joined 196980 covered 140700 | MAV saved 521556 joined 84420 covered 84420",
+  "join cold 7d scored 84000 | MEX saved 84000 joined 84000 covered 60000 | MAV no file",
+  "join rain 1d scored 549955 | MEX saved 549955 joined 549955 covered 314260 | MAV saved 1405713 joined 235695 covered 157082",
+  "join rain 3d scored 190820 | MEX saved 190820 joined 190820 covered 109040 | MAV saved 484536 joined 81780 covered 54466",
+  "join rain 7d scored 82348 | MEX saved 82348 joined 82348 covered 47056 | MAV no file",
+  "JOIN-OK B5 (MEX) saved/joined/covered [2569189, 2569189, 1717546] B7 (MAV) saved/joined/covered [6063825, 993789, 775083] (each saved chance joins to at most one scored row)",
+  "FILL-OK every stored F4 model uses A14b rule 2 (feature): 36 models",
+  "A15-CHECK-PRE-OK",
+  "PEAK-RSS-MB 290 limit 1400 rc 0",
+  "2026-11-13T02:20:18Z END check-pre rc=0 PEAK-RSS-MB 290 limit 1400 rc 0",
+  "PEAK-RSS-MB 890 limit 1400 rc 0",
+  "2026-11-13T02:20:45Z END fit rc=0 PEAK-RSS-MB 890 limit 1400 rc 0",
+  "PARITY-OK fresh M4 (Blend run + 2 h, MEX run + 6 h) equals A14's saved F4 on 2569189 scored rows (largest gap under 2e-6)",
+  "CLOCK-OK A15 chance-file run columns checked 26685679",
+  "FIT-AUDIT-OK B6 heat 7 leads [1, 2] models 216",
+  "DELETE-THE-FUTURE-CHANCE-OK scored rows compared 1675 (each: fresh M4, stale M4 at 12, 24, 48 h, B6) station-years [('KSEA', 2023), ('KSEA', 2024), ('KPHX', 2024)]",
+  "ACCOUNTING-OK station x maker cases 6",
+  "CONTROL-OK cells with 2,000+ fires: 42 of 56 largest absolute mean, points: 0.17",
+  "A15-CHECK-POST-OK",
+  "PEAK-RSS-MB 529 limit 1400 rc 0",
+  "2026-11-13T02:21:17Z END check-post rc=0 PEAK-RSS-MB 529 limit 1400 rc 0",
+  "PEAK-RSS-MB 579 limit 1400 rc 0",
+  "2026-11-13T02:30:50Z END score rc=0 PEAK-RSS-MB 579 limit 1400 rc 0"
+ ],
+ "peak_rss_mb": 890,
+ "scorer_runs_real": 1,
+ "control": {
+  "M4@0h B3 lead 1": {
+   "fires": 36856,
+   "mean": -0.051125847321670935
+  },
+  "M4@0h B3 lead 2": {
+   "fires": 37060,
+   "mean": -0.05136452412003445
+  },
+  "M4@0h B3 lead 3": {
+   "fires": 37685,
+   "mean": 0.023352073726006506
+  },
+  "M4@0h B3 lead 5": {
+   "fires": 37916,
+   "mean": -0.04727016822616614
+  },
+  "M4@0h B3 lead 7": {
+   "fires": 35360,
+   "mean": -0.027191367137842093
+  },
+  "M4@0h B3 lead 10": {
+   "fires": 30243,
+   "mean": -0.037286504794553366
+  },
+  "M4@0h B3 lead 14": {
+   "fires": 14728,
+   "mean": -0.0271750428202594
+  },
+  "M4h@0h B3 lead 1": {
+   "fires": 42384,
+   "mean": -0.08407203649194978
+  },
+  "M4h@0h B3 lead 2": {
+   "fires": 42605,
+   "mean": -0.08059577779276753
+  },
+  "M4h@0h B3 lead 3": {
+   "fires": 43095,
+   "mean": -0.003709093342555564
+  },
+  "M4h@0h B3 lead 5": {
+   "fires": 43705,
+   "mean": 0.011018846080679823
+  },
+  "M4h@0h B3 lead 7": {
+   "fires": 40915,
+   "mean": -0.024904219183038145
+  },
+  "M4h@0h B3 lead 10": {
+   "fires": 35727,
+   "mean": -0.14151634134704494
+  },
+  "M4h@0h B3 lead 14": {
+   "fires": 28189,
+   "mean": -0.039085485604903325
+  },
+  "M4@0h B5 lead 1": {
+   "fires": 39644,
+   "mean": -0.06594707381378961
+  },
+  "M4@0h B5 lead 2": {
+   "fires": 39799,
+   "mean": 0.006541002368923993
+  },
+  "M4@0h B5 lead 3": {
+   "fires": 39361,
+   "mean": -0.0035388165092213597
+  },
+  "M4@0h B5 lead 5": {
+   "fires": 38942,
+   "mean": 0.018059266817252728
+  },
+  "M4@0h B5 lead 7": {
+   "fires": 26590,
+   "mean": 0.0009881640261608093
+  },
+  "M4@0h B5 lead 10": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4@0h B5 lead 14": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B5 lead 1": {
+   "fires": 45932,
+   "mean": -0.048203495290723715
+  },
+  "M4h@0h B5 lead 2": {
+   "fires": 46033,
+   "mean": -0.09255567577740945
+  },
+  "M4h@0h B5 lead 3": {
+   "fires": 45573,
+   "mean": -0.10888624510449015
+  },
+  "M4h@0h B5 lead 5": {
+   "fires": 45177,
+   "mean": 0.010268476647574826
+  },
+  "M4h@0h B5 lead 7": {
+   "fires": 30317,
+   "mean": -0.009540359046610047
+  },
+  "M4h@0h B5 lead 10": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B5 lead 14": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4@0h B6 lead 1": {
+   "fires": 28922,
+   "mean": -0.1098881197043522
+  },
+  "M4@0h B6 lead 2": {
+   "fires": 30534,
+   "mean": -0.009001264751110905
+  },
+  "M4@0h B6 lead 3": {
+   "fires": 32138,
+   "mean": 0.0036238025281642994
+  },
+  "M4@0h B6 lead 5": {
+   "fires": 36204,
+   "mean": -0.01815011454797788
+  },
+  "M4@0h B6 lead 7": {
+   "fires": 38919,
+   "mean": 0.039680189643489516
+  },
+  "M4@0h B6 lead 10": {
+   "fires": 41541,
+   "mean": -0.022115484313194878
+  },
+  "M4@0h B6 lead 14": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B6 lead 1": {
+   "fires": 32567,
+   "mean": -0.062049637847369776
+  },
+  "M4h@0h B6 lead 2": {
+   "fires": 34679,
+   "mean": -0.061657087331299376
+  },
+  "M4h@0h B6 lead 3": {
+   "fires": 36817,
+   "mean": 0.0005312507551660794
+  },
+  "M4h@0h B6 lead 5": {
+   "fires": 41826,
+   "mean": -0.10278325229684611
+  },
+  "M4h@0h B6 lead 7": {
+   "fires": 45950,
+   "mean": -0.026528678749709045
+  },
+  "M4h@0h B6 lead 10": {
+   "fires": 50207,
+   "mean": 0.0633474861874192
+  },
+  "M4h@0h B6 lead 14": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4@0h B7 lead 1": {
+   "fires": 34677,
+   "mean": -0.017332839692267427
+  },
+  "M4@0h B7 lead 2": {
+   "fires": 34812,
+   "mean": -0.04597971504673823
+  },
+  "M4@0h B7 lead 3": {
+   "fires": 10695,
+   "mean": 0.13010844969813878
+  },
+  "M4@0h B7 lead 5": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4@0h B7 lead 7": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4@0h B7 lead 10": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4@0h B7 lead 14": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B7 lead 1": {
+   "fires": 39938,
+   "mean": -0.003819557304477472
+  },
+  "M4h@0h B7 lead 2": {
+   "fires": 39942,
+   "mean": -0.055633642443470153
+  },
+  "M4h@0h B7 lead 3": {
+   "fires": 12143,
+   "mean": 0.1693203595353407
+  },
+  "M4h@0h B7 lead 5": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B7 lead 7": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B7 lead 10": {
+   "fires": 0,
+   "mean": null
+  },
+  "M4h@0h B7 lead 14": {
+   "fires": 0,
+   "mean": null
+  }
+ },
+ "status": "scored",
+ "a14b_rule1": true,
+ "left_out_after_nbe_end": 107575,
+ "meta": {
+  "a14b_rule1": true,
+  "groups": {
+   "heat_1": {
+    "rows": 514920,
+    "left_out_after_nbe_end": 77133,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 367080,
+     "B6": 440880,
+     "B7": 146580
+    }
+   },
+   "heat_3": {
+    "rows": 171540,
+    "left_out_after_nbe_end": 25440,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 122280,
+     "B6": 146880,
+     "B7": 48840
+    }
+   },
+   "heat_7": {
+    "rows": 73380,
+    "left_out_after_nbe_end": 10620,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 52320,
+     "B6": 62820,
+     "B7": 0
+    }
+   },
+   "cold_1": {
+    "rows": 514920,
+    "left_out_after_nbe_end": 77133,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 367080,
+     "B6": 440880,
+     "B7": 219900
+    }
+   },
+   "cold_3": {
+    "rows": 171540,
+    "left_out_after_nbe_end": 25440,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 122280,
+     "B6": 146880,
+     "B7": 73260
+    }
+   },
+   "cold_7": {
+    "rows": 73380,
+    "left_out_after_nbe_end": 10620,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 52320,
+     "B6": 62820,
+     "B7": 0
+    }
+   },
+   "rain_1": {
+    "rows": 482312,
+    "left_out_after_nbe_end": 67643,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 274897,
+     "B6": 412975,
+     "B7": 137262
+    }
+   },
+   "rain_3": {
+    "rows": 166979,
+    "left_out_after_nbe_end": 23841,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 95139,
+     "B6": 142974,
+     "B7": 47486
+    }
+   },
+   "rain_7": {
+    "rows": 72161,
+    "left_out_after_nbe_end": 10187,
+    "labels": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "stations": 20,
+    "rows_with": {
+     "B5": 41124,
+     "B6": 61776,
+     "B7": 0
+    }
+   }
+  },
+  "pooled_rows": 739348,
+  "pooled_left_out_after_nbe_end": 107575
+ },
+ "pooled": {
+  "M4@0h BE lead 1": {
+   "offered": 103574,
+   "taken": 103574,
+   "loss_ratio": 0.8163980753633775,
+   "lo": 0.7805976610071614,
+   "hi": 0.8576008674153732,
+   "lo2": 0.7737004096740984,
+   "hi2": 0.8617194129576673,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 1245,
+   "cap_taken": 1245
+  },
+  "M4@0h B0 lead 1": {
+   "offered": 103574,
+   "taken": 70663,
+   "loss_ratio": 0.3259284828610489,
+   "lo": 0.31996470692323636,
+   "hi": 0.33781966260712026,
+   "lo2": 0.28187316795862527,
+   "hi2": 0.3745272260774693,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.007641905947950237,
+   "cap_offered": 1245,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 1": {
+   "offered": 103574,
+   "taken": 8280,
+   "loss_ratio": 1.0830745414546077,
+   "lo": 1.0102222488947568,
+   "hi": 1.1525805987723843,
+   "lo2": 0.9766133434122817,
+   "hi2": 1.1817948121835287,
+   "word": "maker lost",
+   "picked_off_pts": 3.6183574879227076,
+   "cap_offered": 1245,
+   "cap_taken": 14
+  },
+  "M4@0h B5 lead 1": {
+   "offered": 103574,
+   "taken": 18633,
+   "loss_ratio": 0.6903871817356254,
+   "lo": 0.671282576288234,
+   "hi": 0.7274176326232896,
+   "lo2": 0.6271914902868794,
+   "hi2": 0.7644819757351434,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.9864219395695817,
+   "cap_offered": 1245,
+   "cap_taken": 9
+  },
+  "M4@0h B6 lead 1": {
+   "offered": 103574,
+   "taken": 13521,
+   "loss_ratio": 1.208080669310019,
+   "lo": 1.1727221577567937,
+   "hi": 1.2444297150685066,
+   "lo2": 1.1554912049507031,
+   "hi2": 1.255885007676947,
+   "word": "maker lost",
+   "picked_off_pts": 1.878559278159897,
+   "cap_offered": 1245,
+   "cap_taken": 215
+  },
+  "M4@0h B7 lead 1": {
+   "offered": 93299,
+   "taken": 19086,
+   "loss_ratio": 0.8245984611823992,
+   "lo": 0.7877004708126732,
+   "hi": 0.8805317125788513,
+   "lo2": 0.7557198747392052,
+   "hi2": 0.8988163711444006,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.4156973697998565,
+   "cap_offered": 1214,
+   "cap_taken": 25
+  },
+  "M4h@0h BE lead 1": {
+   "offered": 103574,
+   "taken": 103574,
+   "loss_ratio": 0.8965455646413496,
+   "lo": 0.8583564673822138,
+   "hi": 0.9399244347760678,
+   "lo2": 0.84883914946299,
+   "hi2": 0.9452179028619273,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 1245,
+   "cap_taken": 1245
+  },
+  "M4h@0h B0 lead 1": {
+   "offered": 103574,
+   "taken": 73860,
+   "loss_ratio": 0.43541384050730353,
+   "lo": 0.42797429652832275,
+   "hi": 0.453267417502877,
+   "lo2": 0.38183443667045225,
+   "hi2": 0.49345820165885773,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.013268345518548455,
+   "cap_offered": 1245,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 1": {
+   "offered": 103574,
+   "taken": 17291,
+   "loss_ratio": 1.0350250407967856,
+   "lo": 0.9561094596822433,
+   "hi": 1.107474572338537,
+   "lo2": 0.9326908016089669,
+   "hi2": 1.1250228753802136,
+   "word": "can't tell",
+   "picked_off_pts": 2.2508819617141906,
+   "cap_offered": 1245,
+   "cap_taken": 15
+  },
+  "M4h@0h B5 lead 1": {
+   "offered": 103574,
+   "taken": 39471,
+   "loss_ratio": 0.6475646125962691,
+   "lo": 0.6368047249068615,
+   "hi": 0.6647314194669642,
+   "lo2": 0.6005494164699773,
+   "hi2": 0.6994047243420731,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.9308099617440655,
+   "cap_offered": 1245,
+   "cap_taken": 16
+  },
+  "M4h@0h B6 lead 1": {
+   "offered": 103574,
+   "taken": 15066,
+   "loss_ratio": 1.2246046750700772,
+   "lo": 1.1820760094013607,
+   "hi": 1.265675584475577,
+   "lo2": 1.1680383870529591,
+   "hi2": 1.276015840063384,
+   "word": "maker lost",
+   "picked_off_pts": 1.7536174166998486,
+   "cap_offered": 1245,
+   "cap_taken": 872
+  },
+  "M4h@0h B7 lead 1": {
+   "offered": 93299,
+   "taken": 33402,
+   "loss_ratio": 0.8038696816072736,
+   "lo": 0.7602085740823884,
+   "hi": 0.8634794158546076,
+   "lo2": 0.7370544137246029,
+   "hi2": 0.877382655578524,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.11490329920364,
+   "cap_offered": 1214,
+   "cap_taken": 69
+  },
+  "M4@0h B4 lead 1": {
+   "offered": 103574,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 1245,
+   "cap_taken": 23
+  },
+  "M4@12h B2 lead 1": {
+   "offered": 103555,
+   "taken": 9456,
+   "loss_ratio": 1.361533320556481,
+   "lo": 1.3384702678754181,
+   "hi": 1.3950966500335955,
+   "lo2": 1.2990852755038054,
+   "hi2": 1.4284270993287362,
+   "word": "maker lost",
+   "picked_off_pts": 10.346869712351953,
+   "cap_offered": 1264,
+   "cap_taken": 21
+  },
+  "M4h@12h B2 lead 1": {
+   "offered": 103555,
+   "taken": 13710,
+   "loss_ratio": 1.3391051992240457,
+   "lo": 1.3080594247151083,
+   "hi": 1.3842898889793671,
+   "lo2": 1.2711528039276647,
+   "hi2": 1.4112942352617188,
+   "word": "maker lost",
+   "picked_off_pts": 8.558716265499639,
+   "cap_offered": 1264,
+   "cap_taken": 34
+  },
+  "M4@24h B2 lead 1": {
+   "offered": 103541,
+   "taken": 11373,
+   "loss_ratio": 1.4482104900170478,
+   "lo": 1.4173944343240865,
+   "hi": 1.4787357171167728,
+   "lo2": 1.3711399641405757,
+   "hi2": 1.519360313362115,
+   "word": "maker lost",
+   "picked_off_pts": 12.828629209531345,
+   "cap_offered": 1278,
+   "cap_taken": 21
+  },
+  "M4h@24h B2 lead 1": {
+   "offered": 103541,
+   "taken": 15774,
+   "loss_ratio": 1.4209289590871363,
+   "lo": 1.3897179022880632,
+   "hi": 1.4531788671162658,
+   "lo2": 1.3431770263136595,
+   "hi2": 1.491396220125558,
+   "word": "maker lost",
+   "picked_off_pts": 10.289083301635598,
+   "cap_offered": 1278,
+   "cap_taken": 42
+  },
+  "M4@48h B2 lead 1": {
+   "offered": 103578,
+   "taken": 13733,
+   "loss_ratio": 1.5697826335676683,
+   "lo": 1.5439147761116303,
+   "hi": 1.599338556988008,
+   "lo2": 1.4957171902119826,
+   "hi2": 1.6415231426575598,
+   "word": "maker lost",
+   "picked_off_pts": 15.759120366999207,
+   "cap_offered": 1241,
+   "cap_taken": 19
+  },
+  "M4h@48h B2 lead 1": {
+   "offered": 103578,
+   "taken": 17991,
+   "loss_ratio": 1.550239694326734,
+   "lo": 1.5132412503374368,
+   "hi": 1.5846347181228886,
+   "lo2": 1.4724046732193643,
+   "hi2": 1.620999847819437,
+   "word": "maker lost",
+   "picked_off_pts": 12.860874881885392,
+   "cap_offered": 1241,
+   "cap_taken": 63
+  },
+  "M4@0h BE lead 2": {
+   "offered": 103588,
+   "taken": 103588,
+   "loss_ratio": 0.811616287562774,
+   "lo": 0.7759017617458206,
+   "hi": 0.8501967522129077,
+   "lo2": 0.7669220060266712,
+   "hi2": 0.8563363680106598,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 1289,
+   "cap_taken": 1289
+  },
+  "M4@0h B0 lead 2": {
+   "offered": 103588,
+   "taken": 70084,
+   "loss_ratio": 0.3712083168174514,
+   "lo": 0.3569650541178048,
+   "hi": 0.38186678304511484,
+   "lo2": 0.32098062146805884,
+   "hi2": 0.42113373701648327,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.05907197077792414,
+   "cap_offered": 1289,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 2": {
+   "offered": 103588,
+   "taken": 9062,
+   "loss_ratio": 1.0765166866548117,
+   "lo": 0.9964663597221116,
+   "hi": 1.154566261023028,
+   "lo2": 0.9613265905194058,
+   "hi2": 1.1896174872137406,
+   "word": "can't tell",
+   "picked_off_pts": 3.6239240785698486,
+   "cap_offered": 1289,
+   "cap_taken": 12
+  },
+  "M4@0h B5 lead 2": {
+   "offered": 103588,
+   "taken": 18811,
+   "loss_ratio": 0.6915360021699459,
+   "lo": 0.6744530280032727,
+   "hi": 0.7351821515619711,
+   "lo2": 0.6279964490854065,
+   "hi2": 0.7682973667506844,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.5055020998352042,
+   "cap_offered": 1289,
+   "cap_taken": 7
+  },
+  "M4@0h B6 lead 2": {
+   "offered": 103588,
+   "taken": 12004,
+   "loss_ratio": 1.1633085387211548,
+   "lo": 1.1128737760928442,
+   "hi": 1.2095853412487056,
+   "lo2": 1.1013424211426803,
+   "hi2": 1.2183013699194132,
+   "word": "maker lost",
+   "picked_off_pts": 2.145951349550146,
+   "cap_offered": 1289,
+   "cap_taken": 132
+  },
+  "M4@0h B7 lead 2": {
+   "offered": 93288,
+   "taken": 21271,
+   "loss_ratio": 0.8023869584454132,
+   "lo": 0.7579993339041946,
+   "hi": 0.8520083409227768,
+   "lo2": 0.7395750694730054,
+   "hi2": 0.8712614025291199,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.2956607587795599,
+   "cap_offered": 1254,
+   "cap_taken": 28
+  },
+  "M4h@0h BE lead 2": {
+   "offered": 103588,
+   "taken": 103588,
+   "loss_ratio": 0.8912993963972726,
+   "lo": 0.8535156838639116,
+   "hi": 0.9316802137628183,
+   "lo2": 0.8417603916519558,
+   "hi2": 0.9401762770382458,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 1289,
+   "cap_taken": 1289
+  },
+  "M4h@0h B0 lead 2": {
+   "offered": 103588,
+   "taken": 73468,
+   "loss_ratio": 0.4922666448599819,
+   "lo": 0.4750098885086491,
+   "hi": 0.5056943705242931,
+   "lo2": 0.4271462207764963,
+   "hi2": 0.5565490270461064,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.046278651930092146,
+   "cap_offered": 1289,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 2": {
+   "offered": 103588,
+   "taken": 18803,
+   "loss_ratio": 1.0445251910670712,
+   "lo": 0.9629715921284652,
+   "hi": 1.1152190657514363,
+   "lo2": 0.9370131649302567,
+   "hi2": 1.135467559101202,
+   "word": "can't tell",
+   "picked_off_pts": 2.316651598149233,
+   "cap_offered": 1289,
+   "cap_taken": 15
+  },
+  "M4h@0h B5 lead 2": {
+   "offered": 103588,
+   "taken": 39204,
+   "loss_ratio": 0.6798260552428878,
+   "lo": 0.6680248123555481,
+   "hi": 0.6966018779991636,
+   "lo2": 0.6332174388348144,
+   "hi2": 0.7314245537423093,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.0412202836445241,
+   "cap_offered": 1289,
+   "cap_taken": 10
+  },
+  "M4h@0h B6 lead 2": {
+   "offered": 103588,
+   "taken": 14229,
+   "loss_ratio": 1.180532270145291,
+   "lo": 1.1284637330329237,
+   "hi": 1.2294964346033308,
+   "lo2": 1.115516862549554,
+   "hi2": 1.2391305379669884,
+   "word": "maker lost",
+   "picked_off_pts": 1.8666104434605257,
+   "cap_offered": 1289,
+   "cap_taken": 592
+  },
+  "M4h@0h B7 lead 2": {
+   "offered": 93288,
+   "taken": 32030,
+   "loss_ratio": 0.8242891534659734,
+   "lo": 0.7717107544301114,
+   "hi": 0.8857677029515263,
+   "lo2": 0.7538159299656949,
+   "hi2": 0.9026193999806538,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.9759600374648791,
+   "cap_offered": 1254,
+   "cap_taken": 69
+  },
+  "M4@0h B4 lead 2": {
+   "offered": 103588,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 1289,
+   "cap_taken": 28
+  },
+  "M4@12h B2 lead 2": {
+   "offered": 103626,
+   "taken": 9954,
+   "loss_ratio": 1.2983084624326826,
+   "lo": 1.2529348768177617,
+   "hi": 1.3607782681284557,
+   "lo2": 1.2227967611608588,
+   "hi2": 1.3884997419776546,
+   "word": "maker lost",
+   "picked_off_pts": 8.957203134418318,
+   "cap_offered": 1251,
+   "cap_taken": 26
+  },
+  "M4h@12h B2 lead 2": {
+   "offered": 103626,
+   "taken": 14348,
+   "loss_ratio": 1.2934872662948227,
+   "lo": 1.2373791385478425,
+   "hi": 1.3608271473647071,
+   "lo2": 1.2104064988243144,
+   "hi2": 1.3858947692898105,
+   "word": "maker lost",
+   "picked_off_pts": 7.458879286311676,
+   "cap_offered": 1251,
+   "cap_taken": 41
+  },
+  "M4@24h B2 lead 2": {
+   "offered": 103629,
+   "taken": 12155,
+   "loss_ratio": 1.4127411128207046,
+   "lo": 1.367939119543656,
+   "hi": 1.4728710246620116,
+   "lo2": 1.3290576642816065,
+   "hi2": 1.5042517674811662,
+   "word": "maker lost",
+   "picked_off_pts": 12.314273961332784,
+   "cap_offered": 1248,
+   "cap_taken": 25
+  },
+  "M4h@24h B2 lead 2": {
+   "offered": 103629,
+   "taken": 16633,
+   "loss_ratio": 1.4014971089510002,
+   "lo": 1.35161994364272,
+   "hi": 1.4567013790165817,
+   "lo2": 1.3157941405278784,
+   "hi2": 1.4877765968340186,
+   "word": "maker lost",
+   "picked_off_pts": 9.989779354295674,
+   "cap_offered": 1248,
+   "cap_taken": 58
+  },
+  "M4@48h B2 lead 2": {
+   "offered": 103796,
+   "taken": 15567,
+   "loss_ratio": 1.5472314913393932,
+   "lo": 1.5024990150713398,
+   "hi": 1.6104113750032731,
+   "lo2": 1.4523617973310199,
+   "hi2": 1.6521478355126296,
+   "word": "maker lost",
+   "picked_off_pts": 15.162844478704951,
+   "cap_offered": 1081,
+   "cap_taken": 24
+  },
+  "M4h@48h B2 lead 2": {
+   "offered": 103796,
+   "taken": 19955,
+   "loss_ratio": 1.5426752919416191,
+   "lo": 1.4922797745938798,
+   "hi": 1.6140932779559372,
+   "lo2": 1.4425741112837889,
+   "hi2": 1.6534694103392589,
+   "word": "maker lost",
+   "picked_off_pts": 12.418942620897017,
+   "cap_offered": 1081,
+   "cap_taken": 82
+  },
+  "M4@0h BE lead 3": {
+   "offered": 103680,
+   "taken": 103680,
+   "loss_ratio": 0.8085806788814198,
+   "lo": 0.7722504849133451,
+   "hi": 0.8483325517783559,
+   "lo2": 0.7624253316919825,
+   "hi2": 0.8540386694341309,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 1255,
+   "cap_taken": 1255
+  },
+  "M4@0h B0 lead 3": {
+   "offered": 103680,
+   "taken": 69828,
+   "loss_ratio": 0.4187067755883808,
+   "lo": 0.4000727734185132,
+   "hi": 0.43702978665000414,
+   "lo2": 0.36264791491079806,
+   "hi2": 0.4737908642116285,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.10540184453227894,
+   "cap_offered": 1255,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 3": {
+   "offered": 103680,
+   "taken": 10899,
+   "loss_ratio": 1.090354965687325,
+   "lo": 1.0391995591118701,
+   "hi": 1.1416119940314062,
+   "lo2": 1.0082342981627248,
+   "hi2": 1.174447597453437,
+   "word": "maker lost",
+   "picked_off_pts": 4.097623635195891,
+   "cap_offered": 1255,
+   "cap_taken": 17
+  },
+  "M4@0h B5 lead 3": {
+   "offered": 103680,
+   "taken": 18977,
+   "loss_ratio": 0.7315961536693422,
+   "lo": 0.7071418847710437,
+   "hi": 0.7741151992771088,
+   "lo2": 0.6625939973808752,
+   "hi2": 0.8158496890975967,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.0686620646045197,
+   "cap_offered": 1255,
+   "cap_taken": 12
+  },
+  "M4@0h B6 lead 3": {
+   "offered": 103680,
+   "taken": 7912,
+   "loss_ratio": 1.126311096510782,
+   "lo": 1.0880992630600446,
+   "hi": 1.1674755620048625,
+   "lo2": 1.064921658033705,
+   "hi2": 1.1796870557185515,
+   "word": "maker lost",
+   "picked_off_pts": 2.3306370070778515,
+   "cap_offered": 1255,
+   "cap_taken": 66
+  },
+  "M4@0h B7 lead 3": {
+   "offered": 31983,
+   "taken": 6848,
+   "loss_ratio": 0.7149552988286295,
+   "lo": 0.6893043927946908,
+   "hi": 0.7561407796651595,
+   "lo2": 0.6223761906235318,
+   "hi2": 0.8360419994352611,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.6571261682242951,
+   "cap_offered": 501,
+   "cap_taken": 9
+  },
+  "M4h@0h BE lead 3": {
+   "offered": 103680,
+   "taken": 103680,
+   "loss_ratio": 0.8885937742913326,
+   "lo": 0.8500896610358047,
+   "hi": 0.9303457975265611,
+   "lo2": 0.8359727188140975,
+   "hi2": 0.938390488414727,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 1255,
+   "cap_taken": 1255
+  },
+  "M4h@0h B0 lead 3": {
+   "offered": 103680,
+   "taken": 73333,
+   "loss_ratio": 0.5548311015140701,
+   "lo": 0.5392148430130596,
+   "hi": 0.5733649890968749,
+   "lo2": 0.48987630178613,
+   "hi2": 0.6182505659683991,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.10309137768807972,
+   "cap_offered": 1255,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 3": {
+   "offered": 103680,
+   "taken": 21612,
+   "loss_ratio": 1.0597362880324879,
+   "lo": 1.0150617406023388,
+   "hi": 1.1009696478262954,
+   "lo2": 0.9822375400609271,
+   "hi2": 1.1303409785173903,
+   "word": "maker lost",
+   "picked_off_pts": 2.574495650564501,
+   "cap_offered": 1255,
+   "cap_taken": 19
+  },
+  "M4h@0h B5 lead 3": {
+   "offered": 103680,
+   "taken": 38293,
+   "loss_ratio": 0.7169635604571224,
+   "lo": 0.6923118625622932,
+   "hi": 0.744596756646326,
+   "lo2": 0.6629869784199144,
+   "hi2": 0.7764539976963997,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.8591648604183544,
+   "cap_offered": 1255,
+   "cap_taken": 25
+  },
+  "M4h@0h B6 lead 3": {
+   "offered": 103680,
+   "taken": 10863,
+   "loss_ratio": 1.13731053299525,
+   "lo": 1.0974863222639315,
+   "hi": 1.1807598675237527,
+   "lo2": 1.0837342832282486,
+   "hi2": 1.188233876604518,
+   "word": "maker lost",
+   "picked_off_pts": 2.2443155666022174,
+   "cap_offered": 1255,
+   "cap_taken": 119
+  },
+  "M4h@0h B7 lead 3": {
+   "offered": 31983,
+   "taken": 8824,
+   "loss_ratio": 0.7597505129665284,
+   "lo": 0.7376612805459258,
+   "hi": 0.7953381841976523,
+   "lo2": 0.665137343344916,
+   "hi2": 0.8742140143359952,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.4533091568449693,
+   "cap_offered": 501,
+   "cap_taken": 9
+  },
+  "M4@0h B4 lead 3": {
+   "offered": 103680,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 1255,
+   "cap_taken": 27
+  },
+  "M4@12h B2 lead 3": {
+   "offered": 103753,
+   "taken": 11778,
+   "loss_ratio": 1.3140786198563401,
+   "lo": 1.263482713658617,
+   "hi": 1.3848042451772886,
+   "lo2": 1.2186232165967603,
+   "hi2": 1.416067454595979,
+   "word": "maker lost",
+   "picked_off_pts": 9.976226863644083,
+   "cap_offered": 1182,
+   "cap_taken": 27
+  },
+  "M4h@12h B2 lead 3": {
+   "offered": 103753,
+   "taken": 16603,
+   "loss_ratio": 1.311857332322182,
+   "lo": 1.2620711608316284,
+   "hi": 1.3817845713388486,
+   "lo2": 1.2180374021618932,
+   "hi2": 1.4082119327744007,
+   "word": "maker lost",
+   "picked_off_pts": 8.27199903631874,
+   "cap_offered": 1182,
+   "cap_taken": 52
+  },
+  "M4@24h B2 lead 3": {
+   "offered": 103851,
+   "taken": 14063,
+   "loss_ratio": 1.4063013580839907,
+   "lo": 1.3547341837746292,
+   "hi": 1.4790624059563748,
+   "lo2": 1.3072814210547008,
+   "hi2": 1.5111274273072468,
+   "word": "maker lost",
+   "picked_off_pts": 12.178055891346084,
+   "cap_offered": 1084,
+   "cap_taken": 27
+  },
+  "M4h@24h B2 lead 3": {
+   "offered": 103851,
+   "taken": 18894,
+   "loss_ratio": 1.402542243979887,
+   "lo": 1.3514665700282193,
+   "hi": 1.4745718437605442,
+   "lo2": 1.303556447391501,
+   "hi2": 1.5073196958735566,
+   "word": "maker lost",
+   "picked_off_pts": 9.87826823330158,
+   "cap_offered": 1084,
+   "cap_taken": 67
+  },
+  "M4@48h B2 lead 3": {
+   "offered": 104028,
+   "taken": 17431,
+   "loss_ratio": 1.5825372445542285,
+   "lo": 1.5390635360180716,
+   "hi": 1.6427500131519261,
+   "lo2": 1.4828173824099766,
+   "hi2": 1.6957821683324756,
+   "word": "maker lost",
+   "picked_off_pts": 16.024324479375828,
+   "cap_offered": 907,
+   "cap_taken": 23
+  },
+  "M4h@48h B2 lead 3": {
+   "offered": 104028,
+   "taken": 22013,
+   "loss_ratio": 1.5890409957168008,
+   "lo": 1.5541114312420505,
+   "hi": 1.6368226771761887,
+   "lo2": 1.4913882478344516,
+   "hi2": 1.6993556024536236,
+   "word": "maker lost",
+   "picked_off_pts": 13.120428837505116,
+   "cap_offered": 907,
+   "cap_taken": 103
+  },
+  "M4@0h BE lead 5": {
+   "offered": 104252,
+   "taken": 104252,
+   "loss_ratio": 0.8382354695908456,
+   "lo": 0.7993030700587361,
+   "hi": 0.8794562458581526,
+   "lo2": 0.7845429580242229,
+   "hi2": 0.890746722275465,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 915,
+   "cap_taken": 915
+  },
+  "M4@0h B0 lead 5": {
+   "offered": 104252,
+   "taken": 69752,
+   "loss_ratio": 0.5906418064421065,
+   "lo": 0.5794715444150678,
+   "hi": 0.6297097778759025,
+   "lo2": 0.5238291529623545,
+   "hi2": 0.6557377726473088,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.09920862484229798,
+   "cap_offered": 915,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 5": {
+   "offered": 104252,
+   "taken": 14029,
+   "loss_ratio": 1.1180026094788136,
+   "lo": 1.0781316673620829,
+   "hi": 1.1704169346021764,
+   "lo2": 1.042476039223055,
+   "hi2": 1.1993330585691573,
+   "word": "maker lost",
+   "picked_off_pts": 4.2968137429610085,
+   "cap_offered": 915,
+   "cap_taken": 3
+  },
+  "M4@0h B5 lead 5": {
+   "offered": 104252,
+   "taken": 21459,
+   "loss_ratio": 0.7678365317475239,
+   "lo": 0.7134481702079084,
+   "hi": 0.8442502386953044,
+   "lo2": 0.6877191916981359,
+   "hi2": 0.8763899431266926,
+   "word": "maker made a margin",
+   "picked_off_pts": -1.0317349363903245,
+   "cap_offered": 915,
+   "cap_taken": 11
+  },
+  "M4@0h B6 lead 5": {
+   "offered": 104252,
+   "taken": 3264,
+   "loss_ratio": 1.2463268821562468,
+   "lo": 1.1286948785174107,
+   "hi": 1.3530985957843462,
+   "lo2": 1.1000585029789218,
+   "hi2": 1.3898944891458251,
+   "word": "maker lost",
+   "picked_off_pts": 5.980392156862741,
+   "cap_offered": 915,
+   "cap_taken": 7
+  },
+  "M4@0h B7 lead 5": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h BE lead 5": {
+   "offered": 104252,
+   "taken": 104252,
+   "loss_ratio": 0.9237718403082741,
+   "lo": 0.8822727270315209,
+   "hi": 0.9671829951430847,
+   "lo2": 0.8633256199897634,
+   "hi2": 0.9825185659590066,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 915,
+   "cap_taken": 915
+  },
+  "M4h@0h B0 lead 5": {
+   "offered": 104252,
+   "taken": 73426,
+   "loss_ratio": 0.7600667934366137,
+   "lo": 0.7445445245402166,
+   "hi": 0.8043838189867718,
+   "lo2": 0.6814416270983159,
+   "hi2": 0.8398529670276961,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.08961403317625863,
+   "cap_offered": 915,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 5": {
+   "offered": 104252,
+   "taken": 22568,
+   "loss_ratio": 1.1763083949301105,
+   "lo": 1.1235739080423615,
+   "hi": 1.2384985213344994,
+   "lo2": 1.0835422093357092,
+   "hi2": 1.2715407355643717,
+   "word": "maker lost",
+   "picked_off_pts": 3.8443814250265884,
+   "cap_offered": 915,
+   "cap_taken": 11
+  },
+  "M4h@0h B5 lead 5": {
+   "offered": 104252,
+   "taken": 38401,
+   "loss_ratio": 0.8085100955444251,
+   "lo": 0.7506606743134961,
+   "hi": 0.8696614615894288,
+   "lo2": 0.7294665705389388,
+   "hi2": 0.9023970791537392,
+   "word": "maker made a margin",
+   "picked_off_pts": -0.9333090284107198,
+   "cap_offered": 915,
+   "cap_taken": 24
+  },
+  "M4h@0h B6 lead 5": {
+   "offered": 104252,
+   "taken": 7783,
+   "loss_ratio": 1.2567001635580275,
+   "lo": 1.1763862397255742,
+   "hi": 1.3226407540533907,
+   "lo2": 1.151488681370817,
+   "hi2": 1.3702830680342923,
+   "word": "maker lost",
+   "picked_off_pts": 5.062315302582548,
+   "cap_offered": 915,
+   "cap_taken": 7
+  },
+  "M4h@0h B7 lead 5": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B4 lead 5": {
+   "offered": 104252,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 915,
+   "cap_taken": 15
+  },
+  "M4@12h B2 lead 5": {
+   "offered": 104324,
+   "taken": 13866,
+   "loss_ratio": 1.3756223378643433,
+   "lo": 1.3269696125649746,
+   "hi": 1.4300142208856803,
+   "lo2": 1.29333062372002,
+   "hi2": 1.4626215815200219,
+   "word": "maker lost",
+   "picked_off_pts": 11.172652531371702,
+   "cap_offered": 843,
+   "cap_taken": 15
+  },
+  "M4h@12h B2 lead 5": {
+   "offered": 104324,
+   "taken": 18823,
+   "loss_ratio": 1.4034691821376828,
+   "lo": 1.3602611027640057,
+   "hi": 1.460184462730033,
+   "lo2": 1.3113851137386625,
+   "hi2": 1.500509686224593,
+   "word": "maker lost",
+   "picked_off_pts": 9.380013812888489,
+   "cap_offered": 843,
+   "cap_taken": 49
+  },
+  "M4@24h B2 lead 5": {
+   "offered": 104493,
+   "taken": 16188,
+   "loss_ratio": 1.474564310487539,
+   "lo": 1.4303043390599126,
+   "hi": 1.5274789547344014,
+   "lo2": 1.3807432101137571,
+   "hi2": 1.5708736014694589,
+   "word": "maker lost",
+   "picked_off_pts": 12.839140103780577,
+   "cap_offered": 674,
+   "cap_taken": 13
+  },
+  "M4h@24h B2 lead 5": {
+   "offered": 104493,
+   "taken": 21390,
+   "loss_ratio": 1.4728323952948394,
+   "lo": 1.4268231751795228,
+   "hi": 1.5333772758975937,
+   "lo2": 1.3562717392505406,
+   "hi2": 1.5923989303103956,
+   "word": "maker lost",
+   "picked_off_pts": 10.244974287050024,
+   "cap_offered": 674,
+   "cap_taken": 63
+  },
+  "M4@48h B2 lead 5": {
+   "offered": 104669,
+   "taken": 18806,
+   "loss_ratio": 1.683450206208416,
+   "lo": 1.6457313895350745,
+   "hi": 1.73416149068323,
+   "lo2": 1.5705853957359874,
+   "hi2": 1.808339406878783,
+   "word": "maker lost",
+   "picked_off_pts": 16.339466127831543,
+   "cap_offered": 498,
+   "cap_taken": 10
+  },
+  "M4h@48h B2 lead 5": {
+   "offered": 104669,
+   "taken": 23733,
+   "loss_ratio": 1.6817887649860899,
+   "lo": 1.6326545908576007,
+   "hi": 1.7494674022609473,
+   "lo2": 1.540617656652873,
+   "hi2": 1.8345354820388922,
+   "word": "maker lost",
+   "picked_off_pts": 13.308894787848146,
+   "cap_offered": 498,
+   "cap_taken": 80
+  },
+  "M4@0h BE lead 7": {
+   "offered": 104838,
+   "taken": 104838,
+   "loss_ratio": 0.8638788985933178,
+   "lo": 0.8273568162273366,
+   "hi": 0.9146506014102375,
+   "lo2": 0.8026324768658432,
+   "hi2": 0.9315356486098312,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 501,
+   "cap_taken": 501
+  },
+  "M4@0h B0 lead 7": {
+   "offered": 104838,
+   "taken": 66442,
+   "loss_ratio": 0.765070238767712,
+   "lo": 0.7339976280526657,
+   "hi": 0.8505046032097479,
+   "lo2": 0.6828268856497878,
+   "hi2": 0.8809307779427371,
+   "word": "maker made a margin",
+   "picked_off_pts": 0.21131212185063614,
+   "cap_offered": 501,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 7": {
+   "offered": 104838,
+   "taken": 15835,
+   "loss_ratio": 1.1168178483075664,
+   "lo": 1.0787189986094852,
+   "hi": 1.1673565234966312,
+   "lo2": 1.0317613369404002,
+   "hi2": 1.2138097731584632,
+   "word": "maker lost",
+   "picked_off_pts": 3.7676034101673475,
+   "cap_offered": 501,
+   "cap_taken": 17
+  },
+  "M4@0h B5 lead 7": {
+   "offered": 71754,
+   "taken": 17975,
+   "loss_ratio": 0.7496001480543046,
+   "lo": 0.6926416677459863,
+   "hi": 0.8676039670443458,
+   "lo2": 0.6506972045237042,
+   "hi2": 0.9274804393475566,
+   "word": "maker made a margin",
+   "picked_off_pts": -2.462308762169682,
+   "cap_offered": 456,
+   "cap_taken": 0
+  },
+  "M4@0h B6 lead 7": {
+   "offered": 104838,
+   "taken": 11507,
+   "loss_ratio": 1.3238865087796818,
+   "lo": 1.2357232207768543,
+   "hi": 1.4890352491282957,
+   "lo2": 1.1303694694683617,
+   "hi2": 1.5639367331703848,
+   "word": "maker lost",
+   "picked_off_pts": 5.061267054836185,
+   "cap_offered": 501,
+   "cap_taken": 5
+  },
+  "M4@0h B7 lead 7": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h BE lead 7": {
+   "offered": 104838,
+   "taken": 104838,
+   "loss_ratio": 0.9542497279967569,
+   "lo": 0.9150169664480823,
+   "hi": 1.0090902354992746,
+   "lo2": 0.8830516691248258,
+   "hi2": 1.0315883690108933,
+   "word": "can't tell",
+   "picked_off_pts": null,
+   "cap_offered": 501,
+   "cap_taken": 501
+  },
+  "M4h@0h B0 lead 7": {
+   "offered": 104838,
+   "taken": 71355,
+   "loss_ratio": 0.957398336628918,
+   "lo": 0.9213845495964215,
+   "hi": 1.058477583350093,
+   "lo2": 0.8626962643926439,
+   "hi2": 1.0878023020822492,
+   "word": "can't tell",
+   "picked_off_pts": 0.21610258566323315,
+   "cap_offered": 501,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 7": {
+   "offered": 104838,
+   "taken": 23056,
+   "loss_ratio": 1.1597396708088448,
+   "lo": 1.1124894504379823,
+   "hi": 1.2186097374359988,
+   "lo2": 1.0620263469170261,
+   "hi2": 1.2667509453246428,
+   "word": "maker lost",
+   "picked_off_pts": 2.8417765440666183,
+   "cap_offered": 501,
+   "cap_taken": 39
+  },
+  "M4h@0h B5 lead 7": {
+   "offered": 71754,
+   "taken": 24579,
+   "loss_ratio": 0.8291142358775545,
+   "lo": 0.7631775937451617,
+   "hi": 0.9532333142632645,
+   "lo2": 0.7220693984628036,
+   "hi2": 1.0278449584042701,
+   "word": "maker made a margin",
+   "picked_off_pts": -2.0928434842751935,
+   "cap_offered": 456,
+   "cap_taken": 0
+  },
+  "M4h@0h B6 lead 7": {
+   "offered": 104838,
+   "taken": 31944,
+   "loss_ratio": 1.1685975718127968,
+   "lo": 1.1040368270108682,
+   "hi": 1.3237661907840075,
+   "lo2": 1.0080351602727256,
+   "hi2": 1.3936394994177637,
+   "word": "maker lost",
+   "picked_off_pts": 1.4469070874029557,
+   "cap_offered": 501,
+   "cap_taken": 5
+  },
+  "M4h@0h B7 lead 7": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B4 lead 7": {
+   "offered": 104838,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 501,
+   "cap_taken": 14
+  },
+  "M4@12h B2 lead 7": {
+   "offered": 104964,
+   "taken": 14778,
+   "loss_ratio": 1.356889544575289,
+   "lo": 1.3127123217670384,
+   "hi": 1.425155512554548,
+   "lo2": 1.2629728353596004,
+   "hi2": 1.4723751472000521,
+   "word": "maker lost",
+   "picked_off_pts": 9.794288807687101,
+   "cap_offered": 375,
+   "cap_taken": 1
+  },
+  "M4h@12h B2 lead 7": {
+   "offered": 104964,
+   "taken": 19928,
+   "loss_ratio": 1.422643954199046,
+   "lo": 1.3777807747252429,
+   "hi": 1.5032264815484717,
+   "lo2": 1.3145585883453004,
+   "hi2": 1.5458847711664536,
+   "word": "maker lost",
+   "picked_off_pts": 8.529706945002005,
+   "cap_offered": 375,
+   "cap_taken": 31
+  },
+  "M4@24h B2 lead 7": {
+   "offered": 105134,
+   "taken": 16774,
+   "loss_ratio": 1.4601767176207945,
+   "lo": 1.41152468388964,
+   "hi": 1.526019842271151,
+   "lo2": 1.362116643944358,
+   "hi2": 1.55589663880453,
+   "word": "maker lost",
+   "picked_off_pts": 12.564683438655061,
+   "cap_offered": 205,
+   "cap_taken": 1
+  },
+  "M4h@24h B2 lead 7": {
+   "offered": 105134,
+   "taken": 20886,
+   "loss_ratio": 1.5057341344016955,
+   "lo": 1.4627038603893785,
+   "hi": 1.564806455123167,
+   "lo2": 1.4045872521819147,
+   "hi2": 1.604253341111085,
+   "word": "maker lost",
+   "picked_off_pts": 10.939385234128117,
+   "cap_offered": 205,
+   "cap_taken": 48
+  },
+  "M4@48h B2 lead 7": {
+   "offered": 105193,
+   "taken": 17093,
+   "loss_ratio": 1.5763713265995776,
+   "lo": 1.531964073389255,
+   "hi": 1.635800666004557,
+   "lo2": 1.4736925768946572,
+   "hi2": 1.687240515823714,
+   "word": "maker lost",
+   "picked_off_pts": 16.6863628385889,
+   "cap_offered": 146,
+   "cap_taken": 0
+  },
+  "M4h@48h B2 lead 7": {
+   "offered": 105193,
+   "taken": 20157,
+   "loss_ratio": 1.6295097704501385,
+   "lo": 1.5823984862816554,
+   "hi": 1.693098464643591,
+   "lo2": 1.515351963139234,
+   "hi2": 1.7481002548043831,
+   "word": "maker lost",
+   "picked_off_pts": 15.040928709629409,
+   "cap_offered": 146,
+   "cap_taken": 36
+  },
+  "M4@0h BE lead 10": {
+   "offered": 105463,
+   "taken": 105463,
+   "loss_ratio": 0.843131981355319,
+   "lo": 0.8069116952943832,
+   "hi": 0.8951001511070387,
+   "lo2": 0.7789611997743738,
+   "hi2": 0.9173355599282892,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 105,
+   "cap_taken": 105
+  },
+  "M4@0h B0 lead 10": {
+   "offered": 105463,
+   "taken": 58903,
+   "loss_ratio": 0.875746502205187,
+   "lo": 0.8169428276448166,
+   "hi": 1.0112342983221607,
+   "lo2": 0.7831286475527458,
+   "hi2": 1.040262469521216,
+   "word": "can't tell",
+   "picked_off_pts": 0.37994669201908277,
+   "cap_offered": 105,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 10": {
+   "offered": 105463,
+   "taken": 8480,
+   "loss_ratio": 0.8873393133034335,
+   "lo": 0.8195345044015,
+   "hi": 0.9491918505197596,
+   "lo2": 0.7927356688926156,
+   "hi2": 0.9681262086175629,
+   "word": "maker made a margin",
+   "picked_off_pts": 1.0613207547169878,
+   "cap_offered": 105,
+   "cap_taken": 0
+  },
+  "M4@0h B5 lead 10": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B6 lead 10": {
+   "offered": 105463,
+   "taken": 10037,
+   "loss_ratio": 0.9332632290532167,
+   "lo": 0.8719763064292901,
+   "hi": 1.0232153612531598,
+   "lo2": 0.8253848335098666,
+   "hi2": 1.0667027631035155,
+   "word": "can't tell",
+   "picked_off_pts": 0.4981568197668637,
+   "cap_offered": 105,
+   "cap_taken": 0
+  },
+  "M4@0h B7 lead 10": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h BE lead 10": {
+   "offered": 105463,
+   "taken": 105463,
+   "loss_ratio": 0.9274022133509078,
+   "lo": 0.8880757931790227,
+   "hi": 0.9837475491594204,
+   "lo2": 0.8536242352052055,
+   "hi2": 1.012332696802904,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 105,
+   "cap_taken": 105
+  },
+  "M4h@0h B0 lead 10": {
+   "offered": 105463,
+   "taken": 65616,
+   "loss_ratio": 1.0418552702041666,
+   "lo": 0.9828723683234054,
+   "hi": 1.188060233059226,
+   "lo2": 0.9382094226808166,
+   "hi2": 1.2126930729324923,
+   "word": "can't tell",
+   "picked_off_pts": 0.3547915142648142,
+   "cap_offered": 105,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 10": {
+   "offered": 105463,
+   "taken": 10683,
+   "loss_ratio": 0.9079232882307763,
+   "lo": 0.8339348539493951,
+   "hi": 0.9696719627292415,
+   "lo2": 0.811534181302263,
+   "hi2": 0.9919189138964474,
+   "word": "maker made a margin",
+   "picked_off_pts": 1.209398109145371,
+   "cap_offered": 105,
+   "cap_taken": 51
+  },
+  "M4h@0h B5 lead 10": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h B6 lead 10": {
+   "offered": 105463,
+   "taken": 44457,
+   "loss_ratio": 1.0796809680003798,
+   "lo": 1.029913314788357,
+   "hi": 1.257786160426796,
+   "lo2": 0.9599963511952506,
+   "hi2": 1.2919856889473085,
+   "word": "maker lost",
+   "picked_off_pts": 0.6086780484513123,
+   "cap_offered": 105,
+   "cap_taken": 0
+  },
+  "M4h@0h B7 lead 10": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B4 lead 10": {
+   "offered": 105463,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 105,
+   "cap_taken": 0
+  },
+  "M4@12h B2 lead 10": {
+   "offered": 105461,
+   "taken": 21177,
+   "loss_ratio": 1.2029565335322439,
+   "lo": 1.137761733408927,
+   "hi": 1.2952618099809423,
+   "lo2": 1.0878467308764426,
+   "hi2": 1.3223985389755757,
+   "word": "maker lost",
+   "picked_off_pts": 6.151012891344385,
+   "cap_offered": 107,
+   "cap_taken": 0
+  },
+  "M4h@12h B2 lead 10": {
+   "offered": 105461,
+   "taken": 29980,
+   "loss_ratio": 1.2552659903537684,
+   "lo": 1.1902115704768044,
+   "hi": 1.3481330991425866,
+   "lo2": 1.1347829626488735,
+   "hi2": 1.391811372126684,
+   "word": "maker lost",
+   "picked_off_pts": 4.561040693795862,
+   "cap_offered": 107,
+   "cap_taken": 3
+  },
+  "M4@24h B2 lead 10": {
+   "offered": 105537,
+   "taken": 27568,
+   "loss_ratio": 1.5752672575070088,
+   "lo": 1.450037275266285,
+   "hi": 1.751650093868082,
+   "lo2": 1.4009225575148232,
+   "hi2": 1.7890165626134689,
+   "word": "maker lost",
+   "picked_off_pts": 9.730847359257105,
+   "cap_offered": 31,
+   "cap_taken": 0
+  },
+  "M4h@24h B2 lead 10": {
+   "offered": 105537,
+   "taken": 35239,
+   "loss_ratio": 1.6251997610763218,
+   "lo": 1.4857697745987595,
+   "hi": 1.8050350915753886,
+   "lo2": 1.4381731441750991,
+   "hi2": 1.850214226079602,
+   "word": "maker lost",
+   "picked_off_pts": 7.617128749396976,
+   "cap_offered": 31,
+   "cap_taken": 5
+  },
+  "M4@48h B2 lead 10": {
+   "offered": 105568,
+   "taken": 27106,
+   "loss_ratio": 1.686917142536993,
+   "lo": 1.5426160259686281,
+   "hi": 1.8891677618171296,
+   "lo2": 1.4955465887176185,
+   "hi2": 1.9238546388448967,
+   "word": "maker lost",
+   "picked_off_pts": 12.513096731350991,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@48h B2 lead 10": {
+   "offered": 105568,
+   "taken": 32172,
+   "loss_ratio": 1.736204618653191,
+   "lo": 1.5652295551106008,
+   "hi": 1.936768567004305,
+   "lo2": 1.541301055842065,
+   "hi2": 1.9753385935414256,
+   "word": "maker lost",
+   "picked_off_pts": 10.580629118488128,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h BE lead 14": {
+   "offered": 105913,
+   "taken": 105913,
+   "loss_ratio": 0.8382459493115527,
+   "lo": 0.7941048067803754,
+   "hi": 0.9019450590673798,
+   "lo2": 0.7855486085443344,
+   "hi2": 0.9210784225105896,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B0 lead 14": {
+   "offered": 105913,
+   "taken": 31265,
+   "loss_ratio": 1.008341389931875,
+   "lo": 0.9550417093693316,
+   "hi": 1.0779416190189588,
+   "lo2": 0.933154126943386,
+   "hi2": 1.1118985514820132,
+   "word": "can't tell",
+   "picked_off_pts": 3.237486006716778,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B3 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B5 lead 14": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B6 lead 14": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B7 lead 14": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h BE lead 14": {
+   "offered": 105913,
+   "taken": 105913,
+   "loss_ratio": 0.9230264018311003,
+   "lo": 0.8744547348518509,
+   "hi": 0.9931124608371613,
+   "lo2": 0.8652070986575349,
+   "hi2": 1.0135486568267797,
+   "word": "maker made a margin",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h B0 lead 14": {
+   "offered": 105913,
+   "taken": 47609,
+   "loss_ratio": 1.0756804468601064,
+   "lo": 1.0219661201181762,
+   "hi": 1.1536314194110455,
+   "lo2": 1.0071461472886711,
+   "hi2": 1.1782335933075565,
+   "word": "maker lost",
+   "picked_off_pts": 2.602029028124933,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h B3 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h B5 lead 14": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h B6 lead 14": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@0h B7 lead 14": {
+   "offered": 0,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@0h B4 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@12h B2 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@12h B2 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@24h B2 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@24h B2 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4@48h B2 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  },
+  "M4h@48h B2 lead 14": {
+   "offered": 105913,
+   "taken": 0,
+   "loss_ratio": null,
+   "lo": null,
+   "hi": null,
+   "lo2": null,
+   "hi2": null,
+   "word": "does not fire",
+   "picked_off_pts": null,
+   "cap_offered": 0,
+   "cap_taken": 0
+  }
+ },
+ "K": {
+  "M4@0h": {
+   "1": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 4039,
+      "loss_ratio": 1.1333289720329787,
+      "lo": 1.0994199691699496,
+      "hi": 1.1710641551421073,
+      "picked_off_pts": 1.40133696459519
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1511,
+      "loss_ratio": 1.1740305717134343,
+      "lo": 1.1379718684111717,
+      "hi": 1.2180361470138923,
+      "picked_off_pts": 1.4427531436135177
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 778,
+      "loss_ratio": 1.348134899943535,
+      "lo": 1.2719376289237299,
+      "hi": 1.4237555916852673,
+      "picked_off_pts": 1.208226221079689
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 2232,
+      "loss_ratio": 1.115671168437546,
+      "lo": 1.0904507133286339,
+      "hi": 1.141902885449979,
+      "picked_off_pts": -0.3673835125448055
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 866,
+      "loss_ratio": 1.1545526108632904,
+      "lo": 1.1188130480232517,
+      "hi": 1.1882244127621635,
+      "picked_off_pts": 1.2009237875288625
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 468,
+      "loss_ratio": 1.1741268226517463,
+      "lo": 1.0981660626753322,
+      "hi": 1.2592667817609424,
+      "picked_off_pts": 0.7692307692307665
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1014,
+      "loss_ratio": 1.6420475015935483,
+      "lo": 1.457796783128432,
+      "hi": 1.7499211493465159,
+      "picked_off_pts": 4.280078895463507
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 2331,
+      "loss_ratio": 1.4627866482067484,
+      "lo": 1.404709541898513,
+      "hi": 1.5143659468128272,
+      "picked_off_pts": 1.1926211926211905
+     },
+     {
+      "buyer": "B7",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1411,
+      "loss_ratio": 1.3183915622940012,
+      "lo": 1.2516512435033753,
+      "hi": 1.3882841957398568,
+      "picked_off_pts": 2.2253720765414653
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 654,
+      "loss_ratio": 1.637736032624999,
+      "lo": 1.3531509085441815,
+      "hi": 1.9399573593530914,
+      "picked_off_pts": 7.889908256880735
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 913,
+      "loss_ratio": 1.3478478971228722,
+      "lo": 1.2802388161128067,
+      "hi": 1.4428895950965603,
+      "picked_off_pts": 0.7228915662650603
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 383,
+      "loss_ratio": 1.4639573695613983,
+      "lo": 1.2484852935776447,
+      "hi": 1.6454068810809952,
+      "picked_off_pts": 1.0443864229765065
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 8280,
+      "loss_ratio": 1.0830745414546077,
+      "lo": 1.0102222488947568,
+      "hi": 1.1525805987723843,
+      "picked_off_pts": 3.6183574879227076
+     },
+     "B5": {
+      "taken": 18633,
+      "loss_ratio": 0.6903871817356254,
+      "lo": 0.671282576288234,
+      "hi": 0.7274176326232896,
+      "picked_off_pts": -0.9864219395695817
+     },
+     "B6": {
+      "taken": 13521,
+      "loss_ratio": 1.208080669310019,
+      "lo": 1.1727221577567937,
+      "hi": 1.2444297150685066,
+      "picked_off_pts": 1.878559278159897
+     },
+     "B7": {
+      "taken": 19086,
+      "loss_ratio": 0.8245984611823992,
+      "lo": 0.7877004708126732,
+      "hi": 0.8805317125788513,
+      "picked_off_pts": -1.4156973697998565
+     }
+    },
+    "K2": false,
+    "K2_BE_loss_ratio": 0.8163980753633775,
+    "K3": true,
+    "K3_BE_upper": 0.8576008674153732,
+    "BE_lower": 0.7805976610071614,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1",
+     "K2"
+    ]
+   },
+   "2": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 3647,
+      "loss_ratio": 1.1053978389392032,
+      "lo": 1.0691803795480124,
+      "hi": 1.1467529812693809,
+      "picked_off_pts": 1.4148615300246692
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1453,
+      "loss_ratio": 1.142114728488687,
+      "lo": 1.0869761587888496,
+      "hi": 1.2019662321008762,
+      "picked_off_pts": 0.9222298692360686
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 714,
+      "loss_ratio": 1.260995349382196,
+      "lo": 1.133268250056322,
+      "hi": 1.373677718386723,
+      "picked_off_pts": 0.9243697478991564
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 2007,
+      "loss_ratio": 1.1003301763232745,
+      "lo": 1.0783476860906114,
+      "hi": 1.1267175219661767,
+      "picked_off_pts": 0.7075236671649221
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 797,
+      "loss_ratio": 1.129281349765903,
+      "lo": 1.0775451043216233,
+      "hi": 1.1716965633648175,
+      "picked_off_pts": 0.6022584692597088
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 458,
+      "loss_ratio": 1.1331717433344126,
+      "lo": 1.064369911363678,
+      "hi": 1.2141933504284743,
+      "picked_off_pts": 1.0480349344978213
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 991,
+      "loss_ratio": 1.5984425431630718,
+      "lo": 1.3708586727511938,
+      "hi": 1.835344864221665,
+      "picked_off_pts": 3.208879919273455
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1905,
+      "loss_ratio": 1.3047617290155344,
+      "lo": 1.2086382772255941,
+      "hi": 1.3738795924968783,
+      "picked_off_pts": 0.5039370078740224
+     },
+     {
+      "buyer": "B7",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1457,
+      "loss_ratio": 1.229968289181199,
+      "lo": 1.2027797576621526,
+      "hi": 1.2713403559752996,
+      "picked_off_pts": 1.8119423472889584
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 719,
+      "loss_ratio": 1.6795431642593215,
+      "lo": 1.5296023034011157,
+      "hi": 1.8667774923864093,
+      "picked_off_pts": 7.399165507649511
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 644,
+      "loss_ratio": 1.3541666666666667,
+      "lo": 1.2673035679469682,
+      "hi": 1.439867999128296,
+      "picked_off_pts": 1.9254658385093104
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 351,
+      "loss_ratio": 1.2408850717343112,
+      "lo": 1.0172226314497177,
+      "hi": 1.4355702404010482,
+      "picked_off_pts": 3.703703703703709
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 379,
+      "loss_ratio": 1.48339289903269,
+      "lo": 1.1845445144307605,
+      "hi": 1.728003252712005,
+      "picked_off_pts": 3.377308707124016
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 9062,
+      "loss_ratio": 1.0765166866548117,
+      "lo": 0.9964663597221116,
+      "hi": 1.154566261023028,
+      "picked_off_pts": 3.6239240785698486
+     },
+     "B5": {
+      "taken": 18811,
+      "loss_ratio": 0.6915360021699459,
+      "lo": 0.6744530280032727,
+      "hi": 0.7351821515619711,
+      "picked_off_pts": -1.5055020998352042
+     },
+     "B6": {
+      "taken": 12004,
+      "loss_ratio": 1.1633085387211548,
+      "lo": 1.1128737760928442,
+      "hi": 1.2095853412487056,
+      "picked_off_pts": 2.145951349550146
+     },
+     "B7": {
+      "taken": 21271,
+      "loss_ratio": 0.8023869584454132,
+      "lo": 0.7579993339041946,
+      "hi": 0.8520083409227768,
+      "picked_off_pts": -1.2956607587795599
+     }
+    },
+    "K2": false,
+    "K2_BE_loss_ratio": 0.811616287562774,
+    "K3": true,
+    "K3_BE_upper": 0.8501967522129077,
+    "BE_lower": 0.7759017617458206,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1",
+     "K2"
+    ]
+   },
+   "3": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 2730,
+      "loss_ratio": 1.1160903295662326,
+      "lo": 1.0784123605336027,
+      "hi": 1.1574880755638317,
+      "picked_off_pts": 3.435897435897428
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1305,
+      "loss_ratio": 1.1077622217348124,
+      "lo": 1.0572336942277574,
+      "hi": 1.161368261396462,
+      "picked_off_pts": 0.09195402298849409
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 474,
+      "loss_ratio": 1.125272144621933,
+      "lo": 1.0141987829614605,
+      "hi": 1.246861495892189,
+      "picked_off_pts": 3.1223628691983087
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 664,
+      "loss_ratio": 1.1882376356447526,
+      "lo": 1.0962241169305724,
+      "hi": 1.2968985386468368,
+      "picked_off_pts": 0.8132530120481873
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 682,
+      "loss_ratio": 1.1106004901960784,
+      "lo": 1.0700938938796116,
+      "hi": 1.1419353469318447,
+      "picked_off_pts": 0.4398826979472137
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1252,
+      "loss_ratio": 1.5817237752682443,
+      "lo": 1.4887975010674397,
+      "hi": 1.7086319024093035,
+      "picked_off_pts": 3.402555910543126
+     },
+     {
+      "buyer": "B5",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1433,
+      "loss_ratio": 1.060939999408764,
+      "lo": 1.007488496586569,
+      "hi": 1.1322076648216912,
+      "picked_off_pts": 2.0237264480111676
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 585,
+      "loss_ratio": 1.263177387140722,
+      "lo": 1.1993626244338722,
+      "hi": 1.3509374091848034,
+      "picked_off_pts": 0.9914529914530013
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 867,
+      "loss_ratio": 1.6330069298875898,
+      "lo": 1.4107053526763382,
+      "hi": 1.8830924868733334,
+      "picked_off_pts": 8.465974625144174
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 244,
+      "loss_ratio": 1.3131476529864594,
+      "lo": 1.183496794696181,
+      "hi": 1.4918759231905465,
+      "picked_off_pts": 2.2950819672131084
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 464,
+      "loss_ratio": 1.2578742930746474,
+      "lo": 1.040561903427851,
+      "hi": 1.3828104887646648,
+      "picked_off_pts": 3.7500000000000004
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 269,
+      "loss_ratio": 1.2989916843237257,
+      "lo": 1.0312004230565839,
+      "hi": 1.4795272643006114,
+      "picked_off_pts": 4.386617100371748
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 10899,
+      "loss_ratio": 1.090354965687325,
+      "lo": 1.0391995591118701,
+      "hi": 1.1416119940314062,
+      "picked_off_pts": 4.097623635195891
+     },
+     "B5": {
+      "taken": 18977,
+      "loss_ratio": 0.7315961536693422,
+      "lo": 0.7071418847710437,
+      "hi": 0.7741151992771088,
+      "picked_off_pts": -1.0686620646045197
+     },
+     "B6": {
+      "taken": 7912,
+      "loss_ratio": 1.126311096510782,
+      "lo": 1.0880992630600446,
+      "hi": 1.1674755620048625,
+      "picked_off_pts": 2.3306370070778515
+     },
+     "B7": {
+      "taken": 6848,
+      "loss_ratio": 0.7149552988286295,
+      "lo": 0.6893043927946908,
+      "hi": 0.7561407796651595,
+      "picked_off_pts": -0.6571261682242951
+     }
+    },
+    "K2": false,
+    "K2_BE_loss_ratio": 0.8085806788814198,
+    "K3": true,
+    "K3_BE_upper": 0.8483325517783559,
+    "BE_lower": 0.7722504849133451,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1",
+     "K2"
+    ]
+   },
+   "5": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 253,
+      "loss_ratio": 1.3513513513513513,
+      "lo": 1.3118828971898087,
+      "hi": 1.4058330156309569,
+      "picked_off_pts": 16.047430830039534
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1741,
+      "loss_ratio": 1.1228094052299953,
+      "lo": 1.0208136898129028,
+      "hi": 1.2278065058460912,
+      "picked_off_pts": 3.8598506605399265
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 266,
+      "loss_ratio": 1.2167809970550374,
+      "lo": 1.160793053814366,
+      "hi": 1.2909042476896913,
+      "picked_off_pts": 7.744360902255643
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 524,
+      "loss_ratio": 1.1381673183384307,
+      "lo": 1.0133746331297024,
+      "hi": 1.2246170288564304,
+      "picked_off_pts": 3.435114503816794
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 168,
+      "loss_ratio": 1.285300506879073,
+      "lo": 1.1307352964596837,
+      "hi": 1.431609947643979,
+      "picked_off_pts": 3.6904761904761942
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1559,
+      "loss_ratio": 1.4173144327146792,
+      "lo": 1.2835756855130485,
+      "hi": 1.5563922032523099,
+      "picked_off_pts": 3.6433611289288015
+     },
+     {
+      "buyer": "B5",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1604,
+      "loss_ratio": 1.0576087208867404,
+      "lo": 1.0005686993034502,
+      "hi": 1.165496591805421,
+      "picked_off_pts": 3.316708229426435
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 1007,
+      "loss_ratio": 1.4259894874728483,
+      "lo": 1.2675439607291834,
+      "hi": 1.5150141789788545,
+      "picked_off_pts": 6.752730883813307
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 809,
+      "loss_ratio": 1.3912969027590487,
+      "lo": 1.2654069378368842,
+      "hi": 1.512180817727589,
+      "picked_off_pts": 6.749072929542644
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 458,
+      "loss_ratio": 1.465067301529164,
+      "lo": 1.0747058337237179,
+      "hi": 1.6935571869918618,
+      "picked_off_pts": 5.720524017467249
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 1016,
+      "loss_ratio": 1.3190087614986126,
+      "lo": 1.0326899793462003,
+      "hi": 1.5982560372286354,
+      "picked_off_pts": 4.311023622047244
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 14029,
+      "loss_ratio": 1.1180026094788136,
+      "lo": 1.0781316673620829,
+      "hi": 1.1704169346021764,
+      "picked_off_pts": 4.2968137429610085
+     },
+     "B5": {
+      "taken": 21459,
+      "loss_ratio": 0.7678365317475239,
+      "lo": 0.7134481702079084,
+      "hi": 0.8442502386953044,
+      "picked_off_pts": -1.0317349363903245
+     },
+     "B6": {
+      "taken": 3264,
+      "loss_ratio": 1.2463268821562468,
+      "lo": 1.1286948785174107,
+      "hi": 1.3530985957843462,
+      "picked_off_pts": 5.980392156862741
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": false,
+    "K2_BE_loss_ratio": 0.8382354695908456,
+    "K3": true,
+    "K3_BE_upper": 0.8794562458581526,
+    "BE_lower": 0.7993030700587361,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1",
+     "K2"
+    ]
+   },
+   "7": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 5522,
+      "loss_ratio": 1.141146341364424,
+      "lo": 1.0723802114951888,
+      "hi": 1.2280441177146129,
+      "picked_off_pts": 3.915248098515034
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 5360,
+      "loss_ratio": 1.2765982831542715,
+      "lo": 1.1897249957509821,
+      "hi": 1.4644359162107168,
+      "picked_off_pts": 4.134328358208955
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 2213,
+      "loss_ratio": 1.2039512352350075,
+      "lo": 1.1400272542958754,
+      "hi": 1.2888418079096045,
+      "picked_off_pts": 4.247627654767289
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 2661,
+      "loss_ratio": 1.3228107482117095,
+      "lo": 1.1773989503613613,
+      "hi": 1.546415197319547,
+      "picked_off_pts": 3.2243517474633583
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 630,
+      "loss_ratio": 1.2138800909712435,
+      "lo": 1.1157437312819307,
+      "hi": 1.3574582882279156,
+      "picked_off_pts": 4.857142857142859
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 921,
+      "loss_ratio": 1.4031274331689592,
+      "lo": 1.1782768593565893,
+      "hi": 1.7241943756342961,
+      "picked_off_pts": 3.4961997828447307
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 1066,
+      "loss_ratio": 1.4935442835880084,
+      "lo": 1.3832554448461336,
+      "hi": 1.631329013566229,
+      "picked_off_pts": 8.330206378986865
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 650,
+      "loss_ratio": 1.3760566149007274,
+      "lo": 1.1919409412488464,
+      "hi": 1.5507836018317491,
+      "picked_off_pts": 5.476923076923076
+     },
+     {
+      "buyer": "B3",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 395,
+      "loss_ratio": 1.2738979301627429,
+      "lo": 1.0838824784163996,
+      "hi": 1.5350056158742045,
+      "picked_off_pts": 5.518987341772158
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 434,
+      "loss_ratio": 1.5659009411064657,
+      "lo": 1.2529521067605711,
+      "hi": 1.9686157224251832,
+      "picked_off_pts": 7.096774193548389
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 596,
+      "loss_ratio": 1.1663495387811222,
+      "lo": 1.0809911857641776,
+      "hi": 1.266651185374401,
+      "picked_off_pts": 0.10067114093960106
+     }
+    ],
+    "K1_barely_fires": [
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 88
+     }
+    ],
+    "K1_pooled": {
+     "B3": {
+      "taken": 15835,
+      "loss_ratio": 1.1168178483075664,
+      "lo": 1.0787189986094852,
+      "hi": 1.1673565234966312,
+      "picked_off_pts": 3.7676034101673475
+     },
+     "B5": {
+      "taken": 17975,
+      "loss_ratio": 0.7496001480543046,
+      "lo": 0.6926416677459863,
+      "hi": 0.8676039670443458,
+      "picked_off_pts": -2.462308762169682
+     },
+     "B6": {
+      "taken": 11507,
+      "loss_ratio": 1.3238865087796818,
+      "lo": 1.2357232207768543,
+      "hi": 1.4890352491282957,
+      "picked_off_pts": 5.061267054836185
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.8638788985933178,
+    "K3": true,
+    "K3_BE_upper": 0.9146506014102375,
+    "BE_lower": 0.8273568162273366,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "cold 1d",
+      "cold 3d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1"
+    ]
+   },
+   "10": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 554,
+      "loss_ratio": 1.2817212311096748,
+      "lo": 1.0865457294028722,
+      "hi": 1.4815615388425807,
+      "picked_off_pts": -0.07220216606497742
+     }
+    ],
+    "K1_barely_fires": [
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 26
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 73
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 26
+     }
+    ],
+    "K1_pooled": {
+     "B3": {
+      "taken": 8480,
+      "loss_ratio": 0.8873393133034335,
+      "lo": 0.8195345044015,
+      "hi": 0.9491918505197596,
+      "picked_off_pts": 1.0613207547169878
+     },
+     "B5": {
+      "taken": 0
+     },
+     "B6": {
+      "taken": 10037,
+      "loss_ratio": 0.9332632290532167,
+      "lo": 0.8719763064292901,
+      "hi": 1.0232153612531598,
+      "picked_off_pts": 0.4981568197668637
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": false,
+    "K2_BE_loss_ratio": 0.843131981355319,
+    "K3": true,
+    "K3_BE_upper": 0.8951001511070387,
+    "BE_lower": 0.8069116952943832,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "cold 1d",
+      "cold 3d",
+      "rain 1d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "rain 1d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1",
+     "K2"
+    ]
+   },
+   "14": {
+    "K1": true,
+    "K1_failed_cells": [],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 0
+     },
+     "B5": {
+      "taken": 0
+     },
+     "B6": {
+      "taken": 0
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": false,
+    "K2_BE_loss_ratio": 0.8382459493115527,
+    "K3": true,
+    "K3_BE_upper": 0.9019450590673798,
+    "BE_lower": 0.7941048067803754,
+    "K4_hours_every_cell": 48,
+    "K4_hours_pooled": 48,
+    "K4_cells_lost": {
+     "12": [],
+     "24": [],
+     "48": []
+    },
+    "works": false,
+    "failed_marks": [
+     "K2"
+    ]
+   }
+  },
+  "M4h@0h": {
+   "1": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 4253,
+      "loss_ratio": 1.1466795988354848,
+      "lo": 1.1145396023757301,
+      "hi": 1.1851195092728914,
+      "picked_off_pts": 1.0063484599106665
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1586,
+      "loss_ratio": 1.1881389380499763,
+      "lo": 1.1498922556955444,
+      "hi": 1.2375222557467078,
+      "picked_off_pts": 0.8196721311475419
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 860,
+      "loss_ratio": 1.3504782875157866,
+      "lo": 1.2867297577405366,
+      "hi": 1.4120278791435596,
+      "picked_off_pts": 0.7906976744185945
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 2588,
+      "loss_ratio": 1.1309659179333356,
+      "lo": 1.112588100273896,
+      "hi": 1.156225094755295,
+      "picked_off_pts": 0.37094281298299947
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 963,
+      "loss_ratio": 1.1649260717158445,
+      "lo": 1.1306964337608385,
+      "hi": 1.1995464829693103,
+      "picked_off_pts": 0.4984423676012595
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 521,
+      "loss_ratio": 1.1734389358055233,
+      "lo": 1.0936024209778,
+      "hi": 1.2452043836936038,
+      "picked_off_pts": 0.6909788867562439
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1923,
+      "loss_ratio": 1.7725187822107131,
+      "lo": 1.5761659342117276,
+      "hi": 1.8829469117006634,
+      "picked_off_pts": 5.002600104004163
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 2652,
+      "loss_ratio": 1.522656287802374,
+      "lo": 1.439728184732547,
+      "hi": 1.593055183716858,
+      "picked_off_pts": 1.9155354449472028
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 1019,
+      "loss_ratio": 1.386386095175093,
+      "lo": 1.2909536566297664,
+      "hi": 1.5034203312219152,
+      "picked_off_pts": 1.1383709519136365
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 624,
+      "loss_ratio": 1.3132083283955476,
+      "lo": 1.1738454191987662,
+      "hi": 1.4280785130954472,
+      "picked_off_pts": -1.4102564102564108
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 17291,
+      "loss_ratio": 1.0350250407967856,
+      "lo": 0.9561094596822433,
+      "hi": 1.107474572338537,
+      "picked_off_pts": 2.2508819617141906
+     },
+     "B5": {
+      "taken": 39471,
+      "loss_ratio": 0.6475646125962691,
+      "lo": 0.6368047249068615,
+      "hi": 0.6647314194669642,
+      "picked_off_pts": -0.9308099617440655
+     },
+     "B6": {
+      "taken": 15066,
+      "loss_ratio": 1.2246046750700772,
+      "lo": 1.1820760094013607,
+      "hi": 1.265675584475577,
+      "picked_off_pts": 1.7536174166998486
+     },
+     "B7": {
+      "taken": 33402,
+      "loss_ratio": 0.8038696816072736,
+      "lo": 0.7602085740823884,
+      "hi": 0.8634794158546076,
+      "picked_off_pts": -1.11490329920364
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.8965455646413496,
+    "K3": true,
+    "K3_BE_upper": 0.9399244347760678,
+    "BE_lower": 0.8583564673822138,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1"
+    ]
+   },
+   "2": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 4034,
+      "loss_ratio": 1.1167530204170135,
+      "lo": 1.0818824332276749,
+      "hi": 1.1564204724963676,
+      "picked_off_pts": 1.348537431829444
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1581,
+      "loss_ratio": 1.1622003711044557,
+      "lo": 1.0995479356405546,
+      "hi": 1.2212598447924319,
+      "picked_off_pts": 1.125869702719795
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 817,
+      "loss_ratio": 1.2594607729913045,
+      "lo": 1.1330785608240284,
+      "hi": 1.3799686588367663,
+      "picked_off_pts": 0.4406364749081959
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 2580,
+      "loss_ratio": 1.1092228033335487,
+      "lo": 1.07292120895635,
+      "hi": 1.1428514965983538,
+      "picked_off_pts": 0.8682170542635648
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 925,
+      "loss_ratio": 1.1345882192770314,
+      "lo": 1.090131386212875,
+      "hi": 1.1678211267936722,
+      "picked_off_pts": 0.648648648648642
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 525,
+      "loss_ratio": 1.150933473083701,
+      "lo": 1.1089612609996558,
+      "hi": 1.1917026576851093,
+      "picked_off_pts": 0.3047619047618966
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1960,
+      "loss_ratio": 1.8287296208635417,
+      "lo": 1.6033153887771816,
+      "hi": 2.004170127746876,
+      "picked_off_pts": 7.459183673469388
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 2319,
+      "loss_ratio": 1.374590876305413,
+      "lo": 1.2806064267146187,
+      "hi": 1.4525947949046172,
+      "picked_off_pts": 1.1125485122897794
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 830,
+      "loss_ratio": 1.4241922140493453,
+      "lo": 1.3122725174716197,
+      "hi": 1.5278627844188961,
+      "picked_off_pts": 2.8192771084337376
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 618,
+      "loss_ratio": 1.2997784776907386,
+      "lo": 1.1052254255508918,
+      "hi": 1.4306277862061019,
+      "picked_off_pts": 5.551115123125783e-15
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 18803,
+      "loss_ratio": 1.0445251910670712,
+      "lo": 0.9629715921284652,
+      "hi": 1.1152190657514363,
+      "picked_off_pts": 2.316651598149233
+     },
+     "B5": {
+      "taken": 39204,
+      "loss_ratio": 0.6798260552428878,
+      "lo": 0.6680248123555481,
+      "hi": 0.6966018779991636,
+      "picked_off_pts": -1.0412202836445241
+     },
+     "B6": {
+      "taken": 14229,
+      "loss_ratio": 1.180532270145291,
+      "lo": 1.1284637330329237,
+      "hi": 1.2294964346033308,
+      "picked_off_pts": 1.8666104434605257
+     },
+     "B7": {
+      "taken": 32030,
+      "loss_ratio": 0.8242891534659734,
+      "lo": 0.7717107544301114,
+      "hi": 0.8857677029515263,
+      "picked_off_pts": -0.9759600374648791
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.8912993963972726,
+    "K3": true,
+    "K3_BE_upper": 0.9316802137628183,
+    "BE_lower": 0.8535156838639116,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1"
+    ]
+   },
+   "3": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 3541,
+      "loss_ratio": 1.1023494361389437,
+      "lo": 1.0619849944689053,
+      "hi": 1.146141741365986,
+      "picked_off_pts": 1.9711945778028817
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 1520,
+      "loss_ratio": 1.1186118354139418,
+      "lo": 1.061308230783934,
+      "hi": 1.175768948644016,
+      "picked_off_pts": 0.34210526315788803
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 866,
+      "loss_ratio": 1.1307138821904428,
+      "lo": 1.0170046276164995,
+      "hi": 1.2657754800826229,
+      "picked_off_pts": 2.6558891454965345
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 812,
+      "loss_ratio": 1.1926716336504726,
+      "lo": 1.09951367950521,
+      "hi": 1.3040275634116125,
+      "picked_off_pts": 0.566502463054186
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 1856,
+      "loss_ratio": 1.074716826453756,
+      "lo": 1.0540401830205084,
+      "hi": 1.09755960982644,
+      "picked_off_pts": 0.6681034482758585
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 848,
+      "loss_ratio": 1.1098585843389708,
+      "lo": 1.0863200560807764,
+      "hi": 1.134250482880429,
+      "picked_off_pts": 0.6132075471698029
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 2372,
+      "loss_ratio": 1.7338290430401389,
+      "lo": 1.6243561386017022,
+      "hi": 1.8165035131503255,
+      "picked_off_pts": 7.0067453625632385
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1043,
+      "loss_ratio": 1.3375134030950087,
+      "lo": 1.2772530353588059,
+      "hi": 1.407598229727253,
+      "picked_off_pts": 1.9367209971236865
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 425,
+      "loss_ratio": 1.4500235850501069,
+      "lo": 1.2960867058149328,
+      "hi": 1.7199987875460716,
+      "picked_off_pts": 3.3411764705882363
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 411,
+      "loss_ratio": 1.345834769109596,
+      "lo": 1.1235725043464475,
+      "hi": 1.4920795334448815,
+      "picked_off_pts": 2.82238442822384
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 21612,
+      "loss_ratio": 1.0597362880324879,
+      "lo": 1.0150617406023388,
+      "hi": 1.1009696478262954,
+      "picked_off_pts": 2.574495650564501
+     },
+     "B5": {
+      "taken": 38293,
+      "loss_ratio": 0.7169635604571224,
+      "lo": 0.6923118625622932,
+      "hi": 0.744596756646326,
+      "picked_off_pts": -0.8591648604183544
+     },
+     "B6": {
+      "taken": 10863,
+      "loss_ratio": 1.13731053299525,
+      "lo": 1.0974863222639315,
+      "hi": 1.1807598675237527,
+      "picked_off_pts": 2.2443155666022174
+     },
+     "B7": {
+      "taken": 8824,
+      "loss_ratio": 0.7597505129665284,
+      "lo": 0.7376612805459258,
+      "hi": 0.7953381841976523,
+      "picked_off_pts": -0.4533091568449693
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.8885937742913326,
+    "K3": true,
+    "K3_BE_upper": 0.9303457975265611,
+    "BE_lower": 0.8500896610358047,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1"
+    ]
+   },
+   "5": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 5872,
+      "loss_ratio": 1.086495357076057,
+      "lo": 1.0111913299357147,
+      "hi": 1.1762021618154228,
+      "picked_off_pts": 2.745231607629428
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 827,
+      "loss_ratio": 1.3543038729474002,
+      "lo": 1.3106410262499462,
+      "hi": 1.4210097920482159,
+      "picked_off_pts": 11.318016928657803
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 2571,
+      "loss_ratio": 1.13626028415922,
+      "lo": 1.0115508289095598,
+      "hi": 1.2870062050124624,
+      "picked_off_pts": 2.6215480357837437
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 714,
+      "loss_ratio": 1.2121405914602745,
+      "lo": 1.1555857772977554,
+      "hi": 1.3173671971961047,
+      "picked_off_pts": 5.602240896358546
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 886,
+      "loss_ratio": 1.1885441735292206,
+      "lo": 1.0734751263996583,
+      "hi": 1.347013299610693,
+      "picked_off_pts": 2.6636568848758424
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 421,
+      "loss_ratio": 1.1859433131593853,
+      "lo": 1.1197254398792245,
+      "hi": 1.2466195144436787,
+      "picked_off_pts": 2.8978622327790973
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 3038,
+      "loss_ratio": 1.6026860134000869,
+      "lo": 1.4843540377631117,
+      "hi": 1.6850237973952158,
+      "picked_off_pts": 6.306780776826859
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 286,
+      "loss_ratio": 2.016928253954991,
+      "lo": 1.709000879158329,
+      "hi": 2.87007885140687,
+      "picked_off_pts": 8.531468531468533
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 1625,
+      "loss_ratio": 1.6143943593164933,
+      "lo": 1.4218520230483285,
+      "hi": 1.7228930299929222,
+      "picked_off_pts": 7.310769230769232
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 1721,
+      "loss_ratio": 1.6006997336992594,
+      "lo": 1.4209930767049992,
+      "hi": 1.726828575301825,
+      "picked_off_pts": 6.693782684485766
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 7,
+      "taken": 1049,
+      "loss_ratio": 1.5267952039155146,
+      "lo": 1.1694418201596355,
+      "hi": 1.7880333827964825,
+      "picked_off_pts": 5.147759771210675
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 22568,
+      "loss_ratio": 1.1763083949301105,
+      "lo": 1.1235739080423615,
+      "hi": 1.2384985213344994,
+      "picked_off_pts": 3.8443814250265884
+     },
+     "B5": {
+      "taken": 38401,
+      "loss_ratio": 0.8085100955444251,
+      "lo": 0.7506606743134961,
+      "hi": 0.8696614615894288,
+      "picked_off_pts": -0.9333090284107198
+     },
+     "B6": {
+      "taken": 7783,
+      "loss_ratio": 1.2567001635580275,
+      "lo": 1.1763862397255742,
+      "hi": 1.3226407540533907,
+      "picked_off_pts": 5.062315302582548
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.9237718403082741,
+    "K3": true,
+    "K3_BE_upper": 0.9671829951430847,
+    "BE_lower": 0.8822727270315209,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1"
+    ]
+   },
+   "7": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 7542,
+      "loss_ratio": 1.180859114149411,
+      "lo": 1.1042832603659756,
+      "hi": 1.2782395399127482,
+      "picked_off_pts": 3.031026252983293
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 11087,
+      "loss_ratio": 1.243398708827364,
+      "lo": 1.1256155593095403,
+      "hi": 1.4449256989847565,
+      "picked_off_pts": 1.5748173536574372
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 3054,
+      "loss_ratio": 1.2732620822706322,
+      "lo": 1.1895032769930098,
+      "hi": 1.388502646584885,
+      "picked_off_pts": 3.8113948919449943
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 4246,
+      "loss_ratio": 1.3386707838646572,
+      "lo": 1.169902096263374,
+      "hi": 1.6261590023066064,
+      "picked_off_pts": 1.6015073009891634
+     },
+     {
+      "buyer": "B3",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 1001,
+      "loss_ratio": 1.2902465054837589,
+      "lo": 1.202492854027421,
+      "hi": 1.4485094633085085,
+      "picked_off_pts": 3.216783216783217
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 1633,
+      "loss_ratio": 1.4479195426381444,
+      "lo": 1.279385396734578,
+      "hi": 1.8335883158945732,
+      "picked_off_pts": 1.2737293325168375
+     },
+     {
+      "buyer": "B3",
+      "hazard": "cold",
+      "w": 1,
+      "taken": 6133,
+      "loss_ratio": 1.0674917228537073,
+      "lo": 1.0542630489292448,
+      "hi": 1.092989240488171,
+      "picked_off_pts": 1.624001304418718
+     },
+     {
+      "buyer": "B3",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 1503,
+      "loss_ratio": 1.124777746853324,
+      "lo": 1.0607639523777612,
+      "hi": 1.2117743087602564,
+      "picked_off_pts": 2.92747837658017
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 3,
+      "taken": 2425,
+      "loss_ratio": 1.1353567164925416,
+      "lo": 1.0108456222228686,
+      "hi": 1.2573824088843144,
+      "picked_off_pts": 1.3360824742268047
+     },
+     {
+      "buyer": "B3",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 705,
+      "loss_ratio": 1.2803593580232808,
+      "lo": 1.0936149108783921,
+      "hi": 1.5354977502957272,
+      "picked_off_pts": 4.5106382978723385
+     },
+     {
+      "buyer": "B6",
+      "hazard": "cold",
+      "w": 7,
+      "taken": 1070,
+      "loss_ratio": 1.402484205547643,
+      "lo": 1.1590564549524796,
+      "hi": 1.799498135211715,
+      "picked_off_pts": 3.102803738317757
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 1859,
+      "loss_ratio": 1.1446458844519294,
+      "lo": 1.016677126472668,
+      "hi": 1.224041803747773,
+      "picked_off_pts": 0.4841312533620301
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 801,
+      "loss_ratio": 1.282352342224122,
+      "lo": 1.154214220627562,
+      "hi": 1.4141437895879418,
+      "picked_off_pts": 2.097378277153555
+     }
+    ],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 23056,
+      "loss_ratio": 1.1597396708088448,
+      "lo": 1.1124894504379823,
+      "hi": 1.2186097374359988,
+      "picked_off_pts": 2.8417765440666183
+     },
+     "B5": {
+      "taken": 24579,
+      "loss_ratio": 0.8291142358775545,
+      "lo": 0.7631775937451617,
+      "hi": 0.9532333142632645,
+      "picked_off_pts": -2.0928434842751935
+     },
+     "B6": {
+      "taken": 31944,
+      "loss_ratio": 1.1685975718127968,
+      "lo": 1.1040368270108682,
+      "hi": 1.3237661907840075,
+      "picked_off_pts": 1.4469070874029557
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.9542497279967569,
+    "K3": false,
+    "K3_BE_upper": 1.0090902354992746,
+    "BE_lower": 0.9150169664480823,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d",
+      "rain 3d",
+      "rain 7d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1",
+     "K3"
+    ]
+   },
+   "10": {
+    "K1": false,
+    "K1_failed_cells": [
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 1,
+      "taken": 11773,
+      "loss_ratio": 1.187913362822924,
+      "lo": 1.0587421948259939,
+      "hi": 1.5213231102472484,
+      "picked_off_pts": 0.3873269345111688
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 3,
+      "taken": 3525,
+      "loss_ratio": 1.3462089317222634,
+      "lo": 1.1100139359104688,
+      "hi": 2.1162090419749835,
+      "picked_off_pts": 0.42553191489361764
+     },
+     {
+      "buyer": "B6",
+      "hazard": "heat",
+      "w": 7,
+      "taken": 1724,
+      "loss_ratio": 1.323900713907357,
+      "lo": 1.1189690871985851,
+      "hi": 1.8303013511452413,
+      "picked_off_pts": 0.12761020881670443
+     },
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 1,
+      "taken": 981,
+      "loss_ratio": 1.3986301226755542,
+      "lo": 1.2029546059674072,
+      "hi": 1.6053988238600887,
+      "picked_off_pts": 0.5504587155963303
+     },
+     {
+      "buyer": "B6",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 4319,
+      "loss_ratio": 1.1531769462397152,
+      "lo": 1.006880502208891,
+      "hi": 1.264921512925041,
+      "picked_off_pts": 0.09261403102570065
+     }
+    ],
+    "K1_barely_fires": [
+     {
+      "buyer": "B3",
+      "hazard": "rain",
+      "w": 3,
+      "taken": 71
+     }
+    ],
+    "K1_pooled": {
+     "B3": {
+      "taken": 10683,
+      "loss_ratio": 0.9079232882307763,
+      "lo": 0.8339348539493951,
+      "hi": 0.9696719627292415,
+      "picked_off_pts": 1.209398109145371
+     },
+     "B5": {
+      "taken": 0
+     },
+     "B6": {
+      "taken": 44457,
+      "loss_ratio": 1.0796809680003798,
+      "lo": 1.029913314788357,
+      "hi": 1.257786160426796,
+      "picked_off_pts": 0.6086780484513123
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.9274022133509078,
+    "K3": true,
+    "K3_BE_upper": 0.9837475491594204,
+    "BE_lower": 0.8880757931790227,
+    "K4_hours_every_cell": 0,
+    "K4_hours_pooled": 0,
+    "K4_cells_lost": {
+     "12": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "rain 1d"
+     ],
+     "24": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "rain 1d"
+     ],
+     "48": [
+      "heat 1d",
+      "heat 3d",
+      "heat 7d",
+      "cold 1d",
+      "cold 3d",
+      "cold 7d",
+      "rain 1d"
+     ]
+    },
+    "works": false,
+    "failed_marks": [
+     "K1"
+    ]
+   },
+   "14": {
+    "K1": true,
+    "K1_failed_cells": [],
+    "K1_barely_fires": [],
+    "K1_pooled": {
+     "B3": {
+      "taken": 0
+     },
+     "B5": {
+      "taken": 0
+     },
+     "B6": {
+      "taken": 0
+     },
+     "B7": {
+      "taken": 0
+     }
+    },
+    "K2": true,
+    "K2_BE_loss_ratio": 0.9230264018311003,
+    "K3": true,
+    "K3_BE_upper": 0.9931124608371613,
+    "BE_lower": 0.8744547348518509,
+    "K4_hours_every_cell": 48,
+    "K4_hours_pooled": 48,
+    "K4_cells_lost": {
+     "12": [],
+     "24": [],
+     "48": []
+    },
+    "works": true,
+    "failed_marks": []
+   }
+  }
+ },
+ "works_leads": {
+  "M4@0h": [],
+  "M4h@0h": [
+   14
+  ]
+ },
+ "fail_leads": {
+  "M4@0h": {
+   "1": [
+    "K1",
+    "K2"
+   ],
+   "2": [
+    "K1",
+    "K2"
+   ],
+   "3": [
+    "K1",
+    "K2"
+   ],
+   "5": [
+    "K1",
+    "K2"
+   ],
+   "7": [
+    "K1"
+   ],
+   "10": [
+    "K1",
+    "K2"
+   ],
+   "14": [
+    "K2"
+   ]
+  },
+  "M4h@0h": {
+   "1": [
+    "K1"
+   ],
+   "2": [
+    "K1"
+   ],
+   "3": [
+    "K1"
+   ],
+   "5": [
+    "K1"
+   ],
+   "7": [
+    "K1",
+    "K3"
+   ],
+   "10": [
+    "K1"
+   ]
+  }
+ },
+ "cost": {
+  "M0 lead all": {
+   "contracts": 736618,
+   "mean_ask": 0.17619258693108236,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8493709956921524,
+   "mean_ask_below_cap": 0.17619258693108236
+  },
+  "M3@0h lead all": {
+   "contracts": 736618,
+   "mean_ask": 0.17930066601685,
+   "at_cap": 3999,
+   "paid_back_per_dollar": 0.834647613529588,
+   "mean_ask_below_cap": 0.17487546460029016
+  },
+  "M3e@0h lead all": {
+   "contracts": 736618,
+   "mean_ask": 0.23944335598641356,
+   "at_cap": 10574,
+   "paid_back_per_dollar": 0.6250032387773629,
+   "mean_ask_below_cap": 0.2285123573777899
+  },
+  "M4 lead all": {
+   "contracts": 736618,
+   "mean_ask": 0.17890091472106304,
+   "at_cap": 5310,
+   "paid_back_per_dollar": 0.8365126205674456,
+   "mean_ask_below_cap": 0.17301155463908513
+  },
+  "M4h lead all": {
+   "contracts": 736618,
+   "mean_ask": 0.16318652766194314,
+   "at_cap": 5310,
+   "paid_back_per_dollar": 0.9170663481807159,
+   "mean_ask_below_cap": 0.15722173038615497
+  },
+  "M0 lead 1": {
+   "contracts": 104819,
+   "mean_ask": 0.17479906314694857,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8570447875352514,
+   "mean_ask_below_cap": 0.17479906314694857
+  },
+  "M3@0h lead 1": {
+   "contracts": 104819,
+   "mean_ask": 0.1791516900561921,
+   "at_cap": 815,
+   "paid_back_per_dollar": 0.8362222309437798,
+   "mean_ask_below_cap": 0.17279769047344334
+  },
+  "M3e@0h lead 1": {
+   "contracts": 104819,
+   "mean_ask": 0.23824533720031674,
+   "at_cap": 1809,
+   "paid_back_per_dollar": 0.6288082180184569,
+   "mean_ask_below_cap": 0.22504347150762058
+  },
+  "M4 lead 1": {
+   "contracts": 104819,
+   "mean_ask": 0.1810274854749616,
+   "at_cap": 1245,
+   "paid_back_per_dollar": 0.8275573487809299,
+   "mean_ask_below_cap": 0.17130331936586404
+  },
+  "M4h lead 1": {
+   "contracts": 104819,
+   "mean_ask": 0.1658379176267622,
+   "at_cap": 1245,
+   "paid_back_per_dollar": 0.9033556865644201,
+   "mean_ask_below_cap": 0.15598950655630658
+  },
+  "M0 lead 2": {
+   "contracts": 104877,
+   "mean_ask": 0.17508691133422963,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8555437985600071,
+   "mean_ask_below_cap": 0.17508691133422963
+  },
+  "M3@0h lead 2": {
+   "contracts": 104877,
+   "mean_ask": 0.18107336212897013,
+   "at_cap": 814,
+   "paid_back_per_dollar": 0.827258738888022,
+   "mean_ask_below_cap": 0.1747457886088235
+  },
+  "M3e@0h lead 2": {
+   "contracts": 104877,
+   "mean_ask": 0.24308891367983448,
+   "at_cap": 1887,
+   "paid_back_per_dollar": 0.6162128866078856,
+   "mean_ask_below_cap": 0.2294038838722207
+  },
+  "M4 lead 2": {
+   "contracts": 104877,
+   "mean_ask": 0.1821632197717326,
+   "at_cap": 1289,
+   "paid_back_per_dollar": 0.8223093629368892,
+   "mean_ask_below_cap": 0.17211088156929374
+  },
+  "M4h lead 2": {
+   "contracts": 104877,
+   "mean_ask": 0.16689885664765172,
+   "at_cap": 1289,
+   "paid_back_per_dollar": 0.8975167608084006,
+   "mean_ask_below_cap": 0.15672398670195475
+  },
+  "M0 lead 3": {
+   "contracts": 104935,
+   "mean_ask": 0.17538910754276454,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8538693020864079,
+   "mean_ask_below_cap": 0.17538910754276454
+  },
+  "M3@0h lead 3": {
+   "contracts": 104935,
+   "mean_ask": 0.1842494020107686,
+   "at_cap": 842,
+   "paid_back_per_dollar": 0.8128079289090203,
+   "mean_ask_below_cap": 0.17773174949324164
+  },
+  "M3e@0h lead 3": {
+   "contracts": 104935,
+   "mean_ask": 0.24905837899652167,
+   "at_cap": 1964,
+   "paid_back_per_dollar": 0.6013022948856092,
+   "mean_ask_below_cap": 0.23492615396567967
+  },
+  "M4 lead 3": {
+   "contracts": 104935,
+   "mean_ask": 0.18295711631009676,
+   "at_cap": 1255,
+   "paid_back_per_dollar": 0.818549056038186,
+   "mean_ask_below_cap": 0.17318822337962966
+  },
+  "M4h lead 3": {
+   "contracts": 104935,
+   "mean_ask": 0.167484684214368,
+   "at_cap": 1255,
+   "paid_back_per_dollar": 0.8941675804780895,
+   "mean_ask_below_cap": 0.1575935543170436
+  },
+  "M0 lead 5": {
+   "contracts": 105167,
+   "mean_ask": 0.1759150018541938,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8506278197620352,
+   "mean_ask_below_cap": 0.1759150018541938
+  },
+  "M3@0h lead 5": {
+   "contracts": 105167,
+   "mean_ask": 0.18293625376781694,
+   "at_cap": 759,
+   "paid_back_per_dollar": 0.81797998706472,
+   "mean_ask_below_cap": 0.17706925714504637
+  },
+  "M3e@0h lead 5": {
+   "contracts": 105167,
+   "mean_ask": 0.2583560907889357,
+   "at_cap": 1992,
+   "paid_back_per_dollar": 0.5791936007148921,
+   "mean_ask_below_cap": 0.24423023988369275
+  },
+  "M4 lead 5": {
+   "contracts": 105167,
+   "mean_ask": 0.17755506955603945,
+   "at_cap": 915,
+   "paid_back_per_dollar": 0.8427706111958624,
+   "mean_ask_below_cap": 0.1704243947358324
+  },
+  "M4h lead 5": {
+   "contracts": 105167,
+   "mean_ask": 0.16186700138987759,
+   "at_cap": 915,
+   "paid_back_per_dollar": 0.9244515139329993,
+   "mean_ask_below_cap": 0.1546440000849705
+  },
+  "M0 lead 7": {
+   "contracts": 105339,
+   "mean_ask": 0.17638378947967986,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.848058233511438,
+   "mean_ask_below_cap": 0.17638378947967986
+  },
+  "M3@0h lead 7": {
+   "contracts": 105339,
+   "mean_ask": 0.18083299632614702,
+   "at_cap": 565,
+   "paid_back_per_dollar": 0.8271926471671368,
+   "mean_ask_below_cap": 0.1764695153377746
+  },
+  "M3e@0h lead 7": {
+   "contracts": 105339,
+   "mean_ask": 0.26741508842878703,
+   "at_cap": 1831,
+   "paid_back_per_dollar": 0.5593690535753931,
+   "mean_ask_below_cap": 0.2546329559067898
+  },
+  "M4 lead 7": {
+   "contracts": 105339,
+   "mean_ask": 0.17303792517491148,
+   "at_cap": 501,
+   "paid_back_per_dollar": 0.8644563021371607,
+   "mean_ask_below_cap": 0.16913382552128048
+  },
+  "M4h lead 7": {
+   "contracts": 105339,
+   "mean_ask": 0.1570686435333869,
+   "at_cap": 501,
+   "paid_back_per_dollar": 0.9523461943847169,
+   "mean_ask_below_cap": 0.1531162531352534
+  },
+  "M0 lead 10": {
+   "contracts": 105568,
+   "mean_ask": 0.17736202258260075,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8426728956169794,
+   "mean_ask_below_cap": 0.17736202258260075
+  },
+  "M3@0h lead 10": {
+   "contracts": 105568,
+   "mean_ask": 0.1685388375265232,
+   "at_cap": 204,
+   "paid_back_per_dollar": 0.886787706237999,
+   "mean_ask_below_cap": 0.1669483694620553
+  },
+  "M3e@0h lead 10": {
+   "contracts": 105568,
+   "mean_ask": 0.2419622897090027,
+   "at_cap": 1091,
+   "paid_back_per_dollar": 0.6176919937479142,
+   "mean_ask_below_cap": 0.23415091359820825
+  },
+  "M4 lead 10": {
+   "contracts": 105568,
+   "mean_ask": 0.17722773946650502,
+   "at_cap": 105,
+   "paid_back_per_dollar": 0.8433113777339072,
+   "mean_ask_below_cap": 0.17641853541052313
+  },
+  "M4h lead 10": {
+   "contracts": 105568,
+   "mean_ask": 0.16120512256633898,
+   "at_cap": 105,
+   "paid_back_per_dollar": 0.9271303961241021,
+   "mean_ask_below_cap": 0.16038791709481987
+  },
+  "M0 lead 14": {
+   "contracts": 105913,
+   "mean_ask": 0.1783824742949402,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8382459493115527,
+   "mean_ask_below_cap": 0.1783824742949402
+  },
+  "M3@0h lead 14": {
+   "contracts": 105913,
+   "mean_ask": 0.1783824742949402,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8382459493115527,
+   "mean_ask_below_cap": 0.1783824742949402
+  },
+  "M3e@0h lead 14": {
+   "contracts": 105913,
+   "mean_ask": 0.1783824742949402,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8382459493115527,
+   "mean_ask_below_cap": 0.1783824742949402
+  },
+  "M4 lead 14": {
+   "contracts": 105913,
+   "mean_ask": 0.1783824742949402,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.8382459493115527,
+   "mean_ask_below_cap": 0.1783824742949402
+  },
+  "M4h lead 14": {
+   "contracts": 105913,
+   "mean_ask": 0.16199795174793624,
+   "at_cap": 0,
+   "paid_back_per_dollar": 0.9230264018311003,
+   "mean_ask_below_cap": 0.16199795174793624
+  }
+ }
+}

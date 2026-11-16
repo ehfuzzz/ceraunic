@@ -1,0 +1,11 @@
+[edge] a13_book.py rc 0 | A13-BOOK-DONE
+[edge] a13_fit.py rc 0 | A13-FIT-DONE
+[edge] a14_feat.py rc 0 | A14-FEAT-DONE
+[edge] a14_fit.py rc 0 | A14-FIT-DONE
+[edge] a15_check.py pre rc 0 | CLOCK-OK A15 run columns checked 9390864 (Blend run + 2 h + staleness, MEX run + 6 h + staleness, B6 runs at or before the sale, MAV run + 6 h); B5/B7 saved runs equal the newest run at or before the sale on 1254600 rows | JOIN-OK B5 (MEX) saved/joined/covered [1901592, 1901592, 1267713] B7 (MAV) saved/joined/covered [736128, 736128, 570621] (each saved chance joins to at most one scored row) | FILL-OK every stored F4 model uses A14b rule 2 (feature): 63 models | A15-CHECK-PRE-OK
+[edge] a15_fit.py rc 0 | A15-FIT-DONE
+[edge] a15_check.py post rc 0 | PARITY-OK fresh M4 (Blend run + 2 h, MEX run + 6 h) equals A14's saved F4 on 1901592 scored rows (largest gap under 2e-6) | CLOCK-OK A15 chance-file run columns checked 19752048 | FIT-AUDIT-OK B6 heat 7 leads [1, 2] models 378 | DELETE-THE-FUTURE-CHANCE-OK scored rows compared 1647 (each: fresh M4, stale M4 at 12, 24, 48 h, B6) station-years [('FKG', 2020), ('FKG', 2021), ('FKG', 2018)] | ACCOUNTING-OK station x maker cases 6 | CONTROL-OK cells with 2,000+ fires: 42 of 56 largest absolute mean, points: 0.3 | A15-CHECK-POST-OK
+[edge] a15_score.py rc 0 | A15-SCORE-DONE 22344
+  ok   B4 never fires on fresh M4, YES side (any set, line, cell) | max taken 0
+A15-FAKE-OK
+PEAK-RSS-MB 547 limit 1400 rc 0

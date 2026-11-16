@@ -1,0 +1,23 @@
+{
+  // Separate Worker from the production "ceraunic" one. It only takes ceraunic.com/demo on that domain.
+  "name": "ceraunic-demo",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "ceraunic.com/demo", "zone_name": "ceraunic.com" },
+    { "pattern": "ceraunic.com/demo/*", "zone_name": "ceraunic.com" }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/demo", "/demo/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "LIMITS",
+      "id": "5c2c083189d54a68af6cf9cc2d870cab",
+      "preview_id": "00000000000000000000000000000001"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# 04 add-on: junior return + premium split (2026-09-30)
+# 04 add-on: junior return + premium split (2026-09-30, opus55-medium worker)
 Files: scripts/eval04_junior.py (reuses eval04.py book/scenario; ~2 s, seeded 20260930, JSON identical across runs bar `written_utc`), reports/eval-04-05/{PREREG-junior.md (frozen 14:23Z), junior_returns.json, junior_returns.md}. Phase 4 outputs untouched; C_30 recomputed $412,109 (matches handoff).
 **Finding (flag for SPEC):** SPEC's senior rule (20 % of net premium) is unworkable here. Station premium is $2.63M/season with only $39.8k (1.5 %) of margin in it, so senior takes ~$526k/season on $206k (+255 %). Junior loses money in all 4 seasons (−6/−92/−143/−449 %) and in 97 % of modelled seasons (median −214 %). The memo quotes sensitivity B (senior = 20 % of kept margin) and labels it as not SPEC. Changing `seniorPremiumBps` is the owner's call.
 **Numbers, B, 10 % cut (J = junior_returns.json):**
