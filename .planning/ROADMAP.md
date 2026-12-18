@@ -39,7 +39,6 @@ None (no `~/.claude/skills/expertise/` on this machine). Owner rules live in AGE
 - [ ] **Phase 3: Geography basis + residual bake-off** - EVAL-02/03: basis at nearby stations and grid points; per-cell (PRISM, nClimGrid), regional-factor and station-pair residual designs compared and picked
 - [ ] **Phase 4: Netting + pool economics** - EVAL-04/05: how much opposite business exposure nets by geography; auction leftovers; pool capital, house-MM markouts, costs, revision risk
 - [ ] **Phase 5: Elasticity learning** - EVAL-06: learn a business's weather sensitivity from stand-in sales data and show the prescribed hedge beats doing nothing
-- [ ] **Phase 6: Evaluation report** - EVAL-07: one reproducible report, pre-registration vs results, figures, one-command rebuild
 
 ### v0.2 Protocol
 - [ ] **Phase 7: Protocol spec + reference engine** - PROT-01: contract spec and the Python engine (payoffs, pricing/risk, margin, batch auction, pool tranches, oracle policy, Kalshi paper hedging, RFQ)
@@ -126,17 +125,6 @@ Plans:
 - [ ] 05-02: Elasticity estimator (single-store and pooled) with confounder controls
 - [ ] 05-03: Prescribed hedge and out-of-sample evaluation at asks
 - [ ] 05-04: Days-of-history curve, results to reports/eval-06/, estimator packaged for Phase 7/9
-
-### Phase 6: Evaluation report
-**Goal**: EVAL-07: one reproducible report (Markdown + figures, PDF export) that states the pre-registered rules, the results of Phases 2–5, deviations, caveats, and what the numbers mean for the product; a single command rebuilds every table from the manifested data.
-**Depends on**: Phases 2, 3, 4, 5
-**Research**: Unlikely (assembly)
-**Plans**: 3 plans
-
-Plans:
-- [ ] 06-01: Report skeleton + pre-registration vs results ledger
-- [ ] 06-02: Figures and tables assembled; caveats and deviations
-- [ ] 06-03: Fresh-eyes review (Opus 5.5 medium) against the brief's Evaluation section; fixes; `make report`
 
 ### Phase 7: Protocol spec + reference engine
 **Goal**: PROT-01: a written protocol spec (instruments, payout functions, settlement and revision policy, auction rules, pool tranches, margin, fees, hedge-leg paths) and the Python engine that implements it end to end on historical data: pricing/risk, margin, uniform-price batch auction, pool accounting (junior token / senior stablecoin), oracle adapter, Kalshi paper-hedging engine, RFQ for bespoke residuals. Fixture-driven end-to-end run produces a verifiable artifact.
