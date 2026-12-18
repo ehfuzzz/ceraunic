@@ -233,7 +233,7 @@ data/
   - "Scaled" means adjusted to the monthly nClimGrid.
   - NCEI keeps only the current file. **The AWS mirror keeps the vintages** (see Code Examples).
 - **PRISM:**
-  - Grid count 1 about 24 h after the day ends; count 2 at +5 days; count 3 at the monthly update (about the 15th–22nd of M+1; the 20260801 file shows release history 08-02, 08-06, 09-22); counts 4–8 at the next five monthly updates.
+  - Grid count 1 about 24 h after the day ends; count 2 at +5 days; count 3 at the monthly update (about the 15th–22nd of M+1; the 20260801 file shows release history 07-02, 08-06, 09-22); counts 4–8 at the next five monthly updates.
   - Count 8 is final ("data older than six months are considered stable").
   - **PRISM keeps no prior versions** ("each time a PRISM dataset is reproduced, the older version is overwritten"; FAQ). Revision can only be measured going forward by snapshotting.
   - Legacy file names carried "early/provisional/stable". That FTP tree was deprecated 2025-09-30; the new files carry `PRISM_DATASET_RELEASE_NUMBER` in `info.txt` and via the `gridCount` service. The exact early/provisional/stable ↔ grid-count mapping is LOW confidence; use grid count.
@@ -467,7 +467,7 @@ These are data-integrity gates, not evaluation results. The thresholds are set h
    - IEM is a university service, not an oracle.
    - Kalshi market-data redistribution terms were not retrieved (kalshi.com returned 429).
    - Lyft data forbids stand-alone redistribution.
-   - Hand the Kalshi and Lyft questions to Phase 15.
+   - Hand the Kalshi and Lyft questions to Phase 14.
 7. **Miami demand proxy.** None was found keyless. Recommendation: EVAL-06 runs on NYC and Chicago, and Miami is stated as a gap unless the owner has a source.
 8. **eccodes wheel on Python 3.14/arm64.** Not checked. Only matters if Stage IV/MRMS is needed.
 9. **IEM coverage for OPF, TMB, HWO, DJT since 2024.** Unverified: IEM returned 429 while another worker was pulling. The stations exist in the `FL_ASOS` table (archive since ≥ 1999), and GHCN-D has them through 2026.

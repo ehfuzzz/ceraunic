@@ -106,7 +106,7 @@ PRE = {  # pre-registered thresholds, quoted
     "e45.ensemble_draws": (1000, "reports/eval-04-05/PREREG.md Fixed choices (Priors)"),
     "e45.participation": (0.02, "reports/eval-04-05/PREREG.md Fixed choices"),
     "rain.history_months": (32, "reports/eval-04-05/rain_book.md Caveats (two-leg history 2024-01..2026-08)"),
-    "rain.measurable_min_in": (0.01, "SPEC §3 and .planning/phases/07-*/07-CONTEXT.md seat ruling 2026-09-30T19:12Z (rain cover pays on CLI precip of 0.01 in or more)"),
+    "rain.measurable_min_in": (0.01, "SPEC §3 and .planning/phases/06-*/06-CONTEXT.md seat ruling 2026-09-30T19:12Z (rain cover pays on CLI precip of 0.01 in or more)"),
     "rain.depth_share": (0.10, "reports/eval-04-05/PREREG-rain.md (depth proxy = 10 % of pre-cutoff volume)"),
     "e45.hedge_cap_units": (5, "reports/eval-04-05/PREREG.md Fixed choices (Kalshi paper hedge)"),
     "e06.T2.he_min": (0.20, "reports/eval-06/PREREG.md §8 T2"),

@@ -97,10 +97,10 @@ Pitch
 | Two decks (crypto-native, fintech/insurtech) | Owner 2026-09-30 | — Pending |
 | Kalshi book recorder lives in hl-mm on AWS Tokyo, read-only | Owner: "tell it to start this process on a aws box we already have" | — Pending |
 | Codename `weather-insurance` kept for protocol and coin | Owner 2026-09-30 | — Pending |
-| Junior capital in USDC; WI = fixed-supply staked token cut (burned) pro rata on junior losses + governance | Phase 14 research: Aave and Maple abandoned own-token first-loss; claims must be paid in the claim's currency | — Pending |
-| One scalar-unit instrument + gas-feasible clearing rule (max volume → min imbalance → midpoint; price-time at the margin) in engine and contracts | Phase 8 research: pro-rata at the margin needs a loop over orders and cannot fit a 3M-gas block; parity by fixture | — Pending |
-| Engine API = FastAPI wrapping wi.engine on Vercel Python, Upstash state, testnet mode holds no keys | Phase 9 research: one engine, no drift; Vercel + Upstash logins exist on this Mac | — Pending |
-| Prototype keeps open testnet auctions; memos + decks carry the legal findings; no redesign in the window | Owner ruling (testnet, counsel before mainnet); Phase 15 finds the payout is a swap unless carrier-issued | — Pending |
+| Junior capital in USDC; WI = fixed-supply staked token cut (burned) pro rata on junior losses + governance | Phase 13 research: Aave and Maple abandoned own-token first-loss; claims must be paid in the claim's currency | — Pending |
+| One scalar-unit instrument + gas-feasible clearing rule (max volume → min imbalance → midpoint; price-time at the margin) in engine and contracts | Phase 7 research: pro-rata at the margin needs a loop over orders and cannot fit a 3M-gas block; parity by fixture | — Pending |
+| Engine API = FastAPI wrapping wi.engine on Vercel Python, Upstash state, testnet mode holds no keys | Phase 8 research: one engine, no drift; Vercel + Upstash logins exist on this Mac | — Pending |
+| Prototype keeps open testnet auctions; memos + decks carry the legal findings; no redesign in the window | Owner ruling (testnet, counsel before mainnet); Phase 14 finds the payout is a swap unless carrier-issued | — Pending |
 | Pre-registered rules before any number, HE_cover and HE_ladder always both reported | Owner practice; Phase 5 finding that 24 h asks embed the forecast | — Pending |
 
 ---
@@ -111,7 +111,7 @@ Kalshi weather order-book recorder LIVE on the hl-mm Tokyo box since 2026-09-30T
 - Prefix: `s3://hlmm-reduced-5325/recorder/tokyo/kalshi-weather-books/{books,settlements,candles,discovery}/date=YYYY-MM-DD/` (+ `README.md`, `_status/status.json` at the prefix root). JSONL gzip, e.g. `books/date=2026-09-30/books-20260930T0745Z-b1790754563.jsonl.gz`. ~85 MB/day; hourly sync (≤ ~1 h lag).
 - Rows carry `series` (ticker prefix: KXHIGHNY, KXHIGHCHI, KXHIGHMIA, KXHIGHTEWR, KXHIGHTTTN, rain/low-temp/hurricane/degree-day/snow). books: ts, t_req, srv_ts, srv_age_s, ticker, event_ticker, series, close_time, tier, book (all levels both sides as returned); cadence 60 s within 48 h of close (`tier`), else 5 min. settlements: …, status, result, settlement_ts, settlement_value_dollars, expiration_value, gave_up, market. candles: hourly via batch endpoint. discovery: series/summary/market_added/market_closed; daily 00:10Z + 30-min open-market refresh.
 - Alive check (read-only, profile `hlmm-launch`): `aws s3 cp <prefix>/_status/status.json -`; newest books file < ~75 min old and `last_book_poll` within 5 min of `status.ts`.
-- Nothing exists before 07:49Z 2026-09-30. Phase 2's depth tables (single books.json snapshot) are re-run in 17-03 once ≥ 14 days have accrued.
+- Nothing exists before 07:49Z 2026-09-30. Phase 2's depth tables (single books.json snapshot) are re-run in 16-03 once ≥ 14 days have accrued.
 
 ## Pitch pack links (2026-09-30)
 - Hosted demo (sim): https://wi-portal.vercel.app · engine https://wi-engine.vercel.app · script reports/demo/DEMO-SCRIPT.md · walkthrough reports/pitch/DEMO-WALKTHROUGH.md

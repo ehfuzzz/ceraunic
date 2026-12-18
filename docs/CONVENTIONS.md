@@ -2,7 +2,7 @@
 
 v2 written 2026-09-30 after the Phase 1 research and pulls (plan 01-06). This file is the single place where day, close-time and settlement conventions live. Every later phase (data pulls, evaluation, engine, oracle adapter) follows it; code comments point here instead of restating it. If a convention changes, record the deviation here with a date; do not edit silently.
 
-Sources: `.planning/PROJECT.md`; `.planning/phases/01-data-foundation/01-RESEARCH.md` (cited as R1 with section or pitfall number); `01-02-REPORT.md` and `01-03-REPORT.md`; `.planning/phases/07-protocol-spec-engine/07-RESEARCH.md` (R7); `.planning/phases/03-geography-residual-bakeoff/03-RESEARCH.md` (R3); `prior/hl-mm-ins/reports/ins1/README.md`, `prior/hl-mm-ins/reports/ins2/README.md`, `prior/hl-mm-ins/reports/ins1/analyze.py`, `prior/hl-mm-ins/PREREG-EXCERPTS.md`. Section numbers 1-8 are unchanged from v1; 9-13 are new.
+Sources: `.planning/PROJECT.md`; `.planning/phases/01-data-foundation/01-RESEARCH.md` (cited as R1 with section or pitfall number); `01-02-REPORT.md` and `01-03-REPORT.md`; `.planning/phases/06-protocol-spec-engine/06-RESEARCH.md` (R7); `.planning/phases/03-geography-residual-bakeoff/03-RESEARCH.md` (R3); `prior/hl-mm-ins/reports/ins1/README.md`, `prior/hl-mm-ins/reports/ins2/README.md`, `prior/hl-mm-ins/reports/ins1/analyze.py`, `prior/hl-mm-ins/PREREG-EXCERPTS.md`. Section numbers 1-8 are unchanged from v1; 9-13 are new.
 
 ## 1. Time and the CLI day
 

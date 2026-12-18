@@ -12,7 +12,7 @@
 **Pitch:**
 - `scripts/build_decks.py` edited, then re-run (before the edit, its output matched the committed decks byte for byte). E03 was added to the source key list. The note saying lines were pending Phase 3 was replaced. Slide S-D now shows $416k station-only next to $412k two-leg, with an evidence line for each temperature design fail. Slide S-G's Proven column gains 0.81 and the rain pass (19 of 26). Its Not-proven column gains the heat residual fail (+0.061 vs +0.10) and rain basis 0.49 / Miami 0.13, with no hedge and no book yet. S-G evidence lines are keyed to E03.
 - DEMO-WALKTHROUGH.md had no pending lines. Added one "if asked" answer at Trade step 5 (heat: no design cleared the bar; rain: passed on 19 of 26, not built), keyed to E03.
-- 14-TOKEN-POOL-MEMO.md §8 bullet rewritten (36 → 35 words, main text stays ≤ 2,500) plus footnote `[^e03]` with keys, $416k/$412k, and R-A as pre-Phase-3.
+- 13-TOKEN-POOL-MEMO.md §8 bullet rewritten (36 → 35 words, main text stays ≤ 2,500) plus footnote `[^e03]` with keys, $416k/$412k, and R-A as pre-Phase-3.
 - Banned-word grep (style-guide list) on the four files: 0 hits. "pending Phase 3" grep: 0 hits.
 
 **PROJECT.md:** EVAL-02 and EVAL-03 ticked, one verdict line each.

@@ -83,7 +83,7 @@ E_CLI gap on the same days reads as the source effect.
 | sample | days | HE_cover E | HE_cover E_CLI | HE_ladder E |
 |---|---|---|---|---|
 | Phase 2, all years | 4,462 | 0.953 | 0.957 | -0.32 |
-| Phase 2, 2025+ (post-hoc) | 1,907 | 0.956 | 0.955 | 0.37 |
+| Phase 2, 2024+ (post-hoc) | 1,907 | 0.956 | 0.955 | 0.37 |
 | Phase 2, TWC days (08-14 → 09-28) | 138 | 0.944 | 0.930 | 0.49 |
 | This run, TWC days (08-14 → 10-28) | 228 | 0.931 | 0.923 | 0.44 |
 

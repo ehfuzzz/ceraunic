@@ -65,4 +65,4 @@ Source: `~/Desktop/Twitter Alpha/` (index E01–E61, the Ceraunic project file i
 - Ladder replication costs 3.4× burn; the tails cost 4–7×.
 - No temperature residual clears +0.10. The rain residual scores +0.229.
 - The CME premium test is inconclusive.
-- Phase 17 waits on you.
+- Phase 16 waits on you.

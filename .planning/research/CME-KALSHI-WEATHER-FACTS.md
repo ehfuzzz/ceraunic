@@ -96,7 +96,7 @@ Method: no WebFetch tool in this worker, and cmegroup.com refuses curl (HTTP/2 r
 - Data: Databento `statistics` $0.04 (4 roots, 4 yrs) or $0.24 (26 roots); map ids with free `symbology.resolve`. Realized: GHCN-Daily, free. Forecasts: IEM MOS, free. **Done in section 8** (seat OK 10-24, $0.24).
 
 **(c) First look (free data only; not the test above)**
-- Our index matches CME's. GHCN LGA Sep-26 CDD = **182.0** vs the CME Sep-26 settle of 182.0 on 10-01; ORD 182.5 vs 183.0. GHCN and NWS CLI daily max/min agree on 99.3% (LGA) and 100% (ORD, CVG) of 293 days in 2026. [calc, dd.py; validate.json]
+- Our index matches CME's. GHCN LGA Sep-26 CDD = **182.0** vs the CME Sep-26 settle of 182.0 on 09-01; ORD 182.5 vs 183.0. GHCN and NWS CLI daily max/min agree on 99.3% (LGA) and 100% (ORD, CVG) of 293 days in 2026. [calc, dd.py; validate.json]
 - The noise floor sets how big a premium we could detect. Error = realized - forecast, 2016-26 (HDD Nov-Mar n = 53, CDD Jun-Aug n = 33) [calc, bench.py; bench.csv]:
 
 | | 30-yr climo bias / sd | 10-yr climo bias / sd | to-date+climo, L=15 | L=7 | L=1 |
@@ -109,7 +109,7 @@ Method: no WebFetch tool in this worker, and cmegroup.com refuses curl (HTTP/2 r
 
 - Warming alone makes climatology overstate HDD by 25-63 per month and understate CDD by 11-47. A market priced off climatology would look like it "charges HDD buyers a premium" when nothing but the trend is at work. The baseline must be trend-aware.
 - With 4 seasons (n ≈ 20 winter months per city) and a sd of 70-96 at L = 15, one standard error is 16-21 HDD ($320-430 per lot). We can only detect premia above ~35-45 HDD. 2010-26 data roughly halves that.
-- October 2026 (in progress): the marks moved off climatology toward a warm end of month in ORD and CVG (table in section 4). Check the final Oct index after 2026-11-03 (2nd business day) against the 10-01 and 10-19..23 marks saved in cme-first-look/cme-settles/.
+- October 2026 (in progress): the marks moved off climatology toward a warm end of month in ORD and CVG (table in section 4). Check the final Oct index after 2026-11-03 (2nd business day) against the 09-01 and 10-19..23 marks saved in cme-first-look/cme-settles/.
 - CVG Q4, Kalshi vs CME. CME marks give a Q4 total of Oct 145 + Nov 530 + Dec 819 = 1,494. With a 30-yr sd of 192 for Oct 24-Dec 31, that gives P(Q4 < 1,450) ≈ 0.41; 10-yr climatology gives 0.14. Kalshi's "below 1,450" is quoted 0.61/0.64. The Kalshi ladder is non-monotone and stale away from 1,450. Basis, TWC hourly mean vs NWS (max+min)/2 at KCVG, Q4 totals: 2023 -10.7, 2024 +1.5, 2025 +10.4 HDD, daily sd 1.2-1.5. [calc, cvgq4.py, basis.py; IEM ASOS hourly]
 - **First-look answer:** with free data the premium question cannot be answered. The key fact is that **most recent CME settles are not market prices**: no trades, so Tier-2 Speedwell 1-day moves or Tier-3 carry-forward. Asking "does the settle predict the outcome" today mostly tests Speedwell's forecast. Hedging pressure, if any, sits in block prices on Tier-1 days, and the $0.04-0.24 Databento pull would isolate those days.
 

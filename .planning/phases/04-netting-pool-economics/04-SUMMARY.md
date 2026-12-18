@@ -21,17 +21,17 @@ Run 2026-09-30 13:31Z-13:49Z by an opus55-high worker. PREREG frozen at 13:26:00
 - Rain netting ≈ 0 (almost every sector loses on wet days). ZIP-level netting is about half the station level.
 
 ## Phase 2 forecast-level risk (seat message)
-Included as a sensitivity row, not in the headline: pricing the cover at climatology before the forecast is known raises the station-leg C_30 from $416k to $597k (C/notional 0.25 → 0.36, over the M3 line) and the two-leg C_30 to $577k (0.18). Phase 6 should read M3 as holding only if the cover is repriced daily off the forecast.
+Included as a sensitivity row, not in the headline: pricing the cover at climatology before the forecast is known raises the station-leg C_30 from $416k to $597k (C/notional 0.25 → 0.36, over the M3 line) and the two-leg C_30 to $577k (0.18). the evaluation report (a phase since removed) should read M3 as holding only if the cover is repriced daily off the forecast.
 
 ## Files
 - reports/eval-04-05/{PREREG.md, priors_2026-09-30.csv, results.json, tables.md, RESULTS.md, handoff.json, figures/*.png}
 - src/wi/auction/clear.py (THE clearing rule; matches contracts/src/BatchAuction.sol line for line on price, tb/to and the `ahead` slice)
 - src/wi/population/{zbp,revenue,stations}.py, src/wi/exposure/{priors,hedge}.py, src/wi/pool/{scenarios,capital,quote,markout,sim,kalshi_leg}.py, src/wi/oracle/revision.py
-- scripts/eval04.py; tests/test_clear_money.py (4,000-book property + 08-RESEARCH hand case), tests/test_eval04_lookahead.py
+- scripts/eval04.py; tests/test_clear_money.py (4,000-book property + 07-RESEARCH hand case), tests/test_eval04_lookahead.py
 - data/manifests/{eval04.md, eval04-sources.csv}; raw pulls 106.5 MB (census, ghcnd_eval04, iem_afos_cli)
 
 ## Deviations (full log in RESULTS.md)
 D1 hedge-day sample rule in place of Phase 2's frozen sample (six-rung ladders start late 2022). D2 ZBP suppressed-cell imputation replaced (research rule pushed ~10× employment into 50+ classes), before any netting number. D3 TTN filled from PNE before 1998; joint history starts 1959; residual network quorum only from ~1999, so the two-leg capital uses 26 seasons. D4 EWR/TTN May-Aug book by ratio; house co-ES on the absorb-all book. D5 climatology-priced sensitivity (seat). D6 residual fair-value sensitivities after seeing the NYC markout. D7 nClimGrid vintages measured once 01-04 landed.
 
-## For Phase 7
+## For Phase 6
 Residual fair value must use a recent window (or ladder + recent offset), not long climatology. Capital charge at CoC 15 % is under one scalar tick, so house spread is tick-bound. Capacity never bound at 2 % participation with $250k/day.

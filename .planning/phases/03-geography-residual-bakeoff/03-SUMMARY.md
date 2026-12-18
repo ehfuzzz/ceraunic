@@ -48,10 +48,10 @@ Data-quality result: all CLI and USW stations switched to CLI or GHCN-D tmax (IE
 
 ## What reports/EVALUATION.md now shows (`make report` run)
 - §5-6 fill with no "n/a" from Phase 3 keys, and fig8 renders.
-- Builder issues (not edited; for the Phase 6 owner):
+- Builder issues (not edited; for the evaluation-report phase, since removed):
   - (a) The §3 ledger formats `verdicts.winner.<var>` with `str`, so a null prints "winner: n/a" (§6 uses the `winner` format; build_report.py about line 496).
   - (b) `P3PROD_DONE` (about line 1493) reads "the residual design Phase 3 picked for temperature is none survived" and ignores the rain winner.
-  - (c) Static text still calls R-A a placeholder "until Phase 3 picks a design" (§7 intro, limitations, coverage table), Phase 6 deviation E1 says Phase 3 had not landed, and the data note calls the grids "planned".
+  - (c) Static text still calls R-A a placeholder "until Phase 3 picks a design" (§7 intro, limitations, coverage table), the evaluation report (a phase since removed) deviation E1 says Phase 3 had not landed, and the data note calls the grids "planned".
   - (d) The §6 table has no pair-count column, so G1-P's 19 and 27 pair bases are invisible there. `bakeoff.<var>.G1-P.verdict_note` carries them. (Fixed in 03-FILL; since the 2026-10-02 re-run the pair bases are 26 and 37 and the verdict_note is gone.)
 
 ## Files

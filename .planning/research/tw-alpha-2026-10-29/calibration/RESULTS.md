@@ -68,7 +68,7 @@ Source files: `b_summary.json`, `b_sum_table.csv`, `b_violations.csv`, `b_legacy
 - **Since 2023,** no buy-all-yes arb survives fees and persistence. In 2026, 12 buy-all-no snapshots persisted for 2 hours, but none cleared 1c after whole-cent fees.
 - **Is any of it tradeable?** Candles carry no size, so not proven. The 2025-12-12 case is the only recent one worth checking against recorded order books, but the recorder starts 2026-09-30, after that date.
 - **Monotonicity.** For partition ladders the mid-implied CDF is monotone by construction. On the 2021-22 threshold events (308 events, 8.4k snapshots) there was 1 violation: HIGHCHI-21NOV16, 4c before rounding, a single hour, so likely a stale print.
-- **Nearby stations** (NYC/EWR/TTN, 28-31 shared days, 2026-08-26 to 10-01; no LGA/JFK ladders in the cache).
+- **Nearby stations** (NYC/EWR/TTN, 28-31 shared days, 2026-08-26 to 09-01; no LGA/JFK ladders in the cache).
   - At 24 h, the implied NYC-EWR gap is -3.3 F vs -2.9 F realised (miss SD 2.0 F). At 12 h it is -5.0 F vs -2.9 F.
   - The thin ladders' implied means run 0.7-1.0 F warm and lag the NYC ladder.
   - None of this is arbitrage, since the underlyings differ. Use the NYC ladder as the price reference.

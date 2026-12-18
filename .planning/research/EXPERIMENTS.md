@@ -75,12 +75,12 @@ So every Kalshi-era season (2021-2026) at the five book stations has been looked
 - **Held-out used:** none.
 
 ### E-P4J: eval-04-05 add-on, junior return and premium split
-- **Question:** What does the junior tranche earn under the SPEC waterfall on the Phase 4 book, and does it pass 14-RESEARCH §2.4 (1-in-20 year positive over three years)? (reports/eval-04-05/PREREG-junior.md)
+- **Question:** What does the junior tranche earn under the SPEC waterfall on the Phase 4 book, and does it pass 13-RESEARCH §2.4 (1-in-20 year positive over three years)? (reports/eval-04-05/PREREG-junior.md)
 - **Data window:** observed 2023-2026 (`auction_primary`); modelled 26 seasons 2000-2025 (Phase 4 capital scenario).
 - **Splits:** none; 7-day calendar-aligned block bootstrap, 10,000 seasons; 30-day and whole-season blocks added as deviation D1.
 - **Pre-set threshold:** 3-season sum p5 > 0 (frozen 14:23Z).
 - **Result:** SPEC rule (senior 20 % of gross premium): junior loses in 97 % of modelled seasons. Margin rule (senior 20 % of kept margin, 10 % cut): median +43 %, p5 −144 %, worst −332 % (2009), 3-season p5 −190 %.
-- **Verdict:** FAILS in every split. The SPEC senior rule is unworkable (later ruled to 30 bps, 14-03-SUMMARY).
+- **Verdict:** FAILS in every split. The SPEC senior rule is unworkable (later ruled to 30 bps, 13-03-SUMMARY).
 - **Named failure mode:** thin margin. Station premium is $2.63M a season with $39.8k (1.5 %) of margin in it, so any weather swing swamps the margin.
 - **Files:** reports/eval-04-05/{PREREG-junior.md, junior_returns.json, junior_returns.md}; .planning/phases/04-netting-pool-economics/04-JUNIOR-SUMMARY.md; scripts/eval04_junior.py.
 - **Held-out used:** none.

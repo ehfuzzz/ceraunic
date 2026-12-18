@@ -8,7 +8,7 @@
 - ~04:04 Report written. F6 passed on demo and patched engine. Arm E waits for the Open-Meteo reset (pull at 2026-11-04 00:01Z, then run_arm_e.sh).
 - 18:14 ET: the first arm E wait (pids 13695, 26268) died when the app restarted. Relaunched fully detached: arm_e_launch.py -> arm_e_driver.sh, starts 2026-11-04 00:01Z, lapgov before each heavy step and each pull request, rsswatch stops any process over 1400 MB. Units now persist in era5/units.json, limit 9,500. q1.py lightened after a dry run on arm S passed 1.4 GB: now peaks 1,196 MB on 2.77M rows (arm E about 1.15M), and results/q1_S.json is byte-identical. Daily conversion checked against the demo's London table: all 8 fields match. Old run_arm_e.sh is replaced.
 
-## NCEI re-pull (coordinator request, 11-03 late)
+## NCEI re-pull (coordinator request, 10-03 late)
 - A7 written and hashed before any score on the new data. Arm SN = same stations, NCEI copy. Files: pull_ghcn_ncei.py, sn_gain.py, run_book_sn.py, sn_wrap.py, sn_compare.py, sn_driver.sh, sn_score.sh, sn_launch.py. Relaunch after a kill: `/opt/anaconda3/bin/python3 ~/Desktop/weather-insurance/.planning/pricing/sn_launch.py`. Finished files are skipped.
 - Pull finished 23:48:47Z, before the owner's cellular window. Download about 29.5 MB. Nothing more to download.
 - Gain is much smaller than the request assumed. Temp station-days after 2025-02: 10,922 old, 14,405 new. Only 7 of 58 cities changed at all (denver, houston, losangeles, miami, newyork, phoenix, seattle, all US); 51 are byte-identical after rounding. NCEI does not rescue the rest: 35 of 58 temp stations last report before 2026 on NCEI too, and only 17 reach 2026-10.

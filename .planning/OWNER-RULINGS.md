@@ -23,8 +23,8 @@
 
 ## GSD round 2026-09-30T20:17:43Z (AskUserQuestion, owner answers verbatim in quotes)
 - Team line: "Leave the placeholder" — {{TEAM_LINE}} stays on both decks' last slide until the owner writes it.
-- Testnet deploy: "Later this week" — demo stays in sim mode; 17-01 parked; status slide keeps "nothing on testnet yet".
-- Square sandbox: "Later" — CSV upload + recorded-orders path stays; 17-02 parked.
+- Testnet deploy: "Later this week" — demo stays in sim mode; 16-01 parked; status slide keeps "nothing on testnet yet".
+- Square sandbox: "Later" — CSV upload + recorded-orders path stays; 16-02 parked.
 - Legal route: "Present all three, decide after counsel" — decks show the fork with no lead route; the counsel brief asks the fork question first.
 - US-person open-wallet trading of the residual: "Keep open wallets" — the open-auction ruling stands; the memo's hybrid item 4 is NOT adopted; counsel is asked to test it.
 - Main Brain Upstash token exposure: "Leave it" — owner accepts; item closed as owner-accepted.

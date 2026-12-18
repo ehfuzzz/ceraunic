@@ -6,7 +6,7 @@
 - **E1** = `reports/eval-01/results.json` (Phase 2, station hedge quality)
 - **E45** = `reports/eval-04-05/results.json`, **H** = `reports/eval-04-05/handoff.json`, **J** = `reports/eval-04-05/junior_returns.json` (Phase 4, netting, capital, junior returns)
 - **RB** = `reports/eval-04-05/rain_book.json` (Phase 4 rain extension, weekly two-leg rain book; rules in `reports/eval-04-05/PREREG-rain.md`)
-- **TR** = `reports/eval-01/trace_kxrain_2026.json` (how the 216 settled 2026 KXRAIN markets treated trace, measurable and dry days; method in `trace_kxrain_2026.md`); **RS** = `.planning/phases/13-hosted-demo/13-RAIN-SUMMARY.md` (rain cover on the demo)
+- **TR** = `reports/eval-01/trace_kxrain_2026.json` (how the 216 settled 2026 KXRAIN markets treated trace, measurable and dry days; method in `trace_kxrain_2026.md`); **RS** = `.planning/phases/12-hosted-demo/12-RAIN-SUMMARY.md` (rain cover on the demo)
 - **E6** = `reports/eval-06/results.json` (Phase 5, learning a business's sensitivity)
 - **E03** = `reports/eval-03/results.json` (Phase 3, geography basis and the residual bake-off; rules in `reports/eval-03/PREREG.md`)
 - **EVAL** = `reports/EVALUATION.md` (section given); **M14** = `reports/pitch/14-TOKEN-POOL-MEMO.md`; **M15** = `reports/pitch/15-LEGAL-OPTIONS-MEMO.md`
@@ -25,7 +25,7 @@
   - Working prototype in simulation, contracts ready for testnet (hardened: 6 audit findings fixed, 41 Foundry tests). No customers and nothing on mainnet yet.
   - Pre-seed, roughly $500k to $1.5M.
 - **Evidence:**
-  - Status: `.planning/PROJECT.md` (Out of Scope, Constraints); M15 §1 "Status"; hardening: `.planning/phases/08-solidity-contracts/08-AUDIT.md` ("Hardening pass (08-HARDEN)")
+  - Status: `.planning/PROJECT.md` (Out of Scope, Constraints); M15 §1 "Status"; hardening: `.planning/phases/07-solidity-contracts/07-AUDIT.md` ("Hardening pass (08-HARDEN)")
   - The ask: `.planning/OWNER-RULINGS.md` ("The ask")
 - **Visual:** Wordmark only. Optional small inset: `reports/demo/screenshots/11-policy-settled.png` (a policy settling day by day).
 - **Say it:** I'll show you what we proved, what failed, and the demo. The short version: the payout works, the pool is the business, and the legal route is the open question.
@@ -67,7 +67,7 @@
   - Senior layer: outside stablecoin depositors, later, and only if counsel allows. Senior gets about a fifth of the margin we keep, not a fifth of the premium.
   - The house trades only as the pool's agent, its wallet returns or writes off each day's money within the 10-day window, and both books are published.
 - **Evidence:**
-  - Waterfall and premium split (fee 10 bps of notional plus 10% of risk margin; senior 0.3% of premium net of the treasury fee ≈ 20% of kept margin): M14 §2; seat ruling 2026-09-30 14:40Z in `.planning/phases/07-protocol-spec-engine/07-CONTEXT.md` addenda
+  - Waterfall and premium split (fee 10 bps of notional plus 10% of risk margin; senior 0.3% of premium net of the treasury fee ≈ 20% of kept margin): M14 §2; seat ruling 2026-09-30 14:40Z in `.planning/phases/06-protocol-spec-engine/06-CONTEXT.md` addenda
   - Junior-first holds in the contracts across 256 invariant runs (`invariant_juniorFirst`) and in the engine on random pool sequences: S08, S07
   - Why senior shares margin, not premium: under the first rule junior lost money in all four simulated seasons (J `observed.primary.spec_t10.by_season.*.junior_return`)
 - **Visual:** `reports/demo/screenshots/04-seeded-pool.png` (tranche block and "Junior loses first" text) next to the waterfall diagram from M14 §2. Its senior rate, 0.30%, is the v0 parameter (SPEC §17), not a measured return.
@@ -188,7 +188,7 @@
   - The engine API and portal run in sim mode at public URLs. Square connect works on recorded Square responses. The testnet deploy script is written and waiting for me to run it.
   - The prototype portal sells heat, cool and rain cover today: rain pays a fixed amount for every day the official weather report at the city's Kalshi rain station shows measurable rain (0.01 in or more), the same rule Kalshi's rain contract settles on, so one contract per dollar per day hedges it exactly.
 - **Evidence:**
-  - Parity counts: S08 (`.planning/phases/08-solidity-contracts/08-SUMMARY.md`), with the pool sequences at 28 after the hardening pass. `forge test` 41 passed and the 6 fixed audit findings: the "Hardening pass (08-HARDEN)" section of `.planning/phases/08-solidity-contracts/08-AUDIT.md`
+  - Parity counts: S08 (`.planning/phases/07-solidity-contracts/07-SUMMARY.md`), with the pool sequences at 28 after the hardening pass. `forge test` 41 passed and the 6 fixed audit findings: the "Hardening pass (08-HARDEN)" section of `.planning/phases/07-solidity-contracts/07-AUDIT.md`
   - 710 txs, money = `tests/api/golden/scenario_nyc_3d.json`, CHAIN_DIVERGED tamper test: S09
   - Engine fixture run: 3,251 events, 116 policies, conservation 79,000 USDC funded = held: S07, regenerated after the hardening pass (`reports/engine/fixture-run/MANIFEST.json`)
   - Rain cover on the demo, its rule and the hedge match: RS ("Deck line (final)", "Trace flip"); 216 of 216 KXRAIN markets settled on the same rule: TR
@@ -228,8 +228,8 @@
   - Rain residual: E03 `verdicts.winner.rain` = G1-P, +0.229 [0.119, 0.318] `bakeoff.rain.G1-P.pooled_median_dhe` on 26 of 26 pairs (`.n_pairs`; +0.186 on 19 before the 2026-10-02 PRISM re-pull); +0.112 HE [0.032, 0.238] over R-A, the other survivor and the alternate (`verdicts.winner_vs_next_survivor.rain`). Its HE lead over P-A-IDW, which fails P1, is +0.062 with a CI that includes 0 [−0.008, 0.229] (`verdicts.winner_vs_runner_up.rain`). Caveats: the gain sits mostly in May-Sep, PRISM revisions are unmeasured, no liquid hedge for the weekly station leg
   - Rain book: RB `R5.margin_t10.verdict` and the three other splits (`R5.spec_t10`, `.spec_t20`, `.margin_t20`) = FAIL; junior 1-in-20 −147% `junior.model_MaySep.splits.margin_t10.p05_1in20` (modelled); fuller numbers on fintech slide 7
   - Rain cover sells on the demo: RS ("Deck line (final)"); hedge matches day for day, 216 of 216: TR `settled_markets`, with trace 26/0 YES, measurable 94/94 YES, dry 96/96 NO (fintech slide 7)
-  - Hardening: `.planning/phases/08-solidity-contracts/08-AUDIT.md` ("Hardening pass (08-HARDEN)"): `forge test` 41 passed, 6 findings fixed
-  - Gaps against the brief: EVAL §11 table; re-run on recorded books: `.planning/phases/17-testnet-sandbox-reeval/17-PLAN.md` (17-03)
+  - Hardening: `.planning/phases/07-solidity-contracts/07-AUDIT.md` ("Hardening pass (08-HARDEN)"): `forge test` 41 passed, 6 findings fixed
+  - Gaps against the brief: EVAL §11 table; re-run on recorded books: `.planning/phases/16-testnet-sandbox-reeval/16-PLAN.md` (17-03)
 - **Visual:** Three-column text table (no image). Keep the fails in the same type size as the passes.
 - **Say it:** If you remember one slide, make it this one. I'd rather show you what failed than have you find it in the appendix. Most of what's unproven can only be answered with real shops, a lawyer and a season of data, which is what we're raising for.
 

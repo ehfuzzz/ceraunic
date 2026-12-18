@@ -292,14 +292,14 @@ Worst observed Kalshi-era season need: heat 138k, rain 344k.
 | heat | modelled | 2015 30d from 06-24 | 145k | b-depth | 0.49 | EWR/station -48k (a-no-hedge(EWR/TTN rule)); NYC/station -47k (b-depth); MDW/station -39k (b-depth) |
 | heat | modelled | 2017 season | 264k | b-depth | 0.47 | NYC/station -153k (b-depth); EWR/station -114k (a-no-hedge(EWR/TTN rule)); MDW/station -99k (b-depth) |
 | heat | modelled | 2017 30d from 08-11 | 261k | b-depth | 0.32 | NYC/station -139k (b-depth); MDW/station -69k (b-depth); EWR/station -54k (a-no-hedge(EWR/TTN rule)) |
-| heat | modelled | 2018 30d from 07-06 | 106k | b-depth | 0.39 | NYC/station -89k (b-depth); EWR/station -49k (a-no-hedge(EWR/TTN rule)); TTN/station -28k (a-no-hedge(EWR/TTN rule)) |
+| heat | modelled | 2018 30d from 06-06 | 106k | b-depth | 0.39 | NYC/station -89k (b-depth); EWR/station -49k (a-no-hedge(EWR/TTN rule)); TTN/station -28k (a-no-hedge(EWR/TTN rule)) |
 | heat | modelled | 2019 30d from 05-23 | 160k | b-depth | 0.34 | NYC/station -81k (b-depth); MDW/station -58k (b-depth); EWR/station -41k (a-no-hedge(EWR/TTN rule)) |
 | heat | modelled | 2020 30d from 05-04 | 164k | b-depth | 0.46 | NYC/station -91k (b-depth); EWR/station -51k (a-no-hedge(EWR/TTN rule)); TTN/station -40k (a-no-hedge(EWR/TTN rule)) |
 | heat | modelled | 2021 30d from 07-08 | 122k | b-depth | 0.33 | NYC/station -91k (b-depth); EWR/station -32k (a-no-hedge(EWR/TTN rule)); TTN/station -23k (a-no-hedge(EWR/TTN rule)) |
 | heat | modelled | 2023 30d from 07-30 | 144k | b-depth | 0.42 | NYC/station -82k (b-depth); TTN/station -31k (a-no-hedge(EWR/TTN rule)); MDW/station -27k (b-depth) |
 | heat | modelled | 2025 30d from 08-19 | 178k | b-depth | 0.38 | NYC/station -90k (b-depth); EWR/station -38k (a-no-hedge(EWR/TTN rule)); MDW/station -37k (b-depth) |
 | heat clim-priced | modelled | 2000 season | 1,019k | b-depth | 0.43 | NYC/station -423k (b-depth); NYC/station_listing_extra -254k (b-late); EWR/station -230k (a-no-hedge(EWR/TTN rule)) |
-| heat clim-priced | modelled | 2000 30d from 07-06 | 483k | b-depth | 0.40 | NYC/station -218k (b-depth); EWR/station -105k (a-no-hedge(EWR/TTN rule)); TTN/station -88k (a-no-hedge(EWR/TTN rule)) |
+| heat clim-priced | modelled | 2000 30d from 06-06 | 483k | b-depth | 0.40 | NYC/station -218k (b-depth); EWR/station -105k (a-no-hedge(EWR/TTN rule)); TTN/station -88k (a-no-hedge(EWR/TTN rule)) |
 | heat clim-priced | modelled | 2001 season | 201k | b-late | 0.42 | NYC/station_listing_extra -96k (b-late); EWR/station -52k (a-no-hedge(EWR/TTN rule)); TTN/station -49k (a-no-hedge(EWR/TTN rule)) |
 | heat clim-priced | modelled | 2001 30d from 05-12 | 380k | b-depth | 0.33 | NYC/station_listing_extra -105k (b-late); NYC/station -97k (b-depth); MDW/station -68k (b-depth) |
 | heat clim-priced | modelled | 2002 30d from 05-19 | 145k | b-depth | 0.20 | NYC/station -74k (b-depth); MDW/station_listing_extra -22k (b-late); EWR/station -21k (a-no-hedge(EWR/TTN rule)) |
@@ -311,9 +311,9 @@ Worst observed Kalshi-era season need: heat 138k, rain 344k.
 | heat clim-priced | modelled | 2006 season | 328k | b-depth | 0.15 | NYC/station -186k (b-depth); MDW/station -148k (b-depth); NYC/station_listing_extra -68k (b-late) |
 | heat clim-priced | modelled | 2006 30d from 08-25 | 347k | b-depth | 0.29 | NYC/station -129k (b-depth); EWR/station -65k (a-no-hedge(EWR/TTN rule)); NYC/station_listing_extra -53k (b-late) |
 | heat clim-priced | modelled | 2007 30d from 06-29 | 315k | b-late | 0.29 | NYC/station_listing_extra -123k (b-late); EWR/station -71k (a-no-hedge(EWR/TTN rule)); MDW/station -60k (b-depth) |
-| heat clim-priced | modelled | 2008 30d from 08-02 | 145k | b-late | 0.34 | NYC/station_listing_extra -62k (b-late); EWR/station -46k (a-no-hedge(EWR/TTN rule)); MDW/station -36k (b-depth) |
+| heat clim-priced | modelled | 2008 30d from 07-02 | 145k | b-late | 0.34 | NYC/station_listing_extra -62k (b-late); EWR/station -46k (a-no-hedge(EWR/TTN rule)); MDW/station -36k (b-depth) |
 | heat clim-priced | modelled | 2009 season | 1,234k | b-depth | 0.29 | NYC/station -457k (b-depth); NYC/station_listing_extra -300k (b-late); MDW/station -231k (b-depth) |
-| heat clim-priced | modelled | 2009 30d from 07-01 | 556k | b-depth | 0.30 | NYC/station -171k (b-depth); NYC/station_listing_extra -124k (b-late); EWR/station -102k (a-no-hedge(EWR/TTN rule)) |
+| heat clim-priced | modelled | 2009 30d from 06-01 | 556k | b-depth | 0.30 | NYC/station -171k (b-depth); NYC/station_listing_extra -124k (b-late); EWR/station -102k (a-no-hedge(EWR/TTN rule)) |
 | heat clim-priced | modelled | 2011 30d from 08-23 | 161k | b-depth | 0.34 | NYC/station -57k (b-depth); MDW/station -44k (b-depth); MDW/station_listing_extra -26k (b-late) |
 | heat clim-priced | modelled | 2012 30d from 05-21 | 164k | b-late | 0.35 | NYC/station_listing_extra -104k (b-late); EWR/station -48k (a-no-hedge(EWR/TTN rule)); NYC/station -27k (b-depth) |
 | heat clim-priced | modelled | 2013 season | 523k | b-late | 0.37 | NYC/station_listing_extra -247k (b-late); EWR/station -131k (a-no-hedge(EWR/TTN rule)); TTN/station -101k (a-no-hedge(EWR/TTN rule)) |
@@ -322,7 +322,7 @@ Worst observed Kalshi-era season need: heat 138k, rain 344k.
 | heat clim-priced | modelled | 2014 30d from 07-10 | 358k | b-depth | 0.35 | NYC/station -101k (b-depth); EWR/station -83k (a-no-hedge(EWR/TTN rule)); NYC/station_listing_extra -62k (b-late) |
 | heat clim-priced | modelled | 2015 30d from 06-26 | 209k | b-late | 0.49 | EWR/station -60k (a-no-hedge(EWR/TTN rule)); MDW/station_listing_extra -38k (b-late); TTN/station -33k (a-no-hedge(EWR/TTN rule)) |
 | heat clim-priced | modelled | 2017 season | 375k | b-depth | 0.44 | EWR/station -160k (a-no-hedge(EWR/TTN rule)); NYC/station -153k (b-depth); TTN/station -105k (a-no-hedge(EWR/TTN rule)) |
-| heat clim-priced | modelled | 2017 30d from 08-05 | 384k | b-depth | 0.34 | NYC/station -141k (b-depth); EWR/station -94k (a-no-hedge(EWR/TTN rule)); NYC/station_listing_extra -70k (b-late) |
+| heat clim-priced | modelled | 2017 30d from 07-05 | 384k | b-depth | 0.34 | NYC/station -141k (b-depth); EWR/station -94k (a-no-hedge(EWR/TTN rule)); NYC/station_listing_extra -70k (b-late) |
 | heat clim-priced | modelled | 2018 30d from 05-15 | 128k | b-late | 0.30 | EWR/station -32k (a-no-hedge(EWR/TTN rule)); NYC/station -26k (b-depth); NYC/station_listing_extra -21k (b-late) |
 | heat clim-priced | modelled | 2019 30d from 05-24 | 211k | b-depth | 0.35 | NYC/station -75k (b-depth); EWR/station -59k (a-no-hedge(EWR/TTN rule)); MDW/station -48k (b-depth) |
 | heat clim-priced | modelled | 2020 30d from 05-04 | 228k | b-depth | 0.37 | NYC/station -91k (b-depth); EWR/station -54k (a-no-hedge(EWR/TTN rule)); TTN/station -41k (a-no-hedge(EWR/TTN rule)) |

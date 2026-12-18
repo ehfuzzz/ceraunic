@@ -1,6 +1,6 @@
 # weather-insurance protocol spec (v0)
 
-Status: **frozen for build**, 2026-09-30 (plan 07-01). Engine (07-02..06), contracts (08-02..05), API (09-02..05) and portal (10–11) build from this file. Locked inputs: `.planning/phases/07-protocol-spec-engine/07-CONTEXT.md` (wins over the research files), OWNER-RULINGS.md. Every choice made here beyond 07-CONTEXT is listed in `07-01-SUMMARY.md`. A change to anything below is a dated entry in §18, never a silent edit.
+Status: **frozen for build**, 2026-09-30 (plan 07-01). Engine (07-02..06), contracts (08-02..05), API (09-02..05) and portal (10–11) build from this file. Locked inputs: `.planning/phases/06-protocol-spec-engine/06-CONTEXT.md` (wins over the research files), OWNER-RULINGS.md. Every choice made here beyond 07-CONTEXT is listed in `07-01-SUMMARY.md`. A change to anything below is a dated entry in §18, never a silent edit.
 
 ## 0. Status and scope
 

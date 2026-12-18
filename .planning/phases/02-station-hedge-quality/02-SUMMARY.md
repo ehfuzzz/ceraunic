@@ -32,7 +32,7 @@ Same verdicts on the frozen sample without the CLI fill.
 - reports/eval-01/PREREG.md, RESULTS.md, results.json, tables.md, citydays.csv.gz, rain_daily.csv,
   figures/{he_by_year,overround_by_year,no_offer_share,depth_hist}.png
 - src/wi/eval/ladder.py (brackets, cap−1/floor+1 reps, call/put quantities, ask-at-t forward fill, both candle
-  schemas, price_leg, book depth), fees.py (Kalshi quadratic fee), hedge.py (HE, joint block bootstrap). Phase 7
+  schemas, price_leg, book depth), fees.py (Kalshi quadratic fee), hedge.py (HE, joint block bootstrap). Phase 6
   can import ladder.py and fees.py directly.
 - scripts/eval02.py (the run), scripts/pull_kxrain.py (keyless KXRAIN pull, 300 requests at ≤ 4 req/s →
   data/cache/kalshi/kxrain_*.parquet, gitignored)

@@ -185,7 +185,7 @@ Context: a secondary tally of Q2 2026 web3 deals put the pre-seed median at abou
 
 ## Appendix D. Sources
 
-Full source list with links is in `.planning/phases/14-token-pool-memo/14-RESEARCH.md` (Sources section). Primary sources used most here: Nexus Mutual docs and 15 Jan 2026 review; Ensuro docs; Aave Umbrella docs and the BGD proposal of 24 Jul 2024; SEC Rel. 33-11412, PR 2023-258 and the 29 May 2025 staking statement; the Cover Protocol post-mortem. Hedge-quality and residual findings are from the hl-mm ins1 and ins2 studies (30 Sep 2026). The legal fork is from `.planning/phases/15-legal-memo/15-RESEARCH.md`. The section 5 numbers are from our own runs (`reports/eval-01`, `reports/eval-04-05`, `reports/eval-06`); keys are in Appendix E and the footnotes.
+Full source list with links is in `.planning/phases/13-token-pool-memo/13-RESEARCH.md` (Sources section). Primary sources used most here: Nexus Mutual docs and 15 Jan 2026 review; Ensuro docs; Aave Umbrella docs and the BGD proposal of 24 Jul 2024; SEC Rel. 33-11412, PR 2023-258 and the 29 May 2025 staking statement; the Cover Protocol post-mortem. Hedge-quality and residual findings are from the hl-mm ins1 and ins2 studies (30 Sep 2026). The legal fork is from `.planning/phases/14-legal-memo/14-RESEARCH.md`. The section 5 numbers are from our own runs (`reports/eval-01`, `reports/eval-04-05`, `reports/eval-06`); keys are in Appendix E and the footnotes.
 
 ## Appendix E. The numbers, with sources
 

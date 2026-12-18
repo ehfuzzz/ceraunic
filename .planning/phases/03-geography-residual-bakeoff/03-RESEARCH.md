@@ -253,7 +253,7 @@ def pooled_median_dhe(panel, idx):
 # boot = [pooled_median_dhe(panel, block_index(n)) for _ in range(2000)]; ci = np.percentile(boot, [2.5, 97.5])
 ```
 
-### Settleable regional index: spec template (goes to Phase 7 if R-A wins)
+### Settleable regional index: spec template (goes to Phase 6 if R-A wins)
 ```
 Index      WI-<MKT>-METRO-TMAX v1, listed <date>
 Inputs     NWS CLI daily max (integer F) for CLI stations in the list; NCEI GHCN-D TMAX (USW id) otherwise
@@ -406,11 +406,11 @@ Grid cells are the cells containing the point. Rain uses the same designs on wee
 - P3 efficiency: pooled median η ≥ 0.5.
 - P4 settleable: a deterministic written formula on published data; no parameter changes after sale; a first settlement value within 7 days; a stated revision policy.
 - Insurance-grade flag (reported, not gating): pooled median HE ≥ 0.70 (the ins1 T1 bar).
-- KILL: pooled median ΔHE ≤ 0. The design is dropped from Phase 7.
+- KILL: pooled median ΔHE ≤ 0. The design is dropped from Phase 6.
 
 **Pass rule, rain (weekly).** Same P1–P4, but P2 needs ≥ 3 of 5 markets (TTN has 2 rain points). Secondary, not gating: daily wet-day false-negative rate (point wet, index-implied hedge dry), relative change vs D0.
 
-**Winner and ties.** Among survivors, the highest pooled median HE. If within 0.02, prefer fewer distinct contracts per market, then lower L. For Q2: PC1 replaces the equal-weight mean only if its pooled median HE is higher by ≥ 0.03 and the paired bootstrap CI of the difference excludes 0. Otherwise the equal-weight mean is the product formula. If nothing survives, the verdict is "no residual design clears the bar". Phase 7 then ships station-only cover plus RFQ bespoke residuals at a stated premium, and the report gives the best design's numbers anyway.
+**Winner and ties.** Among survivors, the highest pooled median HE. If within 0.02, prefer fewer distinct contracts per market, then lower L. For Q2: PC1 replaces the equal-weight mean only if its pooled median HE is higher by ≥ 0.03 and the paired bootstrap CI of the difference excludes 0. Otherwise the equal-weight mean is the product formula. If nothing survives, the verdict is "no residual design clears the bar". Phase 6 then ships station-only cover plus RFQ bespoke residuals at a stated premium, and the report gives the best design's numbers anyway.
 
 **Sensitivities (reported, never gating).** Unrounded temperatures; linear uncapped T; fixed monthly strike instead of trailing K; May–Sep only; metro mean excluding S; network radius 30 km and 70 km; grid disc 15 km and 40 km; PRISM grid count 8 only; β fitted on train and applied to test (the upper bound of a sized overlay); Kalshi-ladder sub-sample; CoCoRaHS weekly rain truth if Phase 1 pulls it.
 

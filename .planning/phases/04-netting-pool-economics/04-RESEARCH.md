@@ -119,7 +119,7 @@ src/wi/
 │   ├── priors.py        # frozen prior table (loaded from priors_2026-09-30.csv, git-hashed in the prereg)
 │   └── hedge.py         # project prior exposure onto the tradable payoff → signed units per business
 ├── auction/
-│   └── clear.py         # ONE uniform-price clearing function, shared with Phase 7 engine (see Open Q1)
+│   └── clear.py         # ONE uniform-price clearing function, shared with Phase 6 engine (see Open Q1)
 ├── pool/
 │   ├── scenarios.py     # current book revalued on 1951–2025 joint weather (station + county-average residual)
 │   ├── capital.py       # ES99, worst window, full collateral, tranche split
@@ -157,7 +157,7 @@ data/raw/{census,ghcnd,nclimgrid_avg,usda_vintages}/   # manifested like Phase 1
 **Allocation:** the short side fills fully; the long side fills by price priority (best limits first) and **pro-rata within the marginal price level** (BCS: pro-rata, no time priority inside a batch). Gnosis Auction instead breaks ties by (price, amount, userId) — deterministic but it favours whoever sorts first; pro-rata is fairer to many small businesses.
 **Reserve price:** the house MM's quotes act as the reserve: it posts a sell schedule above `μ` and a buy schedule below `μ` sized by its capital limit, so the clearing price is bounded by the house's inner quotes whenever it has capacity. Also: a minimum order size (Gnosis `minimumBiddingAmountPerOrder` analogue) and a hard band `[0, X_max]`.
 **Who gets the spread:** with a buy imbalance, `p*` lands on the house ask; the matched minority sellers (long-heat businesses) receive the house ask, i.e. better than fair. The house earns `p* − μ` only on the imbalance it absorbs. Report this transfer explicitly.
-**Fees (sweep, pick in Phase 7):** (a) protocol fee in bps of notional (qty × X_max) on every hedger fill: 0 / 10 / 25 / 50 bps; (b) CoW-style share of price improvement vs the order's limit (50 %, capped); (c) no protocol fee, house spread only. Precedents: CoW Protocol 2 bps volume fee on standard assets (0.3 bps correlated) plus 50 % of surplus / quote improvement capped at 0.98 % of volume; Gnosis Auction fee ≤ 1.5 % of the auctioned amount (`feeNumerator ≤ 15`, denominator 1000).
+**Fees (sweep, pick in Phase 6):** (a) protocol fee in bps of notional (qty × X_max) on every hedger fill: 0 / 10 / 25 / 50 bps; (b) CoW-style share of price improvement vs the order's limit (50 %, capped); (c) no protocol fee, house spread only. Precedents: CoW Protocol 2 bps volume fee on standard assets (0.3 bps correlated) plus 50 % of surplus / quote improvement capped at 0.98 % of volume; Gnosis Auction fee ≤ 1.5 % of the auctioned amount (`feeNumerator ≤ 15`, denominator 1000).
 **Station leg vs residual:** run the same auction for (i) the station contract (internalization before Kalshi) and (ii) the residual contract (one regional residual per station, pending Phase 3). Internalized station units save the Kalshi ask-minus-fair plus Kalshi fees; that saving is a first-class output.
 
 ### Pattern 4: Capital by revaluing today's book on long weather history
@@ -195,7 +195,7 @@ The house also paper-hedges its net station inventory on Kalshi at the recorded 
 Per house fill: `mo_settle = side × (payout − price) × qty` (side +1 = house bought X). Also `mo_2h = side × (μ_2h − price) × qty` (fair at T−2 h: adverse-selection proxy) and `mo_hedged` (fill plus its Kalshi hedge at asks, fees included). Aggregate to daily per station and pooled; report mean (c/contract and $/unit-day), median, p10, p1, worst day, worst 5-day and 30-day, win rate, max drawdown vs `C_H`, share of total P&L from the 5 worst days, and the cross-station correlation matrix of daily markouts. CIs by moving-block bootstrap (block 7 days, 2,000 draws). Compare with the ins1 V1 baseline table above.
 
 ### Pattern 7: Revision policy (stated rule + measurement)
-**Rule for Phase 7 (draft):** every contract names one settlement source and a settlement time `T+N` (UTC). The oracle reads the source as published at `T+N`, stores URL, retrieval time, file version string and SHA-256, and settles on that value. Revisions after `T+N` are ignored. If the value is missing at `T+N`, retry daily to `T+N_max`, then the named fallback source, then void with premiums refunded (a smart contract has no "last fair price" judgment).
+**Rule for Phase 6 (draft):** every contract names one settlement source and a settlement time `T+N` (UTC). The oracle reads the source as published at `T+N`, stores URL, retrieval time, file version string and SHA-256, and settles on that value. Revisions after `T+N` are ignored. If the value is missing at `T+N`, retry daily to `T+N_max`, then the named fallback source, then void with premiums refunded (a smart contract has no "last fair price" judgment).
 
 | source | N | N_max | why |
 |---|---|---|---|
@@ -223,7 +223,7 @@ Per house fill: `mo_settle = side × (payout − price) × qty` (side +1 = house
 | Long station weather | stitching IEM pulls back to 1951 | GHCN-Daily per-station CSV | same stations, QC flags, one file each |
 | Metro-mean residual history | averaging 1/24° grids yourself | nClimGrid-Daily area averages (county / climate division / WFO) | NCEI computes them from the same grid; 1951–present, ~1 MB/month |
 | Block length choice | eyeballing | `arch.bootstrap.optimal_block_length` | standard (Politis–White) |
-| Clearing algorithm, twice | a separate simulator auction and engine auction | one `clear()` in `wi.auction`, used by Phase 4 and Phase 7 (Phase 8 ports it) | tie and rounding rules are where the bugs are; two copies drift |
+| Clearing algorithm, twice | a separate simulator auction and engine auction | one `clear()` in `wi.auction`, used by Phase 4 and Phase 6 (Phase 7 ports it) | tie and rounding rules are where the bugs are; two copies drift |
 | Rain revision vintages | a scraper that waits months | NCEI USDA `initial-unsynced` archive (rolling 40 days of first-publication files) | vintages already exist for the last 40 days |
 | Weather generator for tails | stochastic weather model | historical revaluation + joint-date block bootstrap | a generator adds model risk the prototype cannot validate |
 
@@ -402,7 +402,7 @@ def clear(orders: list[Order], ref: float | None, xmax: float = 6.0, tick: float
             left -= take
     return p, fills
 ```
-Money-failure properties to test (and only these): Σ buy fills = Σ sell fills = V; every fill ≤ qty; no fill outside a limit; for Phase 8, integer micro-unit rounding leaves dust unfilled, never minted.
+Money-failure properties to test (and only these): Σ buy fills = Σ sell fills = V; every fill ≤ qty; no fill outside a limit; for Phase 7, integer micro-unit rounding leaves dust unfilled, never minted.
 
 ### ES, H-day scenario losses, capital, marginal ES
 ```python
@@ -476,9 +476,9 @@ def add_markouts(fills: pd.DataFrame) -> pd.DataFrame:
 ## Open Questions
 
 1. **Who owns the clearing function?**
-   - What we know: Phase 7 (07-03) builds the engine's batch auction; Phase 4 (04-02) needs the same rules on history.
+   - What we know: Phase 6 (06-03) builds the engine's batch auction; Phase 4 (04-02) needs the same rules on history.
    - What's unclear: which lands first.
-   - Recommendation: one `wi.auction.clear` per Pattern 3; whichever phase gets there first writes it, the other imports it; Phase 8 ports it and reuses the money-failure properties.
+   - Recommendation: one `wi.auction.clear` per Pattern 3; whichever phase gets there first writes it, the other imports it; Phase 7 ports it and reuses the money-failure properties.
 2. **Residual design (Phase 3 verdict pending).**
    - What we know: per-cell nClimGrid failed (ins2); regional factor and station pairs untested.
    - Recommendation: run Phase 4 with a placeholder residual = county-average H minus station H (nClimGrid-Daily county means, 1951–), swap in the Phase 3 contract when it is frozen, log as a deviation.

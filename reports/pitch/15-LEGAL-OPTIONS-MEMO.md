@@ -233,4 +233,4 @@ Primary texts were read on 2026-09-30 unless a different date is given. Items ma
 - defi-options owner ruling K-BS(c), "do not go offshore" (2026-09-28).
 - defi-options legal notes, `notes-D-legal-pm.md` (2026-09-23): OKX plea (24 Feb 2025), DCM cost and timeline figures, cert No. 26-299. Not re-checked **[unverified]**.
 - weather-insurance OWNER-RULINGS.md (2026-09-30) and Phase 7 context (2026-09-30), for the facts in section 1.
-- Full research file with confidence ratings: `.planning/phases/15-legal-memo/15-RESEARCH.md` (2026-09-30).
+- Full research file with confidence ratings: `.planning/phases/14-legal-memo/14-RESEARCH.md` (2026-09-30).
